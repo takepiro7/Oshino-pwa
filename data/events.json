@@ -1,309 +1,27 @@
 {
-  "updated_at": "2026-11-29T15:02:20.889626+09:00",
+  "updated_at": "2026-11-30T00:28:09.711634+09:00",
   "events": [
     {
-      "id": "https-genjibu-jp-news-detail-2547",
+      "id": "https-ebidan-jp-news-detail-21111850",
       "type": "締切",
       "icon": "⏰",
-      "title": "原因は自分にある。「LIVE TOUR 2027 深溟」",
-      "date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "time": "20:00",
+      "title": "M!LK 【11/29更新】M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」カプセルトイ「愛知・Aichi Sky Expo」受付のお知らせ！",
+      "date": "2026-11-30",
+      "end_date": "2026-11-30",
+      "time": "12:30",
       "urgency": "important",
       "action": "期限までに確認・申込",
-      "who": "原因は自分にある。",
+      "who": "M!LK",
       "oshi": "ebidan",
-      "group_key": "genjibu",
-      "group_name": "原因は自分にある。",
+      "group_key": "milk",
+      "group_name": "M!LK",
       "group_keys": [],
       "group_names": [],
-      "what": "原因は自分にある。「LIVE TOUR 2027 深溟」",
-      "when": "11/29 20:00",
+      "what": "M!LK 【11/29更新】M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」カプセルトイ「愛知・Aichi Sky Expo」受付のお知らせ！",
+      "when": "11/30 12:30",
       "todo": "期限までに確認・申込",
       "source": "EBIDAN",
-      "url": "https://genjibu.jp/news/detail/2547"
-    },
-    {
-      "id": "https-genjibu-jp-news-detail-2548",
-      "type": "締切",
-      "icon": "⏰",
-      "title": "【TICKET INFO】LIVE TOUR 2027 深溟",
-      "date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "time": "20:00",
-      "urgency": "important",
-      "action": "期限までに確認・申込",
-      "who": "原因は自分にある。",
-      "oshi": "genjibu",
-      "group_key": null,
-      "group_name": null,
-      "group_keys": [],
-      "group_names": [],
-      "what": "【TICKET INFO】LIVE TOUR 2027 深溟",
-      "when": "11/29 20:00",
-      "todo": "期限までに確認・申込",
-      "source": "NEWS",
-      "url": "https://genjibu.jp/news/detail/2548"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-10005346-2026-11-29-NHK-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "【志賀李玖】NHK総合大河ドラマ 「豊臣兄弟！」",
-      "date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "ICEx",
-      "oshi": "ebidan",
-      "group_key": "icex",
-      "group_name": "ICEx",
-      "group_keys": [
-        "icex"
-      ],
-      "group_names": [
-        "ICEx"
-      ],
-      "what": "【志賀李玖】NHK総合大河ドラマ 「豊臣兄弟！」",
-      "when": "11/29",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/10005346"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-10006126-2026-11-29-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "【曽野舜太】テレ東系「ポケモンとどこいく！？」",
-      "date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "M!LK",
-      "oshi": "ebidan",
-      "group_key": "milk",
-      "group_name": "M!LK",
-      "group_keys": [
-        "milk"
-      ],
-      "group_names": [
-        "M!LK"
-      ],
-      "what": "【曽野舜太】テレ東系「ポケモンとどこいく！？」",
-      "when": "11/29",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/10006126"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50000622-2026-11-29-FM-Lienel-",
-      "type": "出演",
-      "icon": "📻",
-      "title": "FM大阪「Lienelのラキネルパーティー」",
-      "date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "Lienel",
-      "oshi": "ebidan",
-      "group_key": "lienel",
-      "group_name": "Lienel",
-      "group_keys": [
-        "lienel"
-      ],
-      "group_names": [
-        "Lienel"
-      ],
-      "what": "FM大阪「Lienelのラキネルパーティー」",
-      "when": "11/29",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50000622"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50000674-2026-11-29-",
-      "type": "出演",
-      "icon": "📻",
-      "title": "【大倉空人／長野凌大】ラジオ日本「空人凌大のラジオの原因。」",
-      "date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "原因は自分にある。",
-      "oshi": "ebidan",
-      "group_key": "genjibu",
-      "group_name": "原因は自分にある。",
-      "group_keys": [
-        "genjibu"
-      ],
-      "group_names": [
-        "原因は自分にある。"
-      ],
-      "what": "【大倉空人／長野凌大】ラジオ日本「空人凌大のラジオの原因。」",
-      "when": "11/29",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50000674"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50000728-2026-11-29-5th-",
-      "type": "ライブ",
-      "icon": "🎤",
-      "title": "【東京】5thシングル「ラブリーズン」リリース記念特典会",
-      "date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "会場・開演時刻を確認",
-      "who": "原因は自分にある。",
-      "oshi": "ebidan",
-      "group_key": "genjibu",
-      "group_name": "原因は自分にある。",
-      "group_keys": [
-        "genjibu"
-      ],
-      "group_names": [
-        "原因は自分にある。"
-      ],
-      "what": "【東京】5thシングル「ラブリーズン」リリース記念特典会",
-      "when": "11/29",
-      "todo": "会場・開演時刻を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50000728"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50000786-2026-11-29-0-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "【志賀李玖】日本テレビ系 日曜ドラマ「ハイド&シーク 0秒前の彼女」",
-      "date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "ICEx",
-      "oshi": "ebidan",
-      "group_key": "icex",
-      "group_name": "ICEx",
-      "group_keys": [
-        "icex"
-      ],
-      "group_names": [
-        "ICEx"
-      ],
-      "what": "【志賀李玖】日本テレビ系 日曜ドラマ「ハイド&シーク 0秒前の彼女」",
-      "when": "11/29",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50000786"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50000799-2026-11-29-ABC-60-SQUALL-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "【吉澤要人】ABC テレビ 日本・シンガポール外交関係樹立 60 周年記念ドラマ「SQUALL」",
-      "date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "原因は自分にある。",
-      "oshi": "ebidan",
-      "group_key": "genjibu",
-      "group_name": "原因は自分にある。",
-      "group_keys": [
-        "genjibu"
-      ],
-      "group_names": [
-        "原因は自分にある。"
-      ],
-      "what": "【吉澤要人】ABC テレビ 日本・シンガポール外交関係樹立 60 周年記念ドラマ「SQUALL」",
-      "when": "11/29",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50000799"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50001320-2026-11-29-Major-2nd-Album-STAR-",
-      "type": "ライブ",
-      "icon": "🎤",
-      "title": "【愛知】Major 2nd Album「STAR」リリースイベント",
-      "date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "会場・開演時刻を確認",
-      "who": "SUPER★DRAGON",
-      "oshi": "ebidan",
-      "group_key": "superdragon",
-      "group_name": "SUPER★DRAGON",
-      "group_keys": [
-        "superdragon"
-      ],
-      "group_names": [
-        "SUPER★DRAGON"
-      ],
-      "what": "【愛知】Major 2nd Album「STAR」リリースイベント",
-      "when": "11/29",
-      "todo": "会場・開演時刻を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50001320"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50001441-2026-11-29-in-",
-      "type": "ライブ",
-      "icon": "🎤",
-      "title": "【タカシ】「きょうのわんこにゃんこ in お台場」",
-      "date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "会場・開演時刻を確認",
-      "who": "超特急",
-      "oshi": "ebidan",
-      "group_key": "bullettrain",
-      "group_name": "超特急",
-      "group_keys": [
-        "bullettrain"
-      ],
-      "group_names": [
-        "超特急"
-      ],
-      "what": "【タカシ】「きょうのわんこにゃんこ in お台場」",
-      "when": "11/29",
-      "todo": "会場・開演時刻を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50001441"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50001639-2026-11-29-TBS-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "【塩﨑太智】TBS系「坂上&指原のつぶれない店」",
-      "date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "M!LK",
-      "oshi": "ebidan",
-      "group_key": "milk",
-      "group_name": "M!LK",
-      "group_keys": [
-        "milk"
-      ],
-      "group_names": [
-        "M!LK"
-      ],
-      "what": "【塩﨑太智】TBS系「坂上&指原のつぶれない店」",
-      "when": "11/29",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50001639"
+      "url": "https://ebidan.jp/news/detail/21111850"
     },
     {
       "id": "https-genjibu-jp-news-detail-2559",
@@ -622,6 +340,50 @@
       "todo": "期限までに確認・申込",
       "source": "EBIDAN",
       "url": "https://iiondo.com/news/detail/89"
+    },
+    {
+      "id": "https-genjibu-jp-news-detail-2547",
+      "type": "締切",
+      "icon": "⏰",
+      "title": "原因は自分にある。「LIVE TOUR 2027 深溟」",
+      "date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "time": "20:00",
+      "urgency": "important",
+      "action": "期限までに確認・申込",
+      "who": "原因は自分にある。",
+      "oshi": "ebidan",
+      "group_key": "genjibu",
+      "group_name": "原因は自分にある。",
+      "group_keys": [],
+      "group_names": [],
+      "what": "原因は自分にある。「LIVE TOUR 2027 深溟」",
+      "when": "12/5 20:00",
+      "todo": "期限までに確認・申込",
+      "source": "EBIDAN",
+      "url": "https://genjibu.jp/news/detail/2547"
+    },
+    {
+      "id": "https-genjibu-jp-news-detail-2548",
+      "type": "締切",
+      "icon": "⏰",
+      "title": "【TICKET INFO】LIVE TOUR 2027 深溟",
+      "date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "time": "20:00",
+      "urgency": "important",
+      "action": "期限までに確認・申込",
+      "who": "原因は自分にある。",
+      "oshi": "genjibu",
+      "group_key": null,
+      "group_name": null,
+      "group_keys": [],
+      "group_names": [],
+      "what": "【TICKET INFO】LIVE TOUR 2027 深溟",
+      "when": "12/5 20:00",
+      "todo": "期限までに確認・申込",
+      "source": "NEWS",
+      "url": "https://genjibu.jp/news/detail/2548"
     },
     {
       "id": "https-ebidan-jp-news-detail-21132811",
