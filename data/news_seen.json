@@ -2,6 +2,8 @@
   "schema": 2,
   "seen_by_category": {
     "NEWS": [
+      "https://genjibu.jp/news/detail/2564",
+      "https://genjibu.jp/news/detail/2563",
       "https://genjibu.jp/news/detail/2558",
       "https://genjibu.jp/news/detail/2562",
       "https://genjibu.jp/news/detail/2561",
@@ -113,6 +115,9 @@
       "https://genjibu.jp/news/detail/2377"
     ],
     "YOUTUBE": [
+      "https://www.youtube.com/watch?v=tLZfhSgyMBs",
+      "https://www.youtube.com/shorts/znRizIUIy-I",
+      "https://www.youtube.com/shorts/r7QAI890Ruw",
       "https://www.youtube.com/shorts/gd6GVnk3vDo",
       "https://www.youtube.com/watch?v=-UeaJZukNbs",
       "https://www.youtube.com/shorts/aqQEr2AQh3Q",
@@ -213,6 +218,7 @@
       "https://www.youtube.com/shorts/2HAML6rCKeI"
     ],
     "EBIDAN": [
+      "https://ebidan.jp/news/detail/21133159",
       "https://ebidan.jp/news/detail/2012100",
       "https://ebidan.jp/news/detail/21132820",
       "https://ebidan.jp/news/detail/21132885",
