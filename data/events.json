@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T04:00:55.364952+09:00",
+  "updated_at": "2026-12-05T10:45:39.469818+09:00",
   "events": [
     {
       "id": "https-genjibu-jp-news-detail-2547",
@@ -656,28 +656,6 @@
       "todo": "詳細を確認",
       "source": "NEWS",
       "url": "https://genjibu.jp/news/detail/2565"
-    },
-    {
-      "id": "https-ebidan-jp-news-detail-3002569",
-      "type": "締切",
-      "icon": "⏰",
-      "title": "原因は自分にある。 原因は自分にある。「GNJB FC Limited Tour Laboratory – Ne」オフィシャルグッズ会場販売＆オンライン整理券配布のお知らせ",
-      "date": "2026-12-07",
-      "end_date": "2026-12-07",
-      "time": "21:30",
-      "urgency": "important",
-      "action": "期限までに確認・申込",
-      "who": "原因は自分にある。",
-      "oshi": "ebidan",
-      "group_key": "genjibu",
-      "group_name": "原因は自分にある。",
-      "group_keys": [],
-      "group_names": [],
-      "what": "原因は自分にある。 原因は自分にある。「GNJB FC Limited Tour Laboratory – Ne」オフィシャルグッズ会場販売＆オンライン整理券配布のお知らせ",
-      "when": "12/7 21:30",
-      "todo": "期限までに確認・申込",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/3002569"
     },
     {
       "id": "https-genjibu-jp-news-detail-2569",
@@ -5096,6 +5074,32 @@
       "todo": "放送時間を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50000596"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50000942-2026-12-31-ICEx-",
+      "type": "出演",
+      "icon": "📻",
+      "title": "文化放送「ICEx の愛すべきラジオ」",
+      "date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ICEx",
+      "oshi": "ebidan",
+      "group_key": "icex",
+      "group_name": "ICEx",
+      "group_keys": [
+        "icex"
+      ],
+      "group_names": [
+        "ICEx"
+      ],
+      "what": "文化放送「ICEx の愛すべきラジオ」",
+      "when": "12/31",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50000942"
     }
   ]
 }
