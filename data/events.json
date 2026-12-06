@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T03:39:55.295597+09:00",
+  "updated_at": "2026-12-06T09:34:41.579941+09:00",
   "events": [
     {
       "id": "https-genjibu-jp-news-detail-2507",
@@ -5026,28 +5026,6 @@
       "todo": "会場・開演時刻を確認",
       "source": "NEWS",
       "url": "https://genjibu.jp/news/detail/2561"
-    },
-    {
-      "id": "https-ebidan-jp-news-detail-9098663",
-      "type": "ライブ",
-      "icon": "🎤",
-      "title": "Sakurashimeji 「Sakurashimeji ZeppTour+ 2027」全公演SOLD OUT",
-      "date": "2027-05-27",
-      "end_date": "2027-05-27",
-      "time": "17:45",
-      "urgency": "normal",
-      "action": "会場・開演時刻を確認",
-      "who": "Sakurashimeji",
-      "oshi": "ebidan",
-      "group_key": "sakurashimeji",
-      "group_name": "Sakurashimeji",
-      "group_keys": [],
-      "group_names": [],
-      "what": "Sakurashimeji 「Sakurashimeji ZeppTour+ 2027」全公演SOLD OUT",
-      "when": "5/27 17:45",
-      "todo": "会場・開演時刻を確認",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/9098663"
     }
   ]
 }
