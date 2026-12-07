@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T08:18:16.325822+09:00",
+  "updated_at": "2026-12-07T13:21:40.951151+09:00",
   "events": [
     {
       "id": "https-ebidan-jp-news-detail-21134511",
@@ -322,6 +322,32 @@
       "todo": "発売情報を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50001718"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001725-2026-12-07-TETTA-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【TETTA】テレビ朝日「くりぃむナンタラ」",
+      "date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ONE N' ONLY",
+      "oshi": "ebidan",
+      "group_key": "onenonly",
+      "group_name": "ONE N' ONLY",
+      "group_keys": [
+        "onenonly"
+      ],
+      "group_names": [
+        "ONE N' ONLY"
+      ],
+      "what": "【TETTA】テレビ朝日「くりぃむナンタラ」",
+      "when": "12/7",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001725"
     },
     {
       "id": "https-genjibu-jp-news-detail-2547",
@@ -1398,6 +1424,28 @@
       "todo": "会場・開演時刻を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50001627"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001726-2026-12-12-EBiDAN-TV-NHK-Venue101-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "EBiDAN TV NHK「Venue101」",
+      "date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "EBiDAN",
+      "oshi": "ebidan",
+      "group_key": null,
+      "group_name": "EBiDAN",
+      "group_keys": [],
+      "group_names": [],
+      "what": "EBiDAN TV NHK「Venue101」",
+      "when": "12/12",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001726"
     },
     {
       "id": "https-genjibu-jp-news-detail-2419",
