@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T00:59:35.130310+09:00",
+  "updated_at": "2026-12-08T13:56:16.623878+09:00",
   "events": [
     {
       "id": "https-genjibu-jp-news-detail-2547",
@@ -250,6 +250,28 @@
       "url": "https://genjibu.jp/news/detail/2540"
     },
     {
+      "id": "https-ebidan-jp-news-detail-21135742",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "M!LK M!LK「LOVE ENG!NE」ミリオン大ヒット記念キャンペーン決定！",
+      "date": "2026-12-09",
+      "end_date": "2026-12-09",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [],
+      "group_names": [],
+      "what": "M!LK M!LK「LOVE ENG!NE」ミリオン大ヒット記念キャンペーン決定！",
+      "when": "12/9",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/21135742"
+    },
+    {
       "id": "https-ebidan-jp-schedule-detail-10002426-2026-12-09-HAPPY-BiRTHDAY-",
       "type": "誕生日",
       "icon": "🎂",
@@ -484,6 +506,32 @@
       "url": "https://ebidan.jp/schedule/detail/50001721"
     },
     {
+      "id": "https-ebidan-jp-schedule-detail-50001731-2026-12-09-FINEBOYS-1-",
+      "type": "発売",
+      "icon": "📖",
+      "title": "【武田創世】「FINEBOYS 1月号」",
+      "date": "2026-12-09",
+      "end_date": "2026-12-09",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "発売情報を確認",
+      "who": "Lienel",
+      "oshi": "ebidan",
+      "group_key": "lienel",
+      "group_name": "Lienel",
+      "group_keys": [
+        "lienel"
+      ],
+      "group_names": [
+        "Lienel"
+      ],
+      "what": "【武田創世】「FINEBOYS 1月号」",
+      "when": "12/9",
+      "todo": "発売情報を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001731"
+    },
+    {
       "id": "https-genjibu-jp-news-detail-2572",
       "type": "締切",
       "icon": "⏰",
@@ -504,28 +552,6 @@
       "todo": "期限までに確認・申込",
       "source": "NEWS",
       "url": "https://genjibu.jp/news/detail/2572"
-    },
-    {
-      "id": "https-ebidan-jp-news-detail-21134974",
-      "type": "締切",
-      "icon": "⏰",
-      "title": "ONE N' ONLY 「Merry XmaSWAG 2026 〜メガホリ〜」東京公演 追加販売情報！",
-      "date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "time": "19:00",
-      "urgency": "important",
-      "action": "期限までに確認・申込",
-      "who": "ONE N' ONLY",
-      "oshi": "ebidan",
-      "group_key": "onenonly",
-      "group_name": "ONE N' ONLY",
-      "group_keys": [],
-      "group_names": [],
-      "what": "ONE N' ONLY 「Merry XmaSWAG 2026 〜メガホリ〜」東京公演 追加販売情報！",
-      "when": "12/10 19:00",
-      "todo": "期限までに確認・申込",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21134974"
     },
     {
       "id": "https-genjibu-jp-news-detail-2570",
@@ -910,6 +936,32 @@
       "url": "https://ebidan.jp/schedule/detail/50001467"
     },
     {
+      "id": "https-ebidan-jp-schedule-detail-50001729-2026-12-11-TAKUYA-FUMIYA-2026-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【TAKUYA／FUMIYA】「東京コミックコンベンション2026」",
+      "date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "BUDDiiS",
+      "oshi": "ebidan",
+      "group_key": "buddiis",
+      "group_name": "BUDDiiS",
+      "group_keys": [
+        "buddiis"
+      ],
+      "group_names": [
+        "BUDDiiS"
+      ],
+      "what": "【TAKUYA／FUMIYA】「東京コミックコンベンション2026」",
+      "when": "12/11",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001729"
+    },
+    {
       "id": "https-ebidan-jp-schedule-detail-10005646-2026-12-12-M-LK-ARENA-TOUR-2026-2027-",
       "type": "ライブ",
       "icon": "🎤",
@@ -1192,6 +1244,32 @@
       "url": "https://ebidan.jp/schedule/detail/50001726"
     },
     {
+      "id": "https-ebidan-jp-schedule-detail-50001732-2026-12-12-ABEMA-",
+      "type": "予定",
+      "icon": "📌",
+      "title": "【ジャン海渡】ABEMA「裏垢ウララカ」",
+      "date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "詳細を確認",
+      "who": "SUPER★DRAGON",
+      "oshi": "ebidan",
+      "group_key": "superdragon",
+      "group_name": "SUPER★DRAGON",
+      "group_keys": [
+        "superdragon"
+      ],
+      "group_names": [
+        "SUPER★DRAGON"
+      ],
+      "what": "【ジャン海渡】ABEMA「裏垢ウララカ」",
+      "when": "12/12",
+      "todo": "詳細を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001732"
+    },
+    {
       "id": "https-genjibu-jp-news-detail-2419",
       "type": "締切",
       "icon": "⏰",
@@ -1256,28 +1334,6 @@
       "todo": "会場・開演時刻を確認",
       "source": "LIVE",
       "url": "https://genjibu.jp/news/detail/2462"
-    },
-    {
-      "id": "https-ebidan-jp-news-detail-3002573",
-      "type": "ライブ",
-      "icon": "🎤",
-      "title": "原因は自分にある。 『GNJB FC Limited Tour Laboratory - Ne』ライブ会場限定Meet&Greetがあたるオンライン抽選会＆終演後期間限定『トレーディングカード』がもらえるオンライン抽選会の開催が決定！",
-      "date": "2026-12-13",
-      "end_date": "2026-12-13",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "会場・開演時刻を確認",
-      "who": "原因は自分にある。",
-      "oshi": "ebidan",
-      "group_key": "genjibu",
-      "group_name": "原因は自分にある。",
-      "group_keys": [],
-      "group_names": [],
-      "what": "原因は自分にある。 『GNJB FC Limited Tour Laboratory - Ne』ライブ会場限定Meet&Greetがあたるオンライン抽選会＆終演後期間限定『トレーディングカード』がもらえるオンライン抽選会の開催が決定！",
-      "when": "12/13",
-      "todo": "会場・開演時刻を確認",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/3002573"
     },
     {
       "id": "https-ebidan-jp-schedule-detail-10005348-2026-12-13-NHK-",
@@ -2304,28 +2360,6 @@
       "url": "https://ebidan.jp/schedule/detail/50001246"
     },
     {
-      "id": "https-ebidan-jp-news-detail-1110301",
-      "type": "締切",
-      "icon": "⏰",
-      "title": "超特急 松尾太陽 one man live開催決定！",
-      "date": "2026-12-19",
-      "end_date": "2026-12-19",
-      "time": "19:00",
-      "urgency": "important",
-      "action": "期限までに確認・申込",
-      "who": "超特急",
-      "oshi": "ebidan",
-      "group_key": "bullettrain",
-      "group_name": "超特急",
-      "group_keys": [],
-      "group_names": [],
-      "what": "超特急 松尾太陽 one man live開催決定！",
-      "when": "12/19 19:00",
-      "todo": "期限までに確認・申込",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/1110301"
-    },
-    {
       "id": "https-ebidan-jp-schedule-detail-10001442-2026-12-19-HAPPY-BiRTHDAY-EIKU",
       "type": "誕生日",
       "icon": "🎂",
@@ -2634,28 +2668,6 @@
       "url": "https://genjibu.jp/news/detail/2571"
     },
     {
-      "id": "https-ebidan-jp-news-detail-21135353",
-      "type": "締切",
-      "icon": "⏰",
-      "title": "Lienel 7th Live Tour 2027「TOKI×MEKI=SERENADE」最新チケット情報！",
-      "date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "time": "23:59",
-      "urgency": "important",
-      "action": "期限までに確認・申込",
-      "who": "Lienel",
-      "oshi": "ebidan",
-      "group_key": "lienel",
-      "group_name": "Lienel",
-      "group_keys": [],
-      "group_names": [],
-      "what": "Lienel 7th Live Tour 2027「TOKI×MEKI=SERENADE」最新チケット情報！",
-      "when": "12/20 23:59",
-      "todo": "期限までに確認・申込",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21135353"
-    },
-    {
       "id": "https-genjibu-jp-news-detail-2464",
       "type": "ライブ",
       "icon": "🎤",
@@ -2962,6 +2974,32 @@
       "todo": "放送時間を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50001628"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001730-2026-12-21-TBS-CDTV-Fes-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "TBS系「CDTVライブ！ライブ！クリスマス年間ランキングFes. 」",
+      "date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "TBS系「CDTVライブ！ライブ！クリスマス年間ランキングFes. 」",
+      "when": "12/21",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001730"
     },
     {
       "id": "https-ebidan-jp-schedule-detail-50000326-2026-12-22-FM-ONE-N-ONLY-",
@@ -3452,6 +3490,32 @@
       "todo": "放送時間を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50001062"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001733-2026-12-24-GERA-",
+      "type": "予定",
+      "icon": "📌",
+      "title": "【田中雅功】GERA「滔々咄」",
+      "date": "2026-12-24",
+      "end_date": "2026-12-24",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "詳細を確認",
+      "who": "Sakurashimeji",
+      "oshi": "ebidan",
+      "group_key": "sakurashimeji",
+      "group_name": "Sakurashimeji",
+      "group_keys": [
+        "sakurashimeji"
+      ],
+      "group_names": [
+        "Sakurashimeji"
+      ],
+      "what": "【田中雅功】GERA「滔々咄」",
+      "when": "12/24",
+      "todo": "詳細を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001733"
     },
     {
       "id": "https-ebidan-jp-schedule-detail-50001232-2026-12-24-NHK-E-NHK-",
@@ -4572,6 +4636,28 @@
       "todo": "放送・配信時間を確認",
       "source": "MEDIA",
       "url": "https://genjibu.jp/news/detail/2525"
+    },
+    {
+      "id": "https-ebidan-jp-news-detail-21135715",
+      "type": "出演",
+      "icon": "📺",
+      "title": "ICEx 【山本龍人 W主演】ドラマL『ノイジールームメイト』",
+      "date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送・配信時間を確認",
+      "who": "ICEx",
+      "oshi": "ebidan",
+      "group_key": "icex",
+      "group_name": "ICEx",
+      "group_keys": [],
+      "group_names": [],
+      "what": "ICEx 【山本龍人 W主演】ドラマL『ノイジールームメイト』",
+      "when": "1/24",
+      "todo": "放送・配信時間を確認",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/21135715"
     },
     {
       "id": "https-genjibu-jp-news-detail-2543",
