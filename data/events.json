@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T01:20:20.668429+09:00",
+  "updated_at": "2026-12-09T10:57:54.275814+09:00",
   "events": [
     {
       "id": "https-genjibu-jp-news-detail-2540",
@@ -350,28 +350,6 @@
       "url": "https://genjibu.jp/news/detail/2570"
     },
     {
-      "id": "https-ebidan-jp-news-detail-21135812",
-      "type": "締切",
-      "icon": "⏰",
-      "title": "Lienel 『Lienel 6th Live Tour 2026「ロマンティック・シンドローーム!!!!!!」』オフィシャルグッズ＆生写真セット事後通販決定！！",
-      "date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "time": "終日",
-      "urgency": "important",
-      "action": "期限までに確認・申込",
-      "who": "Lienel",
-      "oshi": "ebidan",
-      "group_key": "lienel",
-      "group_name": "Lienel",
-      "group_keys": [],
-      "group_names": [],
-      "what": "Lienel 『Lienel 6th Live Tour 2026「ロマンティック・シンドローーム!!!!!!」』オフィシャルグッズ＆生写真セット事後通販決定！！",
-      "when": "12/10",
-      "todo": "期限までに確認・申込",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21135812"
-    },
-    {
       "id": "https-ebidan-jp-schedule-detail-50000593-2026-12-10-EBiDAN-TV-DAN-DAN-EBiDAN-",
       "type": "出演",
       "icon": "📺",
@@ -600,6 +578,32 @@
       "todo": "放送時間を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50000486"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001734-2026-12-10-TBS-THE-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【塩﨑太智】TBS「櫻井・有吉THE夜会」",
+      "date": "2026-12-10",
+      "end_date": "2026-12-10",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【塩﨑太智】TBS「櫻井・有吉THE夜会」",
+      "when": "12/10",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001734"
     },
     {
       "id": "https-ebidan-jp-schedule-detail-50001727-2026-12-10-NFL-",
@@ -1064,6 +1068,32 @@
       "todo": "詳細を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50001732"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001735-2026-12-12-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【曽野舜太】「有吉弘行のスキマ芸能ニュースアワード！」",
+      "date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【曽野舜太】「有吉弘行のスキマ芸能ニュースアワード！」",
+      "when": "12/12",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001735"
     },
     {
       "id": "https-genjibu-jp-news-detail-2419",
@@ -4476,6 +4506,28 @@
       "todo": "放送・配信時間を確認",
       "source": "MEDIA",
       "url": "https://genjibu.jp/news/detail/2525"
+    },
+    {
+      "id": "https-ebidan-jp-news-detail-21136052",
+      "type": "出演",
+      "icon": "📺",
+      "title": "ICEx 【阿久根温世 出演】土ドラ『いま「余生」って言いました？』",
+      "date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送・配信時間を確認",
+      "who": "ICEx",
+      "oshi": "ebidan",
+      "group_key": "icex",
+      "group_name": "ICEx",
+      "group_keys": [],
+      "group_names": [],
+      "what": "ICEx 【阿久根温世 出演】土ドラ『いま「余生」って言いました？』",
+      "when": "1/9",
+      "todo": "放送・配信時間を確認",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/21136052"
     },
     {
       "id": "https-ebidan-jp-news-detail-2012147",
