@@ -2,6 +2,7 @@
   "schema": 2,
   "seen_by_category": {
     "NEWS": [
+      "https://genjibu.jp/news/detail/2543",
       "https://genjibu.jp/news/detail/2573",
       "https://genjibu.jp/news/detail/2525",
       "https://genjibu.jp/news/detail/2572",
@@ -125,6 +126,7 @@
       "https://genjibu.jp/news/detail/2377"
     ],
     "YOUTUBE": [
+      "https://www.youtube.com/watch?v=-Of8jeQ_6s8",
       "https://www.youtube.com/shorts/ZBQ0f5Nc1R8",
       "https://www.youtube.com/shorts/GF4hZ8GbdJI",
       "https://www.youtube.com/shorts/z6BwDEJoAPM",
@@ -236,6 +238,10 @@
       "https://www.youtube.com/shorts/2HAML6rCKeI"
     ],
     "EBIDAN": [
+      "https://ebidan.jp/news/detail/21136239",
+      "https://ebidan.jp/news/detail/21136140",
+      "https://ebidan.jp/news/detail/21127571",
+      "https://ebidan.jp/news/detail/9098989",
       "https://ebidan.jp/news/detail/21136052",
       "https://ebidan.jp/news/detail/21136003",
       "https://ebidan.jp/news/detail/21135812",
@@ -710,6 +716,9 @@
       "https://ebidan.jp/schedule/detail/50001628",
       "https://ebidan.jp/schedule/detail/50001628",
       "https://ebidan.jp/schedule/detail/50001730",
+      "https://ebidan.jp/schedule/detail/50001748",
+      "https://ebidan.jp/schedule/detail/50001748",
+      "https://ebidan.jp/schedule/detail/50001748",
       "https://ebidan.jp/schedule/detail/50000326",
       "https://ebidan.jp/schedule/detail/50000439",
       "https://ebidan.jp/schedule/detail/50000829",
@@ -727,12 +736,16 @@
       "https://ebidan.jp/schedule/detail/50001702",
       "https://ebidan.jp/schedule/detail/50001702",
       "https://ebidan.jp/schedule/detail/50001702",
+      "https://ebidan.jp/schedule/detail/50001749",
+      "https://ebidan.jp/schedule/detail/50001750",
+      "https://ebidan.jp/schedule/detail/50001751",
       "https://ebidan.jp/schedule/detail/50000595",
       "https://ebidan.jp/schedule/detail/50000727",
       "https://ebidan.jp/schedule/detail/50000941",
       "https://ebidan.jp/schedule/detail/50000968",
       "https://ebidan.jp/schedule/detail/50001062",
       "https://ebidan.jp/schedule/detail/50001733",
+      "https://ebidan.jp/schedule/detail/50001752",
       "https://ebidan.jp/schedule/detail/50001232",
       "https://ebidan.jp/schedule/detail/10005497",
       "https://ebidan.jp/schedule/detail/50000488",
@@ -764,7 +777,6 @@
       "https://ebidan.jp/schedule/detail/50000440",
       "https://ebidan.jp/schedule/detail/50000363",
       "https://ebidan.jp/schedule/detail/50001112",
-      "https://ebidan.jp/schedule/detail/50001146",
       "https://ebidan.jp/schedule/detail/50001616",
       "https://ebidan.jp/schedule/detail/50001616",
       "https://ebidan.jp/schedule/detail/50001616",
@@ -774,9 +786,7 @@
       "https://ebidan.jp/schedule/detail/50001063",
       "https://ebidan.jp/schedule/detail/50001495",
       "https://ebidan.jp/schedule/detail/50001495",
-      "https://ebidan.jp/schedule/detail/50001233",
-      "https://ebidan.jp/schedule/detail/10005498",
-      "https://ebidan.jp/schedule/detail/50000489"
+      "https://ebidan.jp/schedule/detail/50001233"
     ]
   }
 }
