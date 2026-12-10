@@ -2,6 +2,8 @@
   "schema": 2,
   "seen_by_category": {
     "NEWS": [
+      "https://genjibu.jp/news/detail/2577",
+      "https://genjibu.jp/news/detail/2574",
       "https://genjibu.jp/news/detail/2543",
       "https://genjibu.jp/news/detail/2573",
       "https://genjibu.jp/news/detail/2525",
@@ -126,6 +128,8 @@
       "https://genjibu.jp/news/detail/2377"
     ],
     "YOUTUBE": [
+      "https://www.youtube.com/watch?v=N23FEZ8QWRI",
+      "https://www.youtube.com/shorts/craLabFB00A",
       "https://www.youtube.com/watch?v=-Of8jeQ_6s8",
       "https://www.youtube.com/shorts/ZBQ0f5Nc1R8",
       "https://www.youtube.com/shorts/GF4hZ8GbdJI",
@@ -238,6 +242,8 @@
       "https://www.youtube.com/shorts/2HAML6rCKeI"
     ],
     "EBIDAN": [
+      "https://ebidan.jp/news/detail/2012156",
+      "https://ebidan.jp/news/detail/1110304",
       "https://ebidan.jp/news/detail/21136239",
       "https://ebidan.jp/news/detail/21136140",
       "https://ebidan.jp/news/detail/21127571",
@@ -613,17 +619,6 @@
       "https://ebidan.jp/news/detail/50000016"
     ],
     "EBIDAN_SCHEDULE": [
-      "https://ebidan.jp/schedule/detail/50000593",
-      "https://ebidan.jp/schedule/detail/50000725",
-      "https://ebidan.jp/schedule/detail/50000767",
-      "https://ebidan.jp/schedule/detail/50000939",
-      "https://ebidan.jp/schedule/detail/50000966",
-      "https://ebidan.jp/schedule/detail/50001060",
-      "https://ebidan.jp/schedule/detail/50001230",
-      "https://ebidan.jp/schedule/detail/10005495",
-      "https://ebidan.jp/schedule/detail/50000486",
-      "https://ebidan.jp/schedule/detail/50001734",
-      "https://ebidan.jp/schedule/detail/50001727",
       "https://ebidan.jp/schedule/detail/10006735",
       "https://ebidan.jp/schedule/detail/50000808",
       "https://ebidan.jp/schedule/detail/50000808",
