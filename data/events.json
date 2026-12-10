@@ -1,288 +1,6 @@
 {
-  "updated_at": "2026-12-09T23:36:50.813283+09:00",
+  "updated_at": "2026-12-10T14:14:57.365118+09:00",
   "events": [
-    {
-      "id": "https-genjibu-jp-news-detail-2540",
-      "type": "出演",
-      "icon": "📺",
-      "title": "2026.12.09 TV 【EBiDAN】 フジテレビ系「2026 FNS歌謡祭 第２夜」（武藤・吉澤）",
-      "date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送・配信時間を確認",
-      "who": "原因は自分にある。",
-      "oshi": "genjibu",
-      "group_key": null,
-      "group_name": null,
-      "group_keys": [],
-      "group_names": [],
-      "what": "2026.12.09 TV 【EBiDAN】 フジテレビ系「2026 FNS歌謡祭 第２夜」（武藤・吉澤）",
-      "when": "12/9",
-      "todo": "放送・配信時間を確認",
-      "source": "MEDIA",
-      "url": "https://genjibu.jp/news/detail/2540"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-10002426-2026-12-09-HAPPY-BiRTHDAY-",
-      "type": "誕生日",
-      "icon": "🎂",
-      "title": "【HAPPY BiRTHDAY!】高桑真之",
-      "date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "お祝い情報を確認",
-      "who": "Lienel",
-      "oshi": "ebidan",
-      "group_key": "lienel",
-      "group_name": "Lienel",
-      "group_keys": [
-        "lienel"
-      ],
-      "group_names": [
-        "Lienel"
-      ],
-      "what": "【HAPPY BiRTHDAY!】高桑真之",
-      "when": "12/9",
-      "todo": "お祝い情報を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/10002426"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50000299-2026-12-09-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "【杢代和人】水曜プラチナイト「仮面教師～妻を亡くしたその日から」",
-      "date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "原因は自分にある。",
-      "oshi": "ebidan",
-      "group_key": "genjibu",
-      "group_name": "原因は自分にある。",
-      "group_keys": [
-        "genjibu"
-      ],
-      "group_names": [
-        "原因は自分にある。"
-      ],
-      "what": "【杢代和人】水曜プラチナイト「仮面教師～妻を亡くしたその日から」",
-      "when": "12/9",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50000299"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50000360-2026-12-09-GERA-Sakurashimeji-",
-      "type": "予定",
-      "icon": "📌",
-      "title": "ラジオアプリGERA「Sakurashimejiの花修行」",
-      "date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "詳細を確認",
-      "who": "Sakurashimeji",
-      "oshi": "ebidan",
-      "group_key": "sakurashimeji",
-      "group_name": "Sakurashimeji",
-      "group_keys": [
-        "sakurashimeji"
-      ],
-      "group_names": [
-        "Sakurashimeji"
-      ],
-      "what": "ラジオアプリGERA「Sakurashimejiの花修行」",
-      "when": "12/9",
-      "todo": "詳細を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50000360"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50000714-2026-12-09-",
-      "type": "イベント",
-      "icon": "🎟️",
-      "title": "【竹野世梛】ミュージカル「南くんの恋人」",
-      "date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "公演・出演情報を確認",
-      "who": "ICEx",
-      "oshi": "ebidan",
-      "group_key": "icex",
-      "group_name": "ICEx",
-      "group_keys": [
-        "icex"
-      ],
-      "group_names": [
-        "ICEx"
-      ],
-      "what": "【竹野世梛】ミュージカル「南くんの恋人」",
-      "when": "12/9",
-      "todo": "公演・出演情報を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50000714"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50001109-2026-12-09-MBS-A-",
-      "type": "出演",
-      "icon": "📻",
-      "title": "【田中雅功】MBSラジオ「ヤングタウンA水曜日」",
-      "date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "Sakurashimeji",
-      "oshi": "ebidan",
-      "group_key": "sakurashimeji",
-      "group_name": "Sakurashimeji",
-      "group_keys": [
-        "sakurashimeji"
-      ],
-      "group_names": [
-        "Sakurashimeji"
-      ],
-      "what": "【田中雅功】MBSラジオ「ヤングタウンA水曜日」",
-      "when": "12/9",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50001109"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50001143-2026-12-09-TBS-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "【塩﨑太智】TBS「よるのブランチ」",
-      "date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "M!LK",
-      "oshi": "ebidan",
-      "group_key": "milk",
-      "group_name": "M!LK",
-      "group_keys": [
-        "milk"
-      ],
-      "group_names": [
-        "M!LK"
-      ],
-      "what": "【塩﨑太智】TBS「よるのブランチ」",
-      "when": "12/9",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50001143"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50001421-2026-12-09-2026-FNS-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "フジテレビ系「2026 FNS 歌謡祭 第２夜」",
-      "date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "超特急",
-      "oshi": "ebidan",
-      "group_key": "bullettrain",
-      "group_name": "超特急",
-      "group_keys": [
-        "bullettrain"
-      ],
-      "group_names": [
-        "超特急"
-      ],
-      "what": "フジテレビ系「2026 FNS 歌謡祭 第２夜」",
-      "when": "12/9",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50001421"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50001655-2026-12-09-9-2-SP-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "【曽野舜太】テレビ朝日「くりぃむクイズ ミラクル9 2時間SP」",
-      "date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "M!LK",
-      "oshi": "ebidan",
-      "group_key": "milk",
-      "group_name": "M!LK",
-      "group_keys": [
-        "milk"
-      ],
-      "group_names": [
-        "M!LK"
-      ],
-      "what": "【曽野舜太】テレビ朝日「くりぃむクイズ ミラクル9 2時間SP」",
-      "when": "12/9",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50001655"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50001721-2026-12-09-TBS-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "TBS系「よるのブランチ」",
-      "date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "ICEx",
-      "oshi": "ebidan",
-      "group_key": "icex",
-      "group_name": "ICEx",
-      "group_keys": [
-        "icex"
-      ],
-      "group_names": [
-        "ICEx"
-      ],
-      "what": "TBS系「よるのブランチ」",
-      "when": "12/9",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50001721"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50001731-2026-12-09-FINEBOYS-1-",
-      "type": "発売",
-      "icon": "📖",
-      "title": "【武田創世】「FINEBOYS 1月号」",
-      "date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "発売情報を確認",
-      "who": "Lienel",
-      "oshi": "ebidan",
-      "group_key": "lienel",
-      "group_name": "Lienel",
-      "group_keys": [
-        "lienel"
-      ],
-      "group_names": [
-        "Lienel"
-      ],
-      "what": "【武田創世】「FINEBOYS 1月号」",
-      "when": "12/9",
-      "todo": "発売情報を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50001731"
-    },
     {
       "id": "https-genjibu-jp-news-detail-2572",
       "type": "締切",
@@ -304,28 +22,6 @@
       "todo": "期限までに確認・申込",
       "source": "NEWS",
       "url": "https://genjibu.jp/news/detail/2572"
-    },
-    {
-      "id": "https-genjibu-jp-news-detail-2570",
-      "type": "予定",
-      "icon": "📌",
-      "title": "ゲンジブ観測所会報誌「観測秘録 vol.3」発行決定！",
-      "date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "time": "23:59",
-      "urgency": "normal",
-      "action": "詳細を確認",
-      "who": "原因は自分にある。",
-      "oshi": "genjibu",
-      "group_key": null,
-      "group_name": null,
-      "group_keys": [],
-      "group_names": [],
-      "what": "ゲンジブ観測所会報誌「観測秘録 vol.3」発行決定！",
-      "when": "12/10 23:59",
-      "todo": "詳細を確認",
-      "source": "NEWS",
-      "url": "https://genjibu.jp/news/detail/2570"
     },
     {
       "id": "https-ebidan-jp-schedule-detail-50000593-2026-12-10-EBiDAN-TV-DAN-DAN-EBiDAN-",
@@ -1846,6 +1542,32 @@
       "todo": "放送時間を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50001643"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001753-2026-12-16-JFN-38-TOKYO-FM-SCHOOL-OF-LOCK-",
+      "type": "出演",
+      "icon": "📻",
+      "title": "【芳賀柊斗／高岡ミロ／森田璃空】JFN系列全国38局ネット番組 TOKYO FM「SCHOOL OF LOCK!」",
+      "date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "Lienel",
+      "oshi": "ebidan",
+      "group_key": "lienel",
+      "group_name": "Lienel",
+      "group_keys": [
+        "lienel"
+      ],
+      "group_names": [
+        "Lienel"
+      ],
+      "what": "【芳賀柊斗／高岡ミロ／森田璃空】JFN系列全国38局ネット番組 TOKYO FM「SCHOOL OF LOCK!」",
+      "when": "12/16",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001753"
     },
     {
       "id": "https-genjibu-jp-news-detail-2463",
