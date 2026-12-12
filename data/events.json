@@ -1,136 +1,6 @@
 {
-  "updated_at": "2026-12-11T19:51:44.085948+09:00",
+  "updated_at": "2026-12-12T12:58:54.816397+09:00",
   "events": [
-    {
-      "id": "https-ebidan-jp-schedule-detail-10006735-2026-12-11-CS-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "【ユーキ】 CS日テレプラス「松原タニシと超特急ユーキのいきなりホラー旅」",
-      "date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "超特急",
-      "oshi": "ebidan",
-      "group_key": "bullettrain",
-      "group_name": "超特急",
-      "group_keys": [
-        "bullettrain"
-      ],
-      "group_names": [
-        "超特急"
-      ],
-      "what": "【ユーキ】 CS日テレプラス「松原タニシと超特急ユーキのいきなりホラー旅」",
-      "when": "12/11",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/10006735"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50000808-2026-12-11-TOKYO-MX-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "【吉田仁人／池田彪馬】TOKYO MX金曜ドラマ「溺愛 ～ 実は、最強ヒーロー ～」",
-      "date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "M!LK",
-      "oshi": "ebidan",
-      "group_key": "milk",
-      "group_name": "M!LK",
-      "group_keys": [
-        "milk"
-      ],
-      "group_names": [
-        "M!LK"
-      ],
-      "what": "【吉田仁人／池田彪馬】TOKYO MX金曜ドラマ「溺愛 ～ 実は、最強ヒーロー ～」",
-      "when": "12/11",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50000808"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50001381-2026-12-11-",
-      "type": "出演",
-      "icon": "🎬",
-      "title": "【ハル】映画「羊の皮を着たケモノ」",
-      "date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "公開・上映情報を確認",
-      "who": "超特急",
-      "oshi": "ebidan",
-      "group_key": "bullettrain",
-      "group_name": "超特急",
-      "group_keys": [
-        "bullettrain"
-      ],
-      "group_names": [
-        "超特急"
-      ],
-      "what": "【ハル】映画「羊の皮を着たケモノ」",
-      "when": "12/11",
-      "todo": "公開・上映情報を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50001381"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50001467-2026-12-11-mini-1-",
-      "type": "発売",
-      "icon": "📖",
-      "title": "「mini 1月号」",
-      "date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "発売情報を確認",
-      "who": "超特急",
-      "oshi": "ebidan",
-      "group_key": "bullettrain",
-      "group_name": "超特急",
-      "group_keys": [
-        "bullettrain"
-      ],
-      "group_names": [
-        "超特急"
-      ],
-      "what": "「mini 1月号」",
-      "when": "12/11",
-      "todo": "発売情報を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50001467"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50001729-2026-12-11-TAKUYA-FUMIYA-2026-",
-      "type": "ライブ",
-      "icon": "🎤",
-      "title": "【TAKUYA／FUMIYA】「東京コミックコンベンション2026」",
-      "date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "会場・開演時刻を確認",
-      "who": "BUDDiiS",
-      "oshi": "ebidan",
-      "group_key": "buddiis",
-      "group_name": "BUDDiiS",
-      "group_keys": [
-        "buddiis"
-      ],
-      "group_names": [
-        "BUDDiiS"
-      ],
-      "what": "【TAKUYA／FUMIYA】「東京コミックコンベンション2026」",
-      "when": "12/11",
-      "todo": "会場・開演時刻を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50001729"
-    },
     {
       "id": "https-ebidan-jp-schedule-detail-10005646-2026-12-12-M-LK-ARENA-TOUR-2026-2027-",
       "type": "ライブ",
@@ -518,6 +388,28 @@
       "url": "https://ebidan.jp/schedule/detail/50001757"
     },
     {
+      "id": "https-genjibu-jp-news-detail-2576",
+      "type": "締切",
+      "icon": "⏰",
+      "title": "「GNJB FC Limited Tour Laboratory – Ne」ご来場のお客様へ 大倉 空人/小泉 光咲/桜木 雅哉/長野 凌大/武藤 潤/杢代 和人/吉澤 要人",
+      "date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "time": "終日",
+      "urgency": "important",
+      "action": "期限までに確認・申込",
+      "who": "原因は自分にある。",
+      "oshi": "genjibu",
+      "group_key": null,
+      "group_name": null,
+      "group_keys": [],
+      "group_names": [],
+      "what": "「GNJB FC Limited Tour Laboratory – Ne」ご来場のお客様へ 大倉 空人/小泉 光咲/桜木 雅哉/長野 凌大/武藤 潤/杢代 和人/吉澤 要人",
+      "when": "12/12",
+      "todo": "期限までに確認・申込",
+      "source": "NEWS",
+      "url": "https://genjibu.jp/news/detail/2576"
+    },
+    {
       "id": "https-genjibu-jp-news-detail-2419",
       "type": "締切",
       "icon": "⏰",
@@ -864,28 +756,6 @@
       "todo": "会場・開演時刻を確認",
       "source": "NEWS",
       "url": "https://genjibu.jp/news/detail/2573"
-    },
-    {
-      "id": "https-genjibu-jp-news-detail-2569",
-      "type": "締切",
-      "icon": "⏰",
-      "title": "原因は自分にある。「GNJB FC Limited Tour Laboratory – Ne」オフィシャルグッズ会場販売＆オンライン整理券配布のお知らせ 大倉 空人/小泉 光咲/桜木 雅哉/長野 凌大/武藤 潤/杢代 和人/吉澤 要人",
-      "date": "2026-12-13",
-      "end_date": "2026-12-13",
-      "time": "終日",
-      "urgency": "important",
-      "action": "期限までに確認・申込",
-      "who": "原因は自分にある。",
-      "oshi": "genjibu",
-      "group_key": null,
-      "group_name": null,
-      "group_keys": [],
-      "group_names": [],
-      "what": "原因は自分にある。「GNJB FC Limited Tour Laboratory – Ne」オフィシャルグッズ会場販売＆オンライン整理券配布のお知らせ 大倉 空人/小泉 光咲/桜木 雅哉/長野 凌大/武藤 潤/杢代 和人/吉澤 要人",
-      "when": "12/13",
-      "todo": "期限までに確認・申込",
-      "source": "NEWS",
-      "url": "https://genjibu.jp/news/detail/2569"
     },
     {
       "id": "https-ebidan-jp-schedule-detail-50000399-2026-12-14-QR-",
@@ -1576,36 +1446,6 @@
       "todo": "放送時間を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50000487"
-    },
-    {
-      "id": "https-ebidan-jp-news-detail-21137513",
-      "type": "出演",
-      "icon": "📺",
-      "title": "ICEx 【竹野世梛・八神遼介 出演】文化放送特別番組『EBiDAN15周年記念！YES！鍋パーティー2026』",
-      "date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送・配信時間を確認",
-      "who": "超特急 / BUDDiiS / ICEx",
-      "oshi": "ebidan",
-      "group_key": null,
-      "group_name": "超特急 / BUDDiiS / ICEx",
-      "group_keys": [
-        "bullettrain",
-        "buddiis",
-        "icex"
-      ],
-      "group_names": [
-        "超特急",
-        "BUDDiiS",
-        "ICEx"
-      ],
-      "what": "ICEx 【竹野世梛・八神遼介 出演】文化放送特別番組『EBiDAN15周年記念！YES！鍋パーティー2026』",
-      "when": "12/18",
-      "todo": "放送・配信時間を確認",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21137513"
     },
     {
       "id": "https-ebidan-jp-schedule-detail-10006736-2026-12-18-CS-",
@@ -3126,28 +2966,6 @@
       "url": "https://ebidan.jp/schedule/detail/50000488"
     },
     {
-      "id": "https-ebidan-jp-news-detail-21137554",
-      "type": "出演",
-      "icon": "📺",
-      "title": "ICEx MARITHÉ + FRANÇOIS GIRBAUDにて阿久根温世「1日店長イベント」開催決定！",
-      "date": "2026-12-25",
-      "end_date": "2026-12-25",
-      "time": "09:00",
-      "urgency": "normal",
-      "action": "放送・配信時間を確認",
-      "who": "ICEx",
-      "oshi": "ebidan",
-      "group_key": "icex",
-      "group_name": "ICEx",
-      "group_keys": [],
-      "group_names": [],
-      "what": "ICEx MARITHÉ + FRANÇOIS GIRBAUDにて阿久根温世「1日店長イベント」開催決定！",
-      "when": "12/25 09:00",
-      "todo": "放送・配信時間を確認",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21137554"
-    },
-    {
       "id": "https-ebidan-jp-news-detail-21137276",
       "type": "締切",
       "icon": "⏰",
@@ -4228,6 +4046,28 @@
       "todo": "放送・配信時間を確認",
       "source": "MEDIA",
       "url": "https://genjibu.jp/news/detail/2525"
+    },
+    {
+      "id": "https-ebidan-jp-news-detail-9099436",
+      "type": "配信予兆",
+      "icon": "🔴",
+      "title": "Sakurashimeji 『Sakurashimeji Hall Tour 2027 \"soup\"』U-NEXTにて独占ライブ配信決定！",
+      "date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "time": "17:00",
+      "urgency": "urgent",
+      "action": "Instagram / YouTubeを確認",
+      "who": "Sakurashimeji",
+      "oshi": "ebidan",
+      "group_key": "sakurashimeji",
+      "group_name": "Sakurashimeji",
+      "group_keys": [],
+      "group_names": [],
+      "what": "Sakurashimeji 『Sakurashimeji Hall Tour 2027 \"soup\"』U-NEXTにて独占ライブ配信決定！",
+      "when": "1/24 17:00",
+      "todo": "Instagram / YouTubeを確認",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/9099436"
     },
     {
       "id": "https-genjibu-jp-news-detail-2570",
