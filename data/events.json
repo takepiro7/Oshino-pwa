@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T08:44:24.986460+09:00",
+  "updated_at": "2026-12-14T20:02:16.943879+09:00",
   "events": [
     {
       "id": "https-ebidan-jp-schedule-detail-50000399-2026-12-14-QR-",
@@ -78,28 +78,6 @@
       "todo": "放送時間を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50000689"
-    },
-    {
-      "id": "https-ebidan-jp-news-detail-21136340",
-      "type": "出演",
-      "icon": "📺",
-      "title": "M!LK 【曽野舜太】日本テレビ「X秒後の新世界」出演決定！",
-      "date": "2026-12-15",
-      "end_date": "2026-12-15",
-      "time": "22:00",
-      "urgency": "normal",
-      "action": "放送・配信時間を確認",
-      "who": "M!LK",
-      "oshi": "ebidan",
-      "group_key": "milk",
-      "group_name": "M!LK",
-      "group_keys": [],
-      "group_names": [],
-      "what": "M!LK 【曽野舜太】日本テレビ「X秒後の新世界」出演決定！",
-      "when": "12/15 22:00",
-      "todo": "放送・配信時間を確認",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21136340"
     },
     {
       "id": "https-ebidan-jp-schedule-detail-10000768-2026-12-15-HAPPY-BiRTHDAY-",
@@ -230,6 +208,84 @@
       "todo": "放送時間を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50000928"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001772-2026-12-15-X-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【曽野舜太】日本テレビ「X秒後の新世界」",
+      "date": "2026-12-15",
+      "end_date": "2026-12-15",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【曽野舜太】日本テレビ「X秒後の新世界」",
+      "when": "12/15",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001772"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001781-2026-12-15-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "フジテレビ系「ノンストップ！」",
+      "date": "2026-12-15",
+      "end_date": "2026-12-15",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "フジテレビ系「ノンストップ！」",
+      "when": "12/15",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001781"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001782-2026-12-15-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【リョウガ】フジテレビ系「超調査チューズデイ」",
+      "date": "2026-12-15",
+      "end_date": "2026-12-15",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【リョウガ】フジテレビ系「超調査チューズデイ」",
+      "when": "12/15",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001782"
     },
     {
       "id": "https-ebidan-jp-schedule-detail-50000300-2026-12-16-",
@@ -414,26 +470,30 @@
       "url": "https://ebidan.jp/schedule/detail/50001758"
     },
     {
-      "id": "https-genjibu-jp-news-detail-2572",
-      "type": "締切",
-      "icon": "⏰",
-      "title": "「GNJB FC Limited Tour Laboratory - Ne」 愛知・大阪公演 チケットトレード情報 大倉 空人/小泉 光咲/桜木 雅哉/長野 凌大/武藤 潤/杢代 和人/吉澤 要人",
-      "date": "2026-12-17",
-      "end_date": "2026-12-17",
-      "time": "14:15",
-      "urgency": "important",
-      "action": "期限までに確認・申込",
-      "who": "原因は自分にある。",
-      "oshi": "genjibu",
-      "group_key": null,
-      "group_name": null,
-      "group_keys": [],
-      "group_names": [],
-      "what": "「GNJB FC Limited Tour Laboratory - Ne」 愛知・大阪公演 チケットトレード情報 大倉 空人/小泉 光咲/桜木 雅哉/長野 凌大/武藤 潤/杢代 和人/吉澤 要人",
-      "when": "12/17 14:15",
-      "todo": "期限までに確認・申込",
-      "source": "NEWS",
-      "url": "https://genjibu.jp/news/detail/2572"
+      "id": "https-ebidan-jp-schedule-detail-50001777-2026-12-16-FUMINORI-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【FUMINORI】フジテレビ系「奇跡体験！アンビリバボー」",
+      "date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "BUDDiiS",
+      "oshi": "ebidan",
+      "group_key": "buddiis",
+      "group_name": "BUDDiiS",
+      "group_keys": [
+        "buddiis"
+      ],
+      "group_names": [
+        "BUDDiiS"
+      ],
+      "what": "【FUMINORI】フジテレビ系「奇跡体験！アンビリバボー」",
+      "when": "12/16",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001777"
     },
     {
       "id": "https-genjibu-jp-news-detail-2574",
@@ -702,6 +762,32 @@
       "url": "https://ebidan.jp/schedule/detail/50001722"
     },
     {
+      "id": "https-ebidan-jp-schedule-detail-50001773-2026-12-17-TBS-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【タカシ】TBS系「ニンゲン観察バラエティ モニタリング」",
+      "date": "2026-12-17",
+      "end_date": "2026-12-17",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【タカシ】TBS系「ニンゲン観察バラエティ モニタリング」",
+      "when": "12/17",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001773"
+    },
+    {
       "id": "https-ebidan-jp-schedule-detail-50001231-2026-12-17-NHK-E-NHK-",
       "type": "出演",
       "icon": "📺",
@@ -780,26 +866,26 @@
       "url": "https://ebidan.jp/schedule/detail/50000487"
     },
     {
-      "id": "https-ebidan-jp-news-detail-21137735",
-      "type": "ライブ",
-      "icon": "🎤",
-      "title": "ICEx 「ニコニコニコイチ」Pre-add/Pre-saveキャンペーン開始！",
+      "id": "https-genjibu-jp-news-detail-2580",
+      "type": "締切",
+      "icon": "⏰",
+      "title": "「GNJB FC Limited Tour Laboratory - Ne」 福岡・東京公演 チケットトレード情報 大倉 空人/小泉 光咲/桜木 雅哉/長野 凌大/武藤 潤/杢代 和人/吉澤 要人",
       "date": "2026-12-18",
       "end_date": "2026-12-18",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "会場・開演時刻を確認",
-      "who": "ICEx",
-      "oshi": "ebidan",
-      "group_key": "icex",
-      "group_name": "ICEx",
+      "time": "18:00",
+      "urgency": "important",
+      "action": "期限までに確認・申込",
+      "who": "原因は自分にある。",
+      "oshi": "genjibu",
+      "group_key": null,
+      "group_name": null,
       "group_keys": [],
       "group_names": [],
-      "what": "ICEx 「ニコニコニコイチ」Pre-add/Pre-saveキャンペーン開始！",
-      "when": "12/18",
-      "todo": "会場・開演時刻を確認",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21137735"
+      "what": "「GNJB FC Limited Tour Laboratory - Ne」 福岡・東京公演 チケットトレード情報 大倉 空人/小泉 光咲/桜木 雅哉/長野 凌大/武藤 潤/杢代 和人/吉澤 要人",
+      "when": "12/18 18:00",
+      "todo": "期限までに確認・申込",
+      "source": "NEWS",
+      "url": "https://genjibu.jp/news/detail/2580"
     },
     {
       "id": "https-ebidan-jp-schedule-detail-10006736-2026-12-18-CS-",
@@ -930,6 +1016,54 @@
       "todo": "放送時間を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50001759"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001774-2026-12-18-02-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "日本テレビ「バズリズム02」",
+      "date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "原因は自分にある。",
+      "oshi": "ebidan",
+      "group_key": "genjibu",
+      "group_name": "原因は自分にある。",
+      "group_keys": [
+        "genjibu"
+      ],
+      "group_names": [
+        "原因は自分にある。"
+      ],
+      "what": "日本テレビ「バズリズム02」",
+      "when": "12/18",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001774"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001778-2026-12-18-EBiDAN-RADiO-EBiDAN15-YES-2026-",
+      "type": "出演",
+      "icon": "📻",
+      "title": "EBiDAN RADiO 文化放送「EBiDAN15周年記念！YES！鍋パーティー2026」",
+      "date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "EBiDAN",
+      "oshi": "ebidan",
+      "group_key": null,
+      "group_name": "EBiDAN",
+      "group_keys": [],
+      "group_names": [],
+      "what": "EBiDAN RADiO 文化放送「EBiDAN15周年記念！YES！鍋パーティー2026」",
+      "when": "12/18",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001778"
     },
     {
       "id": "https-ebidan-jp-schedule-detail-10001442-2026-12-19-HAPPY-BiRTHDAY-EIKU",
@@ -1218,26 +1352,30 @@
       "url": "https://ebidan.jp/schedule/detail/50001536"
     },
     {
-      "id": "https-genjibu-jp-news-detail-2571",
-      "type": "締切",
-      "icon": "⏰",
-      "title": "「LIVE TOUR 2027 深溟」『＋KIRARI』会員先行 大倉 空人/小泉 光咲/桜木 雅哉/長野 凌大/武藤 潤/杢代 和人/吉澤 要人",
-      "date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "time": "14:00",
-      "urgency": "important",
-      "action": "期限までに確認・申込",
-      "who": "原因は自分にある。",
-      "oshi": "genjibu",
-      "group_key": null,
-      "group_name": null,
-      "group_keys": [],
-      "group_names": [],
-      "what": "「LIVE TOUR 2027 深溟」『＋KIRARI』会員先行 大倉 空人/小泉 光咲/桜木 雅哉/長野 凌大/武藤 潤/杢代 和人/吉澤 要人",
-      "when": "12/20 14:00",
-      "todo": "期限までに確認・申込",
-      "source": "NEWS",
-      "url": "https://genjibu.jp/news/detail/2571"
+      "id": "https-ebidan-jp-schedule-detail-50001775-2026-12-19-EIKU-PITARI-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【EIKU】フジテレビ系「PITARI」",
+      "date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ONE N' ONLY",
+      "oshi": "ebidan",
+      "group_key": "onenonly",
+      "group_name": "ONE N' ONLY",
+      "group_keys": [
+        "onenonly"
+      ],
+      "group_names": [
+        "ONE N' ONLY"
+      ],
+      "what": "【EIKU】フジテレビ系「PITARI」",
+      "when": "12/19",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001775"
     },
     {
       "id": "https-genjibu-jp-news-detail-2464",
@@ -1260,6 +1398,28 @@
       "todo": "会場・開演時刻を確認",
       "source": "LIVE",
       "url": "https://genjibu.jp/news/detail/2464"
+    },
+    {
+      "id": "https-ebidan-jp-news-detail-21138192",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "ICEx 「ICEx COOLer WORLD Vol.3」オフィシャルグッズ＆PHOTO SET 会場販売のお知らせ",
+      "date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "ICEx",
+      "oshi": "ebidan",
+      "group_key": "icex",
+      "group_name": "ICEx",
+      "group_keys": [],
+      "group_names": [],
+      "what": "ICEx 「ICEx COOLer WORLD Vol.3」オフィシャルグッズ＆PHOTO SET 会場販売のお知らせ",
+      "when": "12/20",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/21138192"
     },
     {
       "id": "https-ebidan-jp-schedule-detail-10001656-2026-12-20-HAPPY-BiRTHDAY-SEIYA",
@@ -1470,26 +1630,30 @@
       "url": "https://ebidan.jp/schedule/detail/50001218"
     },
     {
-      "id": "https-ebidan-jp-news-detail-21137619",
-      "type": "締切",
-      "icon": "⏰",
-      "title": "ICEx 4th Anniversary Concert 2027 \"FUN FUN COOLer\" 開催決定！",
-      "date": "2026-12-21",
-      "end_date": "2026-12-21",
-      "time": "17:00",
-      "urgency": "important",
-      "action": "期限までに確認・申込",
-      "who": "ICEx",
+      "id": "https-ebidan-jp-schedule-detail-50001776-2026-12-20-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【宮本琉成】テレ東系列「ポケモンとどこいく！？」",
+      "date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "iiONDO",
       "oshi": "ebidan",
-      "group_key": "icex",
-      "group_name": "ICEx",
-      "group_keys": [],
-      "group_names": [],
-      "what": "ICEx 4th Anniversary Concert 2027 \"FUN FUN COOLer\" 開催決定！",
-      "when": "12/21 17:00",
-      "todo": "期限までに確認・申込",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21137619"
+      "group_key": "iiondo",
+      "group_name": "iiONDO",
+      "group_keys": [
+        "iiondo"
+      ],
+      "group_names": [
+        "iiONDO"
+      ],
+      "what": "【宮本琉成】テレ東系列「ポケモンとどこいく！？」",
+      "when": "12/20",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001776"
     },
     {
       "id": "https-ebidan-jp-schedule-detail-50000400-2026-12-21-QR-",
@@ -2320,28 +2484,6 @@
       "url": "https://ebidan.jp/schedule/detail/50000488"
     },
     {
-      "id": "https-ebidan-jp-news-detail-1110310",
-      "type": "ライブ",
-      "icon": "🎤",
-      "title": "超特急 15th Anniversary Special Event「超特急×DISH//」SOLD OUT",
-      "date": "2026-12-25",
-      "end_date": "2026-12-25",
-      "time": "13:00",
-      "urgency": "normal",
-      "action": "会場・開演時刻を確認",
-      "who": "超特急",
-      "oshi": "ebidan",
-      "group_key": "bullettrain",
-      "group_name": "超特急",
-      "group_keys": [],
-      "group_names": [],
-      "what": "超特急 15th Anniversary Special Event「超特急×DISH//」SOLD OUT",
-      "when": "12/25 13:00",
-      "todo": "会場・開演時刻を確認",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/1110310"
-    },
-    {
       "id": "https-genjibu-jp-news-detail-2465",
       "type": "ライブ",
       "icon": "🎤",
@@ -2362,6 +2504,28 @@
       "todo": "会場・開演時刻を確認",
       "source": "LIVE",
       "url": "https://genjibu.jp/news/detail/2465"
+    },
+    {
+      "id": "https-ebidan-jp-news-detail-21138220",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "M!LK 【ご来場者へのご案内】M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」12月25日(金)大阪公演にご来場予定の皆さまへ",
+      "date": "2026-12-25",
+      "end_date": "2026-12-25",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [],
+      "group_names": [],
+      "what": "M!LK 【ご来場者へのご案内】M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」12月25日(金)大阪公演にご来場予定の皆さまへ",
+      "when": "12/25",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/21138220"
     },
     {
       "id": "https-ebidan-jp-schedule-detail-10005648-2026-12-25-M-LK-ARENA-TOUR-2026-2027-",
@@ -3380,26 +3544,26 @@
       "url": "https://genjibu.jp/news/detail/2525"
     },
     {
-      "id": "https-ebidan-jp-news-detail-21137919",
-      "type": "出演",
-      "icon": "📺",
-      "title": "ICEx 【八神遼介 W主演】ABCテレビ『睨めば恋』",
-      "date": "2027-01-23",
-      "end_date": "2027-01-23",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送・配信時間を確認",
-      "who": "ICEx",
+      "id": "https-ebidan-jp-news-detail-21138264",
+      "type": "締切",
+      "icon": "⏰",
+      "title": "Lienel メジャー3rdシングル「ラブ！ディスコティック」発売記念 あけおめ撮影会 開催決定！",
+      "date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "time": "12:00",
+      "urgency": "important",
+      "action": "期限までに確認・申込",
+      "who": "Lienel",
       "oshi": "ebidan",
-      "group_key": "icex",
-      "group_name": "ICEx",
+      "group_key": "lienel",
+      "group_name": "Lienel",
       "group_keys": [],
       "group_names": [],
-      "what": "ICEx 【八神遼介 W主演】ABCテレビ『睨めば恋』",
-      "when": "1/23",
-      "todo": "放送・配信時間を確認",
+      "what": "Lienel メジャー3rdシングル「ラブ！ディスコティック」発売記念 あけおめ撮影会 開催決定！",
+      "when": "1/10 12:00",
+      "todo": "期限までに確認・申込",
       "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21137919"
+      "url": "https://ebidan.jp/news/detail/21138264"
     },
     {
       "id": "https-genjibu-jp-news-detail-2570",
@@ -3424,6 +3588,28 @@
       "url": "https://genjibu.jp/news/detail/2570"
     },
     {
+      "id": "https-genjibu-jp-news-detail-2581",
+      "type": "発売",
+      "icon": "💿",
+      "title": "【EBiDAN】EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より予約受付開始！封入特典/店舗別購入者特典の絵柄を発表！ 大倉 空人/小泉 光咲/桜木 雅哉/長野 ",
+      "date": "2027-02-10",
+      "end_date": "2027-02-10",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "発売・購入情報を確認",
+      "who": "原因は自分にある。",
+      "oshi": "genjibu",
+      "group_key": null,
+      "group_name": null,
+      "group_keys": [],
+      "group_names": [],
+      "what": "【EBiDAN】EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より予約受付開始！封入特典/店舗別購入者特典の絵柄を発表！ 大倉 空人/小泉 光咲/桜木 雅哉/長野 ",
+      "when": "2/10",
+      "todo": "発売・購入情報を確認",
+      "source": "NEWS",
+      "url": "https://genjibu.jp/news/detail/2581"
+    },
+    {
       "id": "https-genjibu-jp-news-detail-2543",
       "type": "出演",
       "icon": "📺",
@@ -3446,6 +3632,36 @@
       "url": "https://genjibu.jp/news/detail/2543"
     },
     {
+      "id": "https-ebidan-jp-news-detail-21138237",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "Lienel メジャー3rdシングル「ラブ！ディスコティック」 2027年2月24日(水)リリース決定！",
+      "date": "2027-02-24",
+      "end_date": "2027-02-24",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "M!LK / BUDDiiS / Lienel",
+      "oshi": "ebidan",
+      "group_key": null,
+      "group_name": "M!LK / BUDDiiS / Lienel",
+      "group_keys": [
+        "milk",
+        "buddiis",
+        "lienel"
+      ],
+      "group_names": [
+        "M!LK",
+        "BUDDiiS",
+        "Lienel"
+      ],
+      "what": "Lienel メジャー3rdシングル「ラブ！ディスコティック」 2027年2月24日(水)リリース決定！",
+      "when": "2/24",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/21138237"
+    },
+    {
       "id": "https-genjibu-jp-news-detail-2547",
       "type": "締切",
       "icon": "⏰",
@@ -3466,6 +3682,28 @@
       "todo": "期限までに確認・申込",
       "source": "EBIDAN",
       "url": "https://genjibu.jp/news/detail/2547"
+    },
+    {
+      "id": "https-ebidan-jp-news-detail-21138251",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "Lienel メジャー3rdシングル「ラブ！ディスコティック」発売記念イベント開催決定！",
+      "date": "2027-03-27",
+      "end_date": "2027-03-27",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "Lienel",
+      "oshi": "ebidan",
+      "group_key": "lienel",
+      "group_name": "Lienel",
+      "group_keys": [],
+      "group_names": [],
+      "what": "Lienel メジャー3rdシングル「ラブ！ディスコティック」発売記念イベント開催決定！",
+      "when": "3/27",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/21138251"
     }
   ]
 }
