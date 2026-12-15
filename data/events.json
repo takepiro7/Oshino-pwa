@@ -1,84 +1,6 @@
 {
-  "updated_at": "2026-12-14T20:02:16.943879+09:00",
+  "updated_at": "2026-12-15T17:34:53.882990+09:00",
   "events": [
-    {
-      "id": "https-ebidan-jp-schedule-detail-50000399-2026-12-14-QR-",
-      "type": "出演",
-      "icon": "📻",
-      "title": "【カイ／リョウガ】文化放送「稜海しました！超特急QR」",
-      "date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "超特急",
-      "oshi": "ebidan",
-      "group_key": "bullettrain",
-      "group_name": "超特急",
-      "group_keys": [
-        "bullettrain"
-      ],
-      "group_names": [
-        "超特急"
-      ],
-      "what": "【カイ／リョウガ】文化放送「稜海しました！超特急QR」",
-      "when": "12/14",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50000399"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50000540-2026-12-14-VS-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "「VS.超特急」",
-      "date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "超特急",
-      "oshi": "ebidan",
-      "group_key": "bullettrain",
-      "group_name": "超特急",
-      "group_keys": [
-        "bullettrain"
-      ],
-      "group_names": [
-        "超特急"
-      ],
-      "what": "「VS.超特急」",
-      "when": "12/14",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50000540"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50000689-2026-12-14-NAOYA-BS-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "【NAOYA】BS朝日「青と碧」",
-      "date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "ONE N' ONLY",
-      "oshi": "ebidan",
-      "group_key": "onenonly",
-      "group_name": "ONE N' ONLY",
-      "group_keys": [
-        "onenonly"
-      ],
-      "group_names": [
-        "ONE N' ONLY"
-      ],
-      "what": "【NAOYA】BS朝日「青と碧」",
-      "when": "12/14",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50000689"
-    },
     {
       "id": "https-ebidan-jp-schedule-detail-10000768-2026-12-15-HAPPY-BiRTHDAY-",
       "type": "誕生日",
@@ -496,6 +418,58 @@
       "url": "https://ebidan.jp/schedule/detail/50001777"
     },
     {
+      "id": "https-ebidan-jp-schedule-detail-50001783-2026-12-16-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【リョウガ／ユーキ】日本テレビ系「ヒルナンデス！」",
+      "date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【リョウガ／ユーキ】日本テレビ系「ヒルナンデス！」",
+      "when": "12/16",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001783"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001789-2026-12-16-TBS-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【タカシ】TBS系「ラヴィット！」",
+      "date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【タカシ】TBS系「ラヴィット！」",
+      "when": "12/16",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001789"
+    },
+    {
       "id": "https-genjibu-jp-news-detail-2574",
       "type": "ライブ",
       "icon": "🎤",
@@ -788,6 +762,32 @@
       "url": "https://ebidan.jp/schedule/detail/50001773"
     },
     {
+      "id": "https-ebidan-jp-schedule-detail-50001784-2026-12-17-TOKYO-FM-THE-TRAD-",
+      "type": "出演",
+      "icon": "📻",
+      "title": "【竹野世梛／八神遼介】TOKYO FM「THE TRAD」",
+      "date": "2026-12-17",
+      "end_date": "2026-12-17",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ICEx",
+      "oshi": "ebidan",
+      "group_key": "icex",
+      "group_name": "ICEx",
+      "group_keys": [
+        "icex"
+      ],
+      "group_names": [
+        "ICEx"
+      ],
+      "what": "【竹野世梛／八神遼介】TOKYO FM「THE TRAD」",
+      "when": "12/17",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001784"
+    },
+    {
       "id": "https-ebidan-jp-schedule-detail-50001231-2026-12-17-NHK-E-NHK-",
       "type": "出演",
       "icon": "📺",
@@ -1064,6 +1064,32 @@
       "todo": "放送時間を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50001778"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001785-2026-12-18-NHK-FM-",
+      "type": "出演",
+      "icon": "📻",
+      "title": "【大野遥斗】NHK-FM(さいたま放送局)「ひるどき！さいたま～ず」",
+      "date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "iiONDO",
+      "oshi": "ebidan",
+      "group_key": "iiondo",
+      "group_name": "iiONDO",
+      "group_keys": [
+        "iiondo"
+      ],
+      "group_names": [
+        "iiONDO"
+      ],
+      "what": "【大野遥斗】NHK-FM(さいたま放送局)「ひるどき！さいたま～ず」",
+      "when": "12/18",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001785"
     },
     {
       "id": "https-ebidan-jp-schedule-detail-10001442-2026-12-19-HAPPY-BiRTHDAY-EIKU",
@@ -1400,28 +1426,6 @@
       "url": "https://genjibu.jp/news/detail/2464"
     },
     {
-      "id": "https-ebidan-jp-news-detail-21138192",
-      "type": "ライブ",
-      "icon": "🎤",
-      "title": "ICEx 「ICEx COOLer WORLD Vol.3」オフィシャルグッズ＆PHOTO SET 会場販売のお知らせ",
-      "date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "会場・開演時刻を確認",
-      "who": "ICEx",
-      "oshi": "ebidan",
-      "group_key": "icex",
-      "group_name": "ICEx",
-      "group_keys": [],
-      "group_names": [],
-      "what": "ICEx 「ICEx COOLer WORLD Vol.3」オフィシャルグッズ＆PHOTO SET 会場販売のお知らせ",
-      "when": "12/20",
-      "todo": "会場・開演時刻を確認",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21138192"
-    },
-    {
       "id": "https-ebidan-jp-schedule-detail-10001656-2026-12-20-HAPPY-BiRTHDAY-SEIYA",
       "type": "誕生日",
       "icon": "🎂",
@@ -1654,6 +1658,72 @@
       "todo": "放送時間を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50001776"
+    },
+    {
+      "id": "https-ebidan-jp-news-detail-21138441",
+      "type": "締切",
+      "icon": "⏰",
+      "title": "M!LK M!LK「JINTO YOSHIDA 27th Birthday SPECIAL GOODS＆生写真セット」受注販売が決定!",
+      "date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "time": "17:00",
+      "urgency": "important",
+      "action": "期限までに確認・申込",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [],
+      "group_names": [],
+      "what": "M!LK M!LK「JINTO YOSHIDA 27th Birthday SPECIAL GOODS＆生写真セット」受注販売が決定!",
+      "when": "12/21 17:00",
+      "todo": "期限までに確認・申込",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/21138441"
+    },
+    {
+      "id": "https-ebidan-jp-news-detail-21138107",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "M!LK 【M!LK】TBS「CDTVライブ！ライブ！クリスマス年間ランキングFes.」出演決定！",
+      "date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "time": "18:00",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [],
+      "group_names": [],
+      "what": "M!LK 【M!LK】TBS「CDTVライブ！ライブ！クリスマス年間ランキングFes.」出演決定！",
+      "when": "12/21 18:00",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/21138107"
+    },
+    {
+      "id": "https-genjibu-jp-news-detail-2579",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "2026.12.21 TV 【EBiDAN】TBS系『CDTVライブ！ライブ！クリスマス年間ランキングFes.』（大倉・桜木・杢代）",
+      "date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "原因は自分にある。",
+      "oshi": "genjibu",
+      "group_key": null,
+      "group_name": null,
+      "group_keys": [],
+      "group_names": [],
+      "what": "2026.12.21 TV 【EBiDAN】TBS系『CDTVライブ！ライブ！クリスマス年間ランキングFes.』（大倉・桜木・杢代）",
+      "when": "12/21",
+      "todo": "会場・開演時刻を確認",
+      "source": "MEDIA",
+      "url": "https://genjibu.jp/news/detail/2579"
     },
     {
       "id": "https-ebidan-jp-schedule-detail-50000400-2026-12-21-QR-",
@@ -2506,28 +2576,6 @@
       "url": "https://genjibu.jp/news/detail/2465"
     },
     {
-      "id": "https-ebidan-jp-news-detail-21138220",
-      "type": "ライブ",
-      "icon": "🎤",
-      "title": "M!LK 【ご来場者へのご案内】M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」12月25日(金)大阪公演にご来場予定の皆さまへ",
-      "date": "2026-12-25",
-      "end_date": "2026-12-25",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "会場・開演時刻を確認",
-      "who": "M!LK",
-      "oshi": "ebidan",
-      "group_key": "milk",
-      "group_name": "M!LK",
-      "group_keys": [],
-      "group_names": [],
-      "what": "M!LK 【ご来場者へのご案内】M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」12月25日(金)大阪公演にご来場予定の皆さまへ",
-      "when": "12/25",
-      "todo": "会場・開演時刻を確認",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21138220"
-    },
-    {
       "id": "https-ebidan-jp-schedule-detail-10005648-2026-12-25-M-LK-ARENA-TOUR-2026-2027-",
       "type": "ライブ",
       "icon": "🎤",
@@ -3092,6 +3140,32 @@
       "url": "https://ebidan.jp/schedule/detail/50000678"
     },
     {
+      "id": "https-ebidan-jp-schedule-detail-50001786-2026-12-27-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【芳賀柊斗／近藤駿太】テレビ朝日「ゲームズ・ボンド」",
+      "date": "2026-12-27",
+      "end_date": "2026-12-27",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "Lienel",
+      "oshi": "ebidan",
+      "group_key": "lienel",
+      "group_name": "Lienel",
+      "group_keys": [
+        "lienel"
+      ],
+      "group_names": [
+        "Lienel"
+      ],
+      "what": "【芳賀柊斗／近藤駿太】テレビ朝日「ゲームズ・ボンド」",
+      "when": "12/27",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001786"
+    },
+    {
       "id": "https-ebidan-jp-schedule-detail-50000401-2026-12-28-QR-",
       "type": "出演",
       "icon": "📻",
@@ -3348,6 +3422,32 @@
       "url": "https://ebidan.jp/schedule/detail/50001616"
     },
     {
+      "id": "https-ebidan-jp-schedule-detail-50001787-2026-12-30-M-LK-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "フジテレビ「M!LKしようぜ！」",
+      "date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "フジテレビ「M!LKしようぜ！」",
+      "when": "12/30",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001787"
+    },
+    {
       "id": "https-genjibu-jp-news-detail-2553",
       "type": "出演",
       "icon": "📺",
@@ -3522,6 +3622,28 @@
       "url": "https://ebidan.jp/schedule/detail/50001233"
     },
     {
+      "id": "https-ebidan-jp-news-detail-21138437",
+      "type": "出演",
+      "icon": "📺",
+      "title": "Lienel 文化放送『Lienelが今日もうるさくてすみません』 2027年1月5日(火)より放送開始！",
+      "date": "2027-01-05",
+      "end_date": "2027-01-05",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送・配信時間を確認",
+      "who": "Lienel",
+      "oshi": "ebidan",
+      "group_key": "lienel",
+      "group_name": "Lienel",
+      "group_keys": [],
+      "group_names": [],
+      "what": "Lienel 文化放送『Lienelが今日もうるさくてすみません』 2027年1月5日(火)より放送開始！",
+      "when": "1/5",
+      "todo": "放送・配信時間を確認",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/21138437"
+    },
+    {
       "id": "https-genjibu-jp-news-detail-2525",
       "type": "出演",
       "icon": "📺",
@@ -3544,26 +3666,48 @@
       "url": "https://genjibu.jp/news/detail/2525"
     },
     {
-      "id": "https-ebidan-jp-news-detail-21138264",
-      "type": "締切",
-      "icon": "⏰",
-      "title": "Lienel メジャー3rdシングル「ラブ！ディスコティック」発売記念 あけおめ撮影会 開催決定！",
-      "date": "2027-01-10",
-      "end_date": "2027-01-10",
-      "time": "12:00",
-      "urgency": "important",
-      "action": "期限までに確認・申込",
-      "who": "Lienel",
+      "id": "https-ebidan-jp-news-detail-21138114",
+      "type": "出演",
+      "icon": "📺",
+      "title": "M!LK 【M!LK】2027年1月18日(月) Digital Single「Lie Lie Lie」配信リリース決定！さらに日本テレビ系日曜ドラマ『ディアマミー 俺たちの母ちゃんは、殺された。』主題歌に決定！",
+      "date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "time": "22:30",
+      "urgency": "normal",
+      "action": "放送・配信時間を確認",
+      "who": "M!LK",
       "oshi": "ebidan",
-      "group_key": "lienel",
-      "group_name": "Lienel",
+      "group_key": "milk",
+      "group_name": "M!LK",
       "group_keys": [],
       "group_names": [],
-      "what": "Lienel メジャー3rdシングル「ラブ！ディスコティック」発売記念 あけおめ撮影会 開催決定！",
-      "when": "1/10 12:00",
-      "todo": "期限までに確認・申込",
+      "what": "M!LK 【M!LK】2027年1月18日(月) Digital Single「Lie Lie Lie」配信リリース決定！さらに日本テレビ系日曜ドラマ『ディアマミー 俺たちの母ちゃんは、殺された。』主題歌に決定！",
+      "when": "1/17 22:30",
+      "todo": "放送・配信時間を確認",
       "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21138264"
+      "url": "https://ebidan.jp/news/detail/21138114"
+    },
+    {
+      "id": "https-ebidan-jp-news-detail-21138115",
+      "type": "キャンペーン",
+      "icon": "🎁",
+      "title": "M!LK 2027年1月18日配信リリース「Lie Lie Lie」 Pre-add / Pre-saveキャンペーン実施決定！",
+      "date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "time": "23:59",
+      "urgency": "normal",
+      "action": "参加・応募条件を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [],
+      "group_names": [],
+      "what": "M!LK 2027年1月18日配信リリース「Lie Lie Lie」 Pre-add / Pre-saveキャンペーン実施決定！",
+      "when": "1/17 23:59",
+      "todo": "参加・応募条件を確認",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/21138115"
     },
     {
       "id": "https-genjibu-jp-news-detail-2570",
@@ -3632,36 +3776,6 @@
       "url": "https://genjibu.jp/news/detail/2543"
     },
     {
-      "id": "https-ebidan-jp-news-detail-21138237",
-      "type": "ライブ",
-      "icon": "🎤",
-      "title": "Lienel メジャー3rdシングル「ラブ！ディスコティック」 2027年2月24日(水)リリース決定！",
-      "date": "2027-02-24",
-      "end_date": "2027-02-24",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "会場・開演時刻を確認",
-      "who": "M!LK / BUDDiiS / Lienel",
-      "oshi": "ebidan",
-      "group_key": null,
-      "group_name": "M!LK / BUDDiiS / Lienel",
-      "group_keys": [
-        "milk",
-        "buddiis",
-        "lienel"
-      ],
-      "group_names": [
-        "M!LK",
-        "BUDDiiS",
-        "Lienel"
-      ],
-      "what": "Lienel メジャー3rdシングル「ラブ！ディスコティック」 2027年2月24日(水)リリース決定！",
-      "when": "2/24",
-      "todo": "会場・開演時刻を確認",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21138237"
-    },
-    {
       "id": "https-genjibu-jp-news-detail-2547",
       "type": "締切",
       "icon": "⏰",
@@ -3682,28 +3796,6 @@
       "todo": "期限までに確認・申込",
       "source": "EBIDAN",
       "url": "https://genjibu.jp/news/detail/2547"
-    },
-    {
-      "id": "https-ebidan-jp-news-detail-21138251",
-      "type": "ライブ",
-      "icon": "🎤",
-      "title": "Lienel メジャー3rdシングル「ラブ！ディスコティック」発売記念イベント開催決定！",
-      "date": "2027-03-27",
-      "end_date": "2027-03-27",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "会場・開演時刻を確認",
-      "who": "Lienel",
-      "oshi": "ebidan",
-      "group_key": "lienel",
-      "group_name": "Lienel",
-      "group_keys": [],
-      "group_names": [],
-      "what": "Lienel メジャー3rdシングル「ラブ！ディスコティック」発売記念イベント開催決定！",
-      "when": "3/27",
-      "todo": "会場・開演時刻を確認",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21138251"
     }
   ]
 }
