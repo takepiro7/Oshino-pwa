@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T00:38:24.799341+09:00",
+  "updated_at": "2026-12-19T05:04:05.443764+09:00",
   "events": [
     {
       "id": "https-ebidan-jp-news-detail-21139218",
@@ -422,28 +422,6 @@
       "todo": "期限までに確認・申込",
       "source": "EBIDAN",
       "url": "https://genjibu.jp/news/detail/2419"
-    },
-    {
-      "id": "https-genjibu-jp-news-detail-2573",
-      "type": "ライブ",
-      "icon": "🎤",
-      "title": "『GNJB FC Limited Tour Laboratory - Ne』ライブ会場限定Meet&Greetがあたるオンライン抽選会＆終演後期間限定『トレーディングカード』がもらえるオンライン抽選会の開催が決定！ 大倉 空人/小泉 光咲/",
-      "date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "time": "18:00",
-      "urgency": "normal",
-      "action": "会場・開演時刻を確認",
-      "who": "原因は自分にある。",
-      "oshi": "genjibu",
-      "group_key": null,
-      "group_name": null,
-      "group_keys": [],
-      "group_names": [],
-      "what": "『GNJB FC Limited Tour Laboratory - Ne』ライブ会場限定Meet&Greetがあたるオンライン抽選会＆終演後期間限定『トレーディングカード』がもらえるオンライン抽選会の開催が決定！ 大倉 空人/小泉 光咲/",
-      "when": "12/20 18:00",
-      "todo": "会場・開演時刻を確認",
-      "source": "NEWS",
-      "url": "https://genjibu.jp/news/detail/2573"
     },
     {
       "id": "https-genjibu-jp-news-detail-2464",
