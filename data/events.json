@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T08:35:46.035104+09:00",
+  "updated_at": "2026-12-18T11:43:10.622301+09:00",
   "events": [
     {
       "id": "https-genjibu-jp-news-detail-2580",
@@ -22,28 +22,6 @@
       "todo": "期限までに確認・申込",
       "source": "NEWS",
       "url": "https://genjibu.jp/news/detail/2580"
-    },
-    {
-      "id": "https-ebidan-jp-news-detail-21138842",
-      "type": "締切",
-      "icon": "⏰",
-      "title": "M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」オフィシャルグッズ＆生写真セット 【12/25(金)、26(土) 大阪・大阪城ホール公演】会場販売＆整理券配布のお知らせ",
-      "date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "time": "18:30",
-      "urgency": "important",
-      "action": "期限までに確認・申込",
-      "who": "M!LK",
-      "oshi": "ebidan",
-      "group_key": "milk",
-      "group_name": "M!LK",
-      "group_keys": [],
-      "group_names": [],
-      "what": "M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」オフィシャルグッズ＆生写真セット 【12/25(金)、26(土) 大阪・大阪城ホール公演】会場販売＆整理券配布のお知らせ",
-      "when": "12/18 18:30",
-      "todo": "期限までに確認・申込",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21138842"
     },
     {
       "id": "https-ebidan-jp-news-detail-2012207",
@@ -292,6 +270,28 @@
       "todo": "放送時間を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50001785"
+    },
+    {
+      "id": "https-ebidan-jp-news-detail-9099890",
+      "type": "締切",
+      "icon": "⏰",
+      "title": "Sakurashimeji 「Sakurashimeji Hall Tour 2027 \"soup\"」追加販売決定",
+      "date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "time": "10:00",
+      "urgency": "important",
+      "action": "期限までに確認・申込",
+      "who": "Sakurashimeji",
+      "oshi": "ebidan",
+      "group_key": "sakurashimeji",
+      "group_name": "Sakurashimeji",
+      "group_keys": [],
+      "group_names": [],
+      "what": "Sakurashimeji 「Sakurashimeji Hall Tour 2027 \"soup\"」追加販売決定",
+      "when": "12/19 10:00",
+      "todo": "期限までに確認・申込",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/9099890"
     },
     {
       "id": "https-ebidan-jp-schedule-detail-10001442-2026-12-19-HAPPY-BiRTHDAY-EIKU",
@@ -2536,6 +2536,32 @@
       "todo": "放送時間を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50001786"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001808-2026-12-27-NHK-BS-Music-Genes-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "NHK BS「Music Genes～つながっていく音楽～」",
+      "date": "2026-12-27",
+      "end_date": "2026-12-27",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "SUPER★DRAGON",
+      "oshi": "ebidan",
+      "group_key": "superdragon",
+      "group_name": "SUPER★DRAGON",
+      "group_keys": [
+        "superdragon"
+      ],
+      "group_names": [
+        "SUPER★DRAGON"
+      ],
+      "what": "NHK BS「Music Genes～つながっていく音楽～」",
+      "when": "12/27",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001808"
     },
     {
       "id": "https-ebidan-jp-schedule-detail-50000401-2026-12-28-QR-",
