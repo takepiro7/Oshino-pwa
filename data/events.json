@@ -1,28 +1,6 @@
 {
-  "updated_at": "2026-12-19T11:40:44.829310+09:00",
+  "updated_at": "2026-12-19T17:38:19.298640+09:00",
   "events": [
-    {
-      "id": "https-ebidan-jp-news-detail-21139218",
-      "type": "締切",
-      "icon": "⏰",
-      "title": "BUDDiiS 西田祥出演｜舞台「マーダーミステリー Showcase 5人の証言Ⅲ」BUDDiiSLAND会員先行",
-      "date": "2026-12-19",
-      "end_date": "2026-12-19",
-      "time": "12:00",
-      "urgency": "important",
-      "action": "期限までに確認・申込",
-      "who": "BUDDiiS",
-      "oshi": "ebidan",
-      "group_key": "buddiis",
-      "group_name": "BUDDiiS",
-      "group_keys": [],
-      "group_names": [],
-      "what": "BUDDiiS 西田祥出演｜舞台「マーダーミステリー Showcase 5人の証言Ⅲ」BUDDiiSLAND会員先行",
-      "when": "12/19 12:00",
-      "todo": "期限までに確認・申込",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21139218"
-    },
     {
       "id": "https-ebidan-jp-schedule-detail-10001442-2026-12-19-HAPPY-BiRTHDAY-EIKU",
       "type": "誕生日",
@@ -2858,6 +2836,28 @@
       "todo": "発売・購入情報を確認",
       "source": "NEWS",
       "url": "https://genjibu.jp/news/detail/2581"
+    },
+    {
+      "id": "https-ebidan-jp-news-detail-21139793",
+      "type": "締切",
+      "icon": "⏰",
+      "title": "ICEx Fifth Concert Tour 2027 ''NICOx LAND'' SOLD OUT！",
+      "date": "2027-02-11",
+      "end_date": "2027-02-11",
+      "time": "17:00",
+      "urgency": "important",
+      "action": "期限までに確認・申込",
+      "who": "ICEx",
+      "oshi": "ebidan",
+      "group_key": "icex",
+      "group_name": "ICEx",
+      "group_keys": [],
+      "group_names": [],
+      "what": "ICEx Fifth Concert Tour 2027 ''NICOx LAND'' SOLD OUT！",
+      "when": "2/11 17:00",
+      "todo": "期限までに確認・申込",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/21139793"
     },
     {
       "id": "https-genjibu-jp-news-detail-2543",
