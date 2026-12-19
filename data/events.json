@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T08:38:45.929293+09:00",
+  "updated_at": "2026-12-19T11:40:44.829310+09:00",
   "events": [
     {
       "id": "https-ebidan-jp-news-detail-21139218",
@@ -2814,28 +2814,6 @@
       "todo": "放送・配信時間を確認",
       "source": "MEDIA",
       "url": "https://genjibu.jp/news/detail/2525"
-    },
-    {
-      "id": "https-ebidan-jp-news-detail-21139634",
-      "type": "締切",
-      "icon": "⏰",
-      "title": "Lienel メジャー3rdシングル「ラブ！ディスコティック」発売記念 ユニットスペシャル特典会開催決定！",
-      "date": "2027-01-24",
-      "end_date": "2027-01-24",
-      "time": "11:00",
-      "urgency": "important",
-      "action": "期限までに確認・申込",
-      "who": "Lienel",
-      "oshi": "ebidan",
-      "group_key": "lienel",
-      "group_name": "Lienel",
-      "group_keys": [],
-      "group_names": [],
-      "what": "Lienel メジャー3rdシングル「ラブ！ディスコティック」発売記念 ユニットスペシャル特典会開催決定！",
-      "when": "1/24 11:00",
-      "todo": "期限までに確認・申込",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21139634"
     },
     {
       "id": "https-genjibu-jp-news-detail-2570",
