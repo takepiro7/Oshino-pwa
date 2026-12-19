@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:38:19.298640+09:00",
+  "updated_at": "2026-12-19T23:39:39.531024+09:00",
   "events": [
     {
       "id": "https-ebidan-jp-schedule-detail-10001442-2026-12-19-HAPPY-BiRTHDAY-EIKU",
@@ -314,10 +314,32 @@
       "url": "https://ebidan.jp/schedule/detail/50001775"
     },
     {
-      "id": "https-ebidan-jp-news-detail-21139652",
+      "id": "https-ebidan-jp-news-detail-21139609",
+      "type": "キャンペーン",
+      "icon": "🎁",
+      "title": "BUDDiiS SEIYA 26歳の誕生日を記念した「SEIYA 26th BIRTHDAY SCRATCH」開催！",
+      "date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "time": "09:00",
+      "urgency": "normal",
+      "action": "参加・応募条件を確認",
+      "who": "BUDDiiS",
+      "oshi": "ebidan",
+      "group_key": "buddiis",
+      "group_name": "BUDDiiS",
+      "group_keys": [],
+      "group_names": [],
+      "what": "BUDDiiS SEIYA 26歳の誕生日を記念した「SEIYA 26th BIRTHDAY SCRATCH」開催！",
+      "when": "12/20 09:00",
+      "todo": "参加・応募条件を確認",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/21139609"
+    },
+    {
+      "id": "https-ebidan-jp-news-detail-21139869",
       "type": "ライブ",
       "icon": "🎤",
-      "title": "ICEx 『ICEx COOLer WORLD Vol.3』ファンクラブブース実施決定！",
+      "title": "ICEx 竹野世梛 ライブ欠席のお知らせ",
       "date": "2026-12-20",
       "end_date": "2026-12-20",
       "time": "14:00",
@@ -329,11 +351,11 @@
       "group_name": "ICEx",
       "group_keys": [],
       "group_names": [],
-      "what": "ICEx 『ICEx COOLer WORLD Vol.3』ファンクラブブース実施決定！",
+      "what": "ICEx 竹野世梛 ライブ欠席のお知らせ",
       "when": "12/20 14:00",
       "todo": "会場・開演時刻を確認",
       "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21139652"
+      "url": "https://ebidan.jp/news/detail/21139869"
     },
     {
       "id": "https-genjibu-jp-news-detail-2574",
@@ -856,6 +878,28 @@
       "todo": "発売情報を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50001793"
+    },
+    {
+      "id": "https-ebidan-jp-news-detail-21139602",
+      "type": "配信予兆",
+      "icon": "🔴",
+      "title": "BUDDiiS BUDDiiSLAND会員限定「SEIYA 26th Biirthday 生配信」決定！",
+      "date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "time": "19:00",
+      "urgency": "urgent",
+      "action": "Instagram / YouTubeを確認",
+      "who": "BUDDiiS",
+      "oshi": "ebidan",
+      "group_key": "buddiis",
+      "group_name": "BUDDiiS",
+      "group_keys": [],
+      "group_names": [],
+      "what": "BUDDiiS BUDDiiSLAND会員限定「SEIYA 26th Biirthday 生配信」決定！",
+      "when": "12/22 19:00",
+      "todo": "Instagram / YouTubeを確認",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/21139602"
     },
     {
       "id": "https-ebidan-jp-schedule-detail-50000326-2026-12-22-FM-ONE-N-ONLY-",
@@ -1676,28 +1720,6 @@
       "todo": "会場・開演時刻を確認",
       "source": "LIVE",
       "url": "https://genjibu.jp/news/detail/2465"
-    },
-    {
-      "id": "https-ebidan-jp-news-detail-21138835",
-      "type": "締切",
-      "icon": "⏰",
-      "title": "Lienel 【Lien's Lair会員限定】「シンガポールのお土産」プレゼント！【12/25(金)締切】",
-      "date": "2026-12-25",
-      "end_date": "2026-12-25",
-      "time": "終日",
-      "urgency": "important",
-      "action": "期限までに確認・申込",
-      "who": "Lienel",
-      "oshi": "ebidan",
-      "group_key": "lienel",
-      "group_name": "Lienel",
-      "group_keys": [],
-      "group_names": [],
-      "what": "Lienel 【Lien's Lair会員限定】「シンガポールのお土産」プレゼント！【12/25(金)締切】",
-      "when": "12/25",
-      "todo": "期限までに確認・申込",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21138835"
     },
     {
       "id": "https-ebidan-jp-schedule-detail-10005648-2026-12-25-M-LK-ARENA-TOUR-2026-2027-",
@@ -2772,6 +2794,28 @@
       "url": "https://ebidan.jp/schedule/detail/50001233"
     },
     {
+      "id": "https-ebidan-jp-news-detail-1110330",
+      "type": "締切",
+      "icon": "⏰",
+      "title": "超特急 超特急「BULLET TRAIN FUN CLUB ARENA TOUR 2027」最新チケット情報！",
+      "date": "2027-01-06",
+      "end_date": "2027-01-06",
+      "time": "18:00",
+      "urgency": "important",
+      "action": "期限までに確認・申込",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [],
+      "group_names": [],
+      "what": "超特急 超特急「BULLET TRAIN FUN CLUB ARENA TOUR 2027」最新チケット情報！",
+      "when": "1/6 18:00",
+      "todo": "期限までに確認・申込",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/1110330"
+    },
+    {
       "id": "https-genjibu-jp-news-detail-2525",
       "type": "出演",
       "icon": "📺",
@@ -2838,28 +2882,6 @@
       "url": "https://genjibu.jp/news/detail/2581"
     },
     {
-      "id": "https-ebidan-jp-news-detail-21139793",
-      "type": "締切",
-      "icon": "⏰",
-      "title": "ICEx Fifth Concert Tour 2027 ''NICOx LAND'' SOLD OUT！",
-      "date": "2027-02-11",
-      "end_date": "2027-02-11",
-      "time": "17:00",
-      "urgency": "important",
-      "action": "期限までに確認・申込",
-      "who": "ICEx",
-      "oshi": "ebidan",
-      "group_key": "icex",
-      "group_name": "ICEx",
-      "group_keys": [],
-      "group_names": [],
-      "what": "ICEx Fifth Concert Tour 2027 ''NICOx LAND'' SOLD OUT！",
-      "when": "2/11 17:00",
-      "todo": "期限までに確認・申込",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21139793"
-    },
-    {
       "id": "https-genjibu-jp-news-detail-2543",
       "type": "出演",
       "icon": "📺",
@@ -2902,6 +2924,28 @@
       "todo": "期限までに確認・申込",
       "source": "EBIDAN",
       "url": "https://genjibu.jp/news/detail/2547"
+    },
+    {
+      "id": "https-ebidan-jp-news-detail-2012220",
+      "type": "締切",
+      "icon": "⏰",
+      "title": "SUPER★DRAGON LIVE TOUR 2027「house」追加公演 開催決定！",
+      "date": "2027-04-25",
+      "end_date": "2027-04-25",
+      "time": "17:30",
+      "urgency": "important",
+      "action": "期限までに確認・申込",
+      "who": "SUPER★DRAGON",
+      "oshi": "ebidan",
+      "group_key": "superdragon",
+      "group_name": "SUPER★DRAGON",
+      "group_keys": [],
+      "group_names": [],
+      "what": "SUPER★DRAGON LIVE TOUR 2027「house」追加公演 開催決定！",
+      "when": "4/25 17:30",
+      "todo": "期限までに確認・申込",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/2012220"
     }
   ]
 }
