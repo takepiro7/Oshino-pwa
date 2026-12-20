@@ -1,28 +1,6 @@
 {
-  "updated_at": "2026-12-20T14:38:00.413753+09:00",
+  "updated_at": "2026-12-20T20:09:48.640316+09:00",
   "events": [
-    {
-      "id": "https-ebidan-jp-news-detail-21139609",
-      "type": "キャンペーン",
-      "icon": "🎁",
-      "title": "BUDDiiS SEIYA 26歳の誕生日を記念した「SEIYA 26th BIRTHDAY SCRATCH」開催！",
-      "date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "time": "09:00",
-      "urgency": "normal",
-      "action": "参加・応募条件を確認",
-      "who": "BUDDiiS",
-      "oshi": "ebidan",
-      "group_key": "buddiis",
-      "group_name": "BUDDiiS",
-      "group_keys": [],
-      "group_names": [],
-      "what": "BUDDiiS SEIYA 26歳の誕生日を記念した「SEIYA 26th BIRTHDAY SCRATCH」開催！",
-      "when": "12/20 09:00",
-      "todo": "参加・応募条件を確認",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21139609"
-    },
     {
       "id": "https-ebidan-jp-news-detail-21139869",
       "type": "ライブ",
@@ -1664,6 +1642,28 @@
       "todo": "放送時間を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50001647"
+    },
+    {
+      "id": "https-ebidan-jp-news-detail-21139727",
+      "type": "締切",
+      "icon": "⏰",
+      "title": "BUDDiiS 【FC会員限定】BUDDiiS「SEIYA 26th BIRTHDAY GOODS」の販売が決定!!!",
+      "date": "2026-12-26",
+      "end_date": "2026-12-26",
+      "time": "18:00",
+      "urgency": "important",
+      "action": "期限までに確認・申込",
+      "who": "BUDDiiS",
+      "oshi": "ebidan",
+      "group_key": "buddiis",
+      "group_name": "BUDDiiS",
+      "group_keys": [],
+      "group_names": [],
+      "what": "BUDDiiS 【FC会員限定】BUDDiiS「SEIYA 26th BIRTHDAY GOODS」の販売が決定!!!",
+      "when": "12/26 18:00",
+      "todo": "期限までに確認・申込",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/21139727"
     },
     {
       "id": "https-ebidan-jp-schedule-detail-10005649-2026-12-26-M-LK-ARENA-TOUR-2026-2027-",
