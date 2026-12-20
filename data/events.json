@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T01:09:03.440298+09:00",
+  "updated_at": "2026-12-21T05:03:54.647786+09:00",
   "events": [
     {
       "id": "https-genjibu-jp-news-detail-2579",
@@ -1850,28 +1850,6 @@
       "todo": "放送時間を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50001761"
-    },
-    {
-      "id": "https-genjibu-jp-news-detail-2577",
-      "type": "キャンペーン",
-      "icon": "🎁",
-      "title": "【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！ 大倉 空人/小泉 光咲/桜木 雅哉/長野 凌大/武藤 潤/杢代 和人/吉澤 要人",
-      "date": "2026-12-28",
-      "end_date": "2026-12-28",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "参加・応募条件を確認",
-      "who": "原因は自分にある。",
-      "oshi": "genjibu",
-      "group_key": null,
-      "group_name": null,
-      "group_keys": [],
-      "group_names": [],
-      "what": "【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！ 大倉 空人/小泉 光咲/桜木 雅哉/長野 凌大/武藤 潤/杢代 和人/吉澤 要人",
-      "when": "12/28",
-      "todo": "参加・応募条件を確認",
-      "source": "NEWS",
-      "url": "https://genjibu.jp/news/detail/2577"
     },
     {
       "id": "https-ebidan-jp-schedule-detail-50000327-2026-12-29-FM-ONE-N-ONLY-",
