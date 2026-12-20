@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T06:55:06.331523+09:00",
+  "updated_at": "2026-12-20T09:31:47.103756+09:00",
   "events": [
     {
       "id": "https-ebidan-jp-news-detail-21139609",
@@ -2480,28 +2480,6 @@
       "todo": "放送時間を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50001233"
-    },
-    {
-      "id": "https-ebidan-jp-news-detail-1110330",
-      "type": "締切",
-      "icon": "⏰",
-      "title": "超特急 超特急「BULLET TRAIN FUN CLUB ARENA TOUR 2027」最新チケット情報！",
-      "date": "2027-01-06",
-      "end_date": "2027-01-06",
-      "time": "18:00",
-      "urgency": "important",
-      "action": "期限までに確認・申込",
-      "who": "超特急",
-      "oshi": "ebidan",
-      "group_key": "bullettrain",
-      "group_name": "超特急",
-      "group_keys": [],
-      "group_names": [],
-      "what": "超特急 超特急「BULLET TRAIN FUN CLUB ARENA TOUR 2027」最新チケット情報！",
-      "when": "1/6 18:00",
-      "todo": "期限までに確認・申込",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/1110330"
     },
     {
       "id": "https-genjibu-jp-news-detail-2525",
