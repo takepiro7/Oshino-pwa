@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T08:28:15.333384+09:00",
+  "updated_at": "2026-12-21T11:32:08.287347+09:00",
   "events": [
     {
       "id": "https-genjibu-jp-news-detail-2579",
@@ -330,6 +330,32 @@
       "todo": "放送時間を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50001794"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001873-2026-12-22-FUMINORI-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【大倉空人／FUMINORI】 日本テレビ系「ヒルナンデス！」",
+      "date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "原因は自分にある。",
+      "oshi": "ebidan",
+      "group_key": "genjibu",
+      "group_name": "原因は自分にある。",
+      "group_keys": [
+        "genjibu"
+      ],
+      "group_names": [
+        "原因は自分にある。"
+      ],
+      "what": "【大倉空人／FUMINORI】 日本テレビ系「ヒルナンデス！」",
+      "when": "12/22",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001873"
     },
     {
       "id": "https-ebidan-jp-news-detail-21140118",
