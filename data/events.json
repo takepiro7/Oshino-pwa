@@ -1,28 +1,6 @@
 {
-  "updated_at": "2026-12-25T05:19:35.801170+09:00",
+  "updated_at": "2026-12-25T09:24:42.801051+09:00",
   "events": [
-    {
-      "id": "https-ebidan-jp-news-detail-21141564",
-      "type": "キャンペーン",
-      "icon": "🎁",
-      "title": "ONE N' ONLY 『December SCRATCH 2026』開催決定！",
-      "date": "2026-12-25",
-      "end_date": "2026-12-25",
-      "time": "10:00",
-      "urgency": "normal",
-      "action": "参加・応募条件を確認",
-      "who": "ONE N' ONLY",
-      "oshi": "ebidan",
-      "group_key": "onenonly",
-      "group_name": "ONE N' ONLY",
-      "group_keys": [],
-      "group_names": [],
-      "what": "ONE N' ONLY 『December SCRATCH 2026』開催決定！",
-      "when": "12/25 10:00",
-      "todo": "参加・応募条件を確認",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21141564"
-    },
     {
       "id": "https-genjibu-jp-news-detail-2580",
       "type": "締切",
@@ -1564,6 +1542,28 @@
       "todo": "放送時間を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50001233"
+    },
+    {
+      "id": "https-ebidan-jp-news-detail-21141714",
+      "type": "締切",
+      "icon": "⏰",
+      "title": "Lienel 『Lienelオフィシャルカレンダー2027.4-2028.3』発売決定！",
+      "date": "2027-01-05",
+      "end_date": "2027-01-05",
+      "time": "09:00",
+      "urgency": "important",
+      "action": "期限までに確認・申込",
+      "who": "Lienel",
+      "oshi": "ebidan",
+      "group_key": "lienel",
+      "group_name": "Lienel",
+      "group_keys": [],
+      "group_names": [],
+      "what": "Lienel 『Lienelオフィシャルカレンダー2027.4-2028.3』発売決定！",
+      "when": "1/5 09:00",
+      "todo": "期限までに確認・申込",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/21141714"
     },
     {
       "id": "https-genjibu-jp-news-detail-2589",
