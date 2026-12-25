@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:46:07.315776+09:00",
+  "updated_at": "2026-12-25T23:21:07.199592+09:00",
   "events": [
     {
       "id": "https-genjibu-jp-news-detail-2590",
@@ -1210,28 +1210,6 @@
       "url": "https://ebidan.jp/news/detail/50002029"
     },
     {
-      "id": "https-ebidan-jp-news-detail-21142081",
-      "type": "締切",
-      "icon": "⏰",
-      "title": "Lienel 7th Live Tour 2027「TOKI×MEKI=SERENADE」最新チケット情報！",
-      "date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "time": "終日",
-      "urgency": "important",
-      "action": "期限までに確認・申込",
-      "who": "Lienel",
-      "oshi": "ebidan",
-      "group_key": "lienel",
-      "group_name": "Lienel",
-      "group_keys": [],
-      "group_names": [],
-      "what": "Lienel 7th Live Tour 2027「TOKI×MEKI=SERENADE」最新チケット情報！",
-      "when": "12/29",
-      "todo": "期限までに確認・申込",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21142081"
-    },
-    {
       "id": "https-ebidan-jp-schedule-detail-50000327-2026-12-29-FM-ONE-N-ONLY-",
       "type": "出演",
       "icon": "📻",
@@ -1586,6 +1564,28 @@
       "todo": "放送時間を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50001233"
+    },
+    {
+      "id": "https-ebidan-jp-news-detail-21142221",
+      "type": "予定",
+      "icon": "📌",
+      "title": "BUDDiiS 【BUDDiiSLAND会員限定】「2027年 年賀状」発送・未着受付期間に関して",
+      "date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "time": "23:59",
+      "urgency": "normal",
+      "action": "詳細を確認",
+      "who": "BUDDiiS",
+      "oshi": "ebidan",
+      "group_key": "buddiis",
+      "group_name": "BUDDiiS",
+      "group_keys": [],
+      "group_names": [],
+      "what": "BUDDiiS 【BUDDiiSLAND会員限定】「2027年 年賀状」発送・未着受付期間に関して",
+      "when": "1/1 23:59",
+      "todo": "詳細を確認",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/21142221"
     },
     {
       "id": "https-ebidan-jp-news-detail-21142178",
