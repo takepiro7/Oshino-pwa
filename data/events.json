@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T08:55:20.012933+09:00",
+  "updated_at": "2026-12-26T13:53:23.493952+09:00",
   "events": [
     {
       "id": "https-ebidan-jp-schedule-detail-10005649-2026-12-26-M-LK-ARENA-TOUR-2026-2027-",
@@ -1248,6 +1248,28 @@
       "todo": "放送・配信時間を確認",
       "source": "MEDIA",
       "url": "https://genjibu.jp/news/detail/2525"
+    },
+    {
+      "id": "https-ebidan-jp-news-detail-11000374",
+      "type": "締切",
+      "icon": "⏰",
+      "title": "iiONDO 2nd Fan Meeting iiONDO＋KIRARI『ひだまりん家』会員２次先行情報",
+      "date": "2027-01-11",
+      "end_date": "2027-01-11",
+      "time": "10:30",
+      "urgency": "important",
+      "action": "期限までに確認・申込",
+      "who": "iiONDO",
+      "oshi": "ebidan",
+      "group_key": "iiondo",
+      "group_name": "iiONDO",
+      "group_keys": [],
+      "group_names": [],
+      "what": "iiONDO 2nd Fan Meeting iiONDO＋KIRARI『ひだまりん家』会員２次先行情報",
+      "when": "1/11 10:30",
+      "todo": "期限までに確認・申込",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/11000374"
     },
     {
       "id": "https-ebidan-jp-news-detail-3002590",
