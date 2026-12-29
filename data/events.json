@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:09:07.278841+09:00",
+  "updated_at": "2026-12-29T19:55:45.129755+09:00",
   "events": [
     {
       "id": "https-ebidan-jp-news-detail-1110347",
@@ -558,50 +558,6 @@
       "todo": "詳細を確認",
       "source": "NEWS",
       "url": "https://genjibu.jp/news/detail/2582"
-    },
-    {
-      "id": "https-ebidan-jp-news-detail-21143455",
-      "type": "締切",
-      "icon": "⏰",
-      "title": "Lienel メジャー3rdシングル「ラブ！ディスコティック」発売記念リリースイベント 愛知県：イオンモール熱田 東平面駐車場 屋外特設ステージのお知らせ",
-      "date": "2027-01-17",
-      "end_date": "2027-01-17",
-      "time": "終日",
-      "urgency": "important",
-      "action": "期限までに確認・申込",
-      "who": "Lienel",
-      "oshi": "ebidan",
-      "group_key": "lienel",
-      "group_name": "Lienel",
-      "group_keys": [],
-      "group_names": [],
-      "what": "Lienel メジャー3rdシングル「ラブ！ディスコティック」発売記念リリースイベント 愛知県：イオンモール熱田 東平面駐車場 屋外特設ステージのお知らせ",
-      "when": "1/17",
-      "todo": "期限までに確認・申込",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21143455"
-    },
-    {
-      "id": "https-genjibu-jp-news-detail-2570",
-      "type": "予定",
-      "icon": "📌",
-      "title": "ゲンジブ観測所会報誌「観測秘録 vol.3」発行決定！",
-      "date": "2027-01-29",
-      "end_date": "2027-01-29",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "詳細を確認",
-      "who": "原因は自分にある。",
-      "oshi": "genjibu",
-      "group_key": null,
-      "group_name": null,
-      "group_keys": [],
-      "group_names": [],
-      "what": "ゲンジブ観測所会報誌「観測秘録 vol.3」発行決定！",
-      "when": "1/29",
-      "todo": "詳細を確認",
-      "source": "NEWS",
-      "url": "https://genjibu.jp/news/detail/2570"
     },
     {
       "id": "https-genjibu-jp-news-detail-2543",
