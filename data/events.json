@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T08:55:47.027138+09:00",
+  "updated_at": "2026-12-30T14:18:44.332917+09:00",
   "events": [
     {
       "id": "https-ebidan-jp-schedule-detail-50000363-2026-12-30-GERA-Sakurashimeji-",
@@ -130,6 +130,28 @@
       "todo": "詳細を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50002033"
+    },
+    {
+      "id": "https-ebidan-jp-news-detail-21143042",
+      "type": "出演",
+      "icon": "📺",
+      "title": "M!LK 【曽野舜太】ABCテレビ「探偵！ナイトスクープ 神回イッキ見！年忘れ感謝祭2026」出演決定！",
+      "date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "time": "12:00",
+      "urgency": "normal",
+      "action": "放送・配信時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [],
+      "group_names": [],
+      "what": "M!LK 【曽野舜太】ABCテレビ「探偵！ナイトスクープ 神回イッキ見！年忘れ感謝祭2026」出演決定！",
+      "when": "12/31 12:00",
+      "todo": "放送・配信時間を確認",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/21143042"
     },
     {
       "id": "https-ebidan-jp-news-detail-21143359",
@@ -528,28 +550,6 @@
       "todo": "期限までに確認・申込",
       "source": "EBIDAN",
       "url": "https://genjibu.jp/news/detail/2547"
-    },
-    {
-      "id": "https-ebidan-jp-news-detail-21143456",
-      "type": "締切",
-      "icon": "⏰",
-      "title": "Lienel メジャー3rdシングル「ラブ！ディスコティック」発売記念リリースイベント 千葉県：セブンパークアリオ柏 屋外スマイルパークお知らせ",
-      "date": "2027-03-24",
-      "end_date": "2027-03-24",
-      "time": "終日",
-      "urgency": "important",
-      "action": "期限までに確認・申込",
-      "who": "Lienel",
-      "oshi": "ebidan",
-      "group_key": "lienel",
-      "group_name": "Lienel",
-      "group_keys": [],
-      "group_names": [],
-      "what": "Lienel メジャー3rdシングル「ラブ！ディスコティック」発売記念リリースイベント 千葉県：セブンパークアリオ柏 屋外スマイルパークお知らせ",
-      "when": "3/24",
-      "todo": "期限までに確認・申込",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21143456"
     }
   ]
 }
