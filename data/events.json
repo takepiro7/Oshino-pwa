@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T14:18:44.332917+09:00",
+  "updated_at": "2026-12-30T21:58:48.519703+09:00",
   "events": [
     {
       "id": "https-ebidan-jp-schedule-detail-50000363-2026-12-30-GERA-Sakurashimeji-",
@@ -374,6 +374,28 @@
       "todo": "放送時間を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50001495"
+    },
+    {
+      "id": "https-ebidan-jp-news-detail-21142138",
+      "type": "出演",
+      "icon": "📺",
+      "title": "M!LK 【塩﨑太智】読売テレビ・日本テレビ系「上沼×サンドの最幸運グランプリ2027」出演決定！",
+      "date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "time": "14:20",
+      "urgency": "normal",
+      "action": "放送・配信時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [],
+      "group_names": [],
+      "what": "M!LK 【塩﨑太智】読売テレビ・日本テレビ系「上沼×サンドの最幸運グランプリ2027」出演決定！",
+      "when": "1/1 14:20",
+      "todo": "放送・配信時間を確認",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/21142138"
     },
     {
       "id": "https-ebidan-jp-news-detail-50002029",
