@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T10:03:13.883067+09:00",
+  "updated_at": "2026-12-31T16:55:15.500939+09:00",
   "events": [
     {
       "id": "https-ebidan-jp-news-detail-21143042",
@@ -244,6 +244,28 @@
       "todo": "放送時間を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50001495"
+    },
+    {
+      "id": "https-ebidan-jp-news-detail-21143358",
+      "type": "キャンペーン",
+      "icon": "🎁",
+      "title": "BUDDiiS SHOW 24歳の誕生日を記念した「SHOW 24th BIRTHDAY SCRATCH」開催！",
+      "date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "time": "09:00",
+      "urgency": "normal",
+      "action": "参加・応募条件を確認",
+      "who": "BUDDiiS",
+      "oshi": "ebidan",
+      "group_key": "buddiis",
+      "group_name": "BUDDiiS",
+      "group_keys": [],
+      "group_names": [],
+      "what": "BUDDiiS SHOW 24歳の誕生日を記念した「SHOW 24th BIRTHDAY SCRATCH」開催！",
+      "when": "1/1 09:00",
+      "todo": "参加・応募条件を確認",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/21143358"
     },
     {
       "id": "https-ebidan-jp-news-detail-21142138",
