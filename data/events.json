@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T05:10:01.577450+09:00",
+  "updated_at": "2026-12-31T10:03:13.883067+09:00",
   "events": [
     {
       "id": "https-ebidan-jp-news-detail-21143042",
@@ -310,6 +310,28 @@
       "todo": "期限までに確認・申込",
       "source": "NEWS",
       "url": "https://genjibu.jp/news/detail/2592"
+    },
+    {
+      "id": "https-genjibu-jp-news-detail-2591",
+      "type": "締切",
+      "icon": "⏰",
+      "title": "ゲンジブ観測所会員限定 チェキプレゼント〈2026.12〉",
+      "date": "2027-01-04",
+      "end_date": "2027-01-04",
+      "time": "23:59",
+      "urgency": "important",
+      "action": "期限までに確認・申込",
+      "who": "原因は自分にある。",
+      "oshi": "genjibu",
+      "group_key": null,
+      "group_name": null,
+      "group_keys": [],
+      "group_names": [],
+      "what": "ゲンジブ観測所会員限定 チェキプレゼント〈2026.12〉",
+      "when": "1/4 23:59",
+      "todo": "期限までに確認・申込",
+      "source": "NEWS",
+      "url": "https://genjibu.jp/news/detail/2591"
     },
     {
       "id": "https-genjibu-jp-news-detail-2589",
