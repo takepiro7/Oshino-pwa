@@ -1,250 +1,6 @@
 {
-  "updated_at": "2026-12-31T16:55:15.500939+09:00",
+  "updated_at": "2027-01-01T01:01:57.903865+09:00",
   "events": [
-    {
-      "id": "https-ebidan-jp-news-detail-21143042",
-      "type": "出演",
-      "icon": "📺",
-      "title": "M!LK 【曽野舜太】ABCテレビ「探偵！ナイトスクープ 神回イッキ見！年忘れ感謝祭2026」出演決定！",
-      "date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "time": "12:00",
-      "urgency": "normal",
-      "action": "放送・配信時間を確認",
-      "who": "M!LK",
-      "oshi": "ebidan",
-      "group_key": "milk",
-      "group_name": "M!LK",
-      "group_keys": [],
-      "group_names": [],
-      "what": "M!LK 【曽野舜太】ABCテレビ「探偵！ナイトスクープ 神回イッキ見！年忘れ感謝祭2026」出演決定！",
-      "when": "12/31 12:00",
-      "todo": "放送・配信時間を確認",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21143042"
-    },
-    {
-      "id": "https-ebidan-jp-news-detail-21143359",
-      "type": "配信予兆",
-      "icon": "🔴",
-      "title": "M!LK 【M!LK】NHK総合「まもなく紅白！今年もすごいぞスペシャル2026」出演決定！",
-      "date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "time": "17:00",
-      "urgency": "urgent",
-      "action": "Instagram / YouTubeを確認",
-      "who": "M!LK",
-      "oshi": "ebidan",
-      "group_key": "milk",
-      "group_name": "M!LK",
-      "group_keys": [],
-      "group_names": [],
-      "what": "M!LK 【M!LK】NHK総合「まもなく紅白！今年もすごいぞスペシャル2026」出演決定！",
-      "when": "12/31 17:00",
-      "todo": "Instagram / YouTubeを確認",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/21143359"
-    },
-    {
-      "id": "https-genjibu-jp-news-detail-2553",
-      "type": "出演",
-      "icon": "📺",
-      "title": "2026.12.31 TV 【EBiDAN】第77回 NHK紅白歌合戦",
-      "date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送・配信時間を確認",
-      "who": "原因は自分にある。",
-      "oshi": "genjibu",
-      "group_key": null,
-      "group_name": null,
-      "group_keys": [],
-      "group_names": [],
-      "what": "2026.12.31 TV 【EBiDAN】第77回 NHK紅白歌合戦",
-      "when": "12/31",
-      "todo": "放送・配信時間を確認",
-      "source": "MEDIA",
-      "url": "https://genjibu.jp/news/detail/2553"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50000942-2026-12-31-ICEx-",
-      "type": "出演",
-      "icon": "📻",
-      "title": "文化放送「ICEx の愛すべきラジオ」",
-      "date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "ICEx",
-      "oshi": "ebidan",
-      "group_key": "icex",
-      "group_name": "ICEx",
-      "group_keys": [
-        "icex"
-      ],
-      "group_names": [
-        "ICEx"
-      ],
-      "what": "文化放送「ICEx の愛すべきラジオ」",
-      "when": "12/31",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50000942"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50000969-2026-12-31-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "テレビ朝日「ゲンジブハウス」",
-      "date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "原因は自分にある。",
-      "oshi": "ebidan",
-      "group_key": "genjibu",
-      "group_name": "原因は自分にある。",
-      "group_keys": [
-        "genjibu"
-      ],
-      "group_names": [
-        "原因は自分にある。"
-      ],
-      "what": "テレビ朝日「ゲンジブハウス」",
-      "when": "12/31",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50000969"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50001063-2026-12-31-TBS-ONE-N-ONLY-TV-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "TBS「ONE N' ONLYのフルアウトTV」",
-      "date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "ONE N' ONLY",
-      "oshi": "ebidan",
-      "group_key": "onenonly",
-      "group_name": "ONE N' ONLY",
-      "group_keys": [
-        "onenonly"
-      ],
-      "group_names": [
-        "ONE N' ONLY"
-      ],
-      "what": "TBS「ONE N' ONLYのフルアウトTV」",
-      "when": "12/31",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50001063"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50001905-2026-12-31-TBS-CDTV-Fes-2026-2027-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "TBS系「CDTVライブ！ライブ！年越しカウントダウンFes. 2026→2027」",
-      "date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "超特急",
-      "oshi": "ebidan",
-      "group_key": "bullettrain",
-      "group_name": "超特急",
-      "group_keys": [
-        "bullettrain"
-      ],
-      "group_names": [
-        "超特急"
-      ],
-      "what": "TBS系「CDTVライブ！ライブ！年越しカウントダウンFes. 2026→2027」",
-      "when": "12/31",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50001905"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50001233-2026-12-31-NHK-E-NHK-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "【曽野舜太】NHK Eテレ「NHK高校講座 ベーシック英語」",
-      "date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "M!LK",
-      "oshi": "ebidan",
-      "group_key": "milk",
-      "group_name": "M!LK",
-      "group_keys": [
-        "milk"
-      ],
-      "group_names": [
-        "M!LK"
-      ],
-      "what": "【曽野舜太】NHK Eテレ「NHK高校講座 ベーシック英語」",
-      "when": "12/31",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50001233"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50002058-2026-12-31-EBiDAN-TV-NHK-2026-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "EBiDAN TV NHK「まもなく紅白！今年もすごいぞスペシャル2026」",
-      "date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "EBiDAN",
-      "oshi": "ebidan",
-      "group_key": null,
-      "group_name": "EBiDAN",
-      "group_keys": [],
-      "group_names": [],
-      "what": "EBiDAN TV NHK「まもなく紅白！今年もすごいぞスペシャル2026」",
-      "when": "12/31",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50002058"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50001495-2026-12-31-NHK-77-NHK-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "NHK「第77回NHK紅白歌合戦」",
-      "date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "M!LK",
-      "oshi": "ebidan",
-      "group_key": "milk",
-      "group_name": "M!LK",
-      "group_keys": [
-        "milk"
-      ],
-      "group_names": [
-        "M!LK"
-      ],
-      "what": "NHK「第77回NHK紅白歌合戦」",
-      "when": "12/31",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50001495"
-    },
     {
       "id": "https-ebidan-jp-news-detail-21143358",
       "type": "キャンペーン",
@@ -288,6 +44,422 @@
       "todo": "放送・配信時間を確認",
       "source": "EBIDAN",
       "url": "https://ebidan.jp/news/detail/21142138"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-10001674-2027-01-01-HAPPY-BiRTHDAY-SHOW",
+      "type": "誕生日",
+      "icon": "🎂",
+      "title": "【HAPPY BiRTHDAY!】SHOW",
+      "date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "お祝い情報を確認",
+      "who": "BUDDiiS",
+      "oshi": "ebidan",
+      "group_key": "buddiis",
+      "group_name": "BUDDiiS",
+      "group_keys": [
+        "buddiis"
+      ],
+      "group_names": [
+        "BUDDiiS"
+      ],
+      "what": "【HAPPY BiRTHDAY!】SHOW",
+      "when": "1/1",
+      "todo": "お祝い情報を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/10001674"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001736-2027-01-01-TBS-2027-SP-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "TBS「バナナサンド 2027元日SP」",
+      "date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "TBS「バナナサンド 2027元日SP」",
+      "when": "1/1",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001736"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001788-2027-01-01-TBS-M-LK-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "TBS「M!LKの爆裂ミッション」",
+      "date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "TBS「M!LKの爆裂ミッション」",
+      "when": "1/1",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001788"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001904-2027-01-01-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【塩﨑太智】フジテレビ「クイズ＄ミリオネア」",
+      "date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【塩﨑太智】フジテレビ「クイズ＄ミリオネア」",
+      "when": "1/1",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001904"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001930-2027-01-01-TBS-2027-SP-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【杢代和人】TBS「バナナサンド 2027元日SP」",
+      "date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "原因は自分にある。",
+      "oshi": "ebidan",
+      "group_key": "genjibu",
+      "group_name": "原因は自分にある。",
+      "group_keys": [
+        "genjibu"
+      ],
+      "group_names": [
+        "原因は自分にある。"
+      ],
+      "what": "【杢代和人】TBS「バナナサンド 2027元日SP」",
+      "when": "1/1",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001930"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50002023-2027-01-01-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【塩﨑太智】フジテレビ「有吉弘行の超なるほど！ザ・ワールド」",
+      "date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【塩﨑太智】フジテレビ「有吉弘行の超なるほど！ザ・ワールド」",
+      "when": "1/1",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50002023"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50002034-2027-01-01-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【武田創世】フジテレビ系「クイズ＄ミリオネア」",
+      "date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "Lienel",
+      "oshi": "ebidan",
+      "group_key": "lienel",
+      "group_name": "Lienel",
+      "group_keys": [
+        "lienel"
+      ],
+      "group_names": [
+        "Lienel"
+      ],
+      "what": "【武田創世】フジテレビ系「クイズ＄ミリオネア」",
+      "when": "1/1",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50002034"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50002035-2027-01-01-NHK-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【塩﨑太智】NHK総合「新年!福めぐりニッポン」",
+      "date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【塩﨑太智】NHK総合「新年!福めぐりニッポン」",
+      "when": "1/1",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50002035"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50002036-2027-01-01-10-SP-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【塩﨑太智】テレビ朝日「新春!朝まで帰れま10 大人気ファミレス&牛丼チェーンに今旬芸能人が挑戦SP」",
+      "date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【塩﨑太智】テレビ朝日「新春!朝まで帰れま10 大人気ファミレス&牛丼チェーンに今旬芸能人が挑戦SP」",
+      "when": "1/1",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50002036"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50002057-2027-01-01-2-SP-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "フジテレビ系「突然ですが占ってもいいですか？新春2時間SP」",
+      "date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ONE N' ONLY",
+      "oshi": "ebidan",
+      "group_key": "onenonly",
+      "group_name": "ONE N' ONLY",
+      "group_keys": [
+        "onenonly"
+      ],
+      "group_names": [
+        "ONE N' ONLY"
+      ],
+      "what": "フジテレビ系「突然ですが占ってもいいですか？新春2時間SP」",
+      "when": "1/1",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50002057"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-10000652-2027-01-02-HAPPY-BiRTHDAY-",
+      "type": "誕生日",
+      "icon": "🎂",
+      "title": "【HAPPY BiRTHDAY!】ユーキ",
+      "date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "お祝い情報を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【HAPPY BiRTHDAY!】ユーキ",
+      "when": "1/2",
+      "todo": "お祝い情報を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/10000652"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-10001433-2027-01-02-HAPPY-BiRTHDAY-REI",
+      "type": "誕生日",
+      "icon": "🎂",
+      "title": "【HAPPY BiRTHDAY!】REI",
+      "date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "お祝い情報を確認",
+      "who": "ONE N' ONLY",
+      "oshi": "ebidan",
+      "group_key": "onenonly",
+      "group_name": "ONE N' ONLY",
+      "group_keys": [
+        "onenonly"
+      ],
+      "group_names": [
+        "ONE N' ONLY"
+      ],
+      "what": "【HAPPY BiRTHDAY!】REI",
+      "when": "1/2",
+      "todo": "お祝い情報を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/10001433"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001205-2027-01-02-TBS-M-LK-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "TBS「M!LKの爆裂ミッション」",
+      "date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "TBS「M!LKの爆裂ミッション」",
+      "when": "1/2",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001205"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001454-2027-01-02-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【高岡ミロ／森田璃空】日本テレビ ドラマ「花ざかりの君たちへ」",
+      "date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "Lienel",
+      "oshi": "ebidan",
+      "group_key": "lienel",
+      "group_name": "Lienel",
+      "group_keys": [
+        "lienel"
+      ],
+      "group_names": [
+        "Lienel"
+      ],
+      "what": "【高岡ミロ／森田璃空】日本テレビ ドラマ「花ざかりの君たちへ」",
+      "when": "1/2",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001454"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001737-2027-01-02-TBS-3-SP-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "TBS系「ニノなのに 新春3時間SP」",
+      "date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "TBS系「ニノなのに 新春3時間SP」",
+      "when": "1/2",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001737"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50002037-2027-01-02-SP-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【山中柔太朗】フジテレビ「爆笑レッドカーペット～笑う門には満点大笑い！最新ショートネタ大連発SP～」",
+      "date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【山中柔太朗】フジテレビ「爆笑レッドカーペット～笑う門には満点大笑い！最新ショートネタ大連発SP～」",
+      "when": "1/2",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50002037"
     },
     {
       "id": "https-ebidan-jp-news-detail-50002029",
@@ -334,6 +506,110 @@
       "url": "https://genjibu.jp/news/detail/2592"
     },
     {
+      "id": "https-ebidan-jp-schedule-detail-50001667-2027-01-03-M-LK-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "日本テレビ「ザッツM!LK」",
+      "date": "2027-01-03",
+      "end_date": "2027-01-03",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "日本テレビ「ザッツM!LK」",
+      "when": "1/3",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001667"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001876-2027-01-03-presents-MelodiX-2027-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "テレビ東京「大正製薬presents プレミアMelodiX! スペシャル2027」",
+      "date": "2027-01-03",
+      "end_date": "2027-01-03",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "Lienel",
+      "oshi": "ebidan",
+      "group_key": "lienel",
+      "group_name": "Lienel",
+      "group_keys": [
+        "lienel"
+      ],
+      "group_names": [
+        "Lienel"
+      ],
+      "what": "テレビ東京「大正製薬presents プレミアMelodiX! スペシャル2027」",
+      "when": "1/3",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001876"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001910-2027-01-03-ABEMA-Heads-Up-Dungeon-",
+      "type": "予定",
+      "icon": "📌",
+      "title": "【ユーキ】ABEMA「Heads Up Dungeon」",
+      "date": "2027-01-03",
+      "end_date": "2027-01-03",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "詳細を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【ユーキ】ABEMA「Heads Up Dungeon」",
+      "when": "1/3",
+      "todo": "詳細を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001910"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50002038-2027-01-03-TBS-SP-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【塩﨑太智／曽野舜太】TBS「バナナマンのせっかくグルメ！！新春SP」",
+      "date": "2027-01-03",
+      "end_date": "2027-01-03",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【塩﨑太智／曽野舜太】TBS「バナナマンのせっかくグルメ！！新春SP」",
+      "when": "1/3",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50002038"
+    },
+    {
       "id": "https-genjibu-jp-news-detail-2591",
       "type": "締切",
       "icon": "⏰",
@@ -354,6 +630,84 @@
       "todo": "期限までに確認・申込",
       "source": "NEWS",
       "url": "https://genjibu.jp/news/detail/2591"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50000402-2027-01-04-QR-",
+      "type": "出演",
+      "icon": "📻",
+      "title": "【カイ／リョウガ】文化放送「稜海しました！超特急QR」",
+      "date": "2027-01-04",
+      "end_date": "2027-01-04",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【カイ／リョウガ】文化放送「稜海しました！超特急QR」",
+      "when": "1/4",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50000402"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001762-2027-01-04-REI-DEEP-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【REI】日本テレビ系 ドラマDEEP「やっとお前が地獄に行くとこ見れるね」",
+      "date": "2027-01-04",
+      "end_date": "2027-01-04",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ONE N' ONLY",
+      "oshi": "ebidan",
+      "group_key": "onenonly",
+      "group_name": "ONE N' ONLY",
+      "group_keys": [
+        "onenonly"
+      ],
+      "group_names": [
+        "ONE N' ONLY"
+      ],
+      "what": "【REI】日本テレビ系 ドラマDEEP「やっとお前が地獄に行くとこ見れるね」",
+      "when": "1/4",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001762"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50002039-2027-01-04-50-SP-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【山中柔太朗／吉田仁人】フジテレビ系「新ドラマ人気番組対抗 クイズドレミファドン 50周年記念新春の祭典！元気になる昭和平成令和の名曲 国民ランキング大発表SP」",
+      "date": "2027-01-04",
+      "end_date": "2027-01-04",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【山中柔太朗／吉田仁人】フジテレビ系「新ドラマ人気番組対抗 クイズドレミファドン 50周年記念新春の祭典！元気になる昭和平成令和の名曲 国民ランキング大発表SP」",
+      "when": "1/4",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50002039"
     },
     {
       "id": "https-genjibu-jp-news-detail-2589",
@@ -378,6 +732,500 @@
       "url": "https://genjibu.jp/news/detail/2589"
     },
     {
+      "id": "https-ebidan-jp-schedule-detail-50000208-2027-01-05-ICEx-COOLer-WORLD-Vol-3-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【東京】ファンクラブイベント「ICEx COOLer WORLD Vol.3」",
+      "date": "2027-01-05",
+      "end_date": "2027-01-05",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "ICEx",
+      "oshi": "ebidan",
+      "group_key": "icex",
+      "group_name": "ICEx",
+      "group_keys": [
+        "icex"
+      ],
+      "group_names": [
+        "ICEx"
+      ],
+      "what": "【東京】ファンクラブイベント「ICEx COOLer WORLD Vol.3」",
+      "when": "1/5",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50000208"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50000328-2027-01-05-FM-ONE-N-ONLY-",
+      "type": "出演",
+      "icon": "📻",
+      "title": "FM大阪「ONE N' ONLYの夜ふかしナイトフィーバー！」",
+      "date": "2027-01-05",
+      "end_date": "2027-01-05",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ONE N' ONLY",
+      "oshi": "ebidan",
+      "group_key": "onenonly",
+      "group_name": "ONE N' ONLY",
+      "group_keys": [
+        "onenonly"
+      ],
+      "group_names": [
+        "ONE N' ONLY"
+      ],
+      "what": "FM大阪「ONE N' ONLYの夜ふかしナイトフィーバー！」",
+      "when": "1/5",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50000328"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001630-2027-01-05-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【田中洸希／大倉空人】フジテレビ(関東ローカル)「女優失格」",
+      "date": "2027-01-05",
+      "end_date": "2027-01-05",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "SUPER★DRAGON",
+      "oshi": "ebidan",
+      "group_key": "superdragon",
+      "group_name": "SUPER★DRAGON",
+      "group_keys": [
+        "superdragon"
+      ],
+      "group_names": [
+        "SUPER★DRAGON"
+      ],
+      "what": "【田中洸希／大倉空人】フジテレビ(関東ローカル)「女優失格」",
+      "when": "1/5",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001630"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50002040-2027-01-05-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【カイ】日本テレビ「龍宮城のカリスマの宿題」",
+      "date": "2027-01-05",
+      "end_date": "2027-01-05",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【カイ】日本テレビ「龍宮城のカリスマの宿題」",
+      "when": "1/5",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50002040"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50000209-2027-01-06-ICEx-COOLer-WORLD-Vol-3-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【東京】ファンクラブイベント「ICEx COOLer WORLD Vol.3」",
+      "date": "2027-01-06",
+      "end_date": "2027-01-06",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "ICEx",
+      "oshi": "ebidan",
+      "group_key": "icex",
+      "group_name": "ICEx",
+      "group_keys": [
+        "icex"
+      ],
+      "group_names": [
+        "ICEx"
+      ],
+      "what": "【東京】ファンクラブイベント「ICEx COOLer WORLD Vol.3」",
+      "when": "1/6",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50000209"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001113-2027-01-06-MBS-A-",
+      "type": "出演",
+      "icon": "📻",
+      "title": "【田中雅功】MBSラジオ「ヤングタウンA水曜日」",
+      "date": "2027-01-06",
+      "end_date": "2027-01-06",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "Sakurashimeji",
+      "oshi": "ebidan",
+      "group_key": "sakurashimeji",
+      "group_name": "Sakurashimeji",
+      "group_keys": [
+        "sakurashimeji"
+      ],
+      "group_names": [
+        "Sakurashimeji"
+      ],
+      "what": "【田中雅功】MBSラジオ「ヤングタウンA水曜日」",
+      "when": "1/6",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001113"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001657-2027-01-06-HAYATO-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【HAYATO／長野凌大】中京テレビ・日本テレビ系 全国ネット 水曜プラチナイトドラマ「昭和だったら私だって結婚できるわ！」",
+      "date": "2027-01-06",
+      "end_date": "2027-01-06",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ONE N' ONLY",
+      "oshi": "ebidan",
+      "group_key": "onenonly",
+      "group_name": "ONE N' ONLY",
+      "group_keys": [
+        "onenonly"
+      ],
+      "group_names": [
+        "ONE N' ONLY"
+      ],
+      "what": "【HAYATO／長野凌大】中京テレビ・日本テレビ系 全国ネット 水曜プラチナイトドラマ「昭和だったら私だって結婚できるわ！」",
+      "when": "1/6",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001657"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001810-2027-01-06-SHOW-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【SHOW】テレビ大阪「サレ妻双子、復讐します。」",
+      "date": "2027-01-06",
+      "end_date": "2027-01-06",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "BUDDiiS",
+      "oshi": "ebidan",
+      "group_key": "buddiis",
+      "group_name": "BUDDiiS",
+      "group_keys": [
+        "buddiis"
+      ],
+      "group_names": [
+        "BUDDiiS"
+      ],
+      "what": "【SHOW】テレビ大阪「サレ妻双子、復讐します。」",
+      "when": "1/6",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001810"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001830-2027-01-06-25-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【長野凌大】テレビ東京 ⽔ドラ25「俺たちつき合ってないから」",
+      "date": "2027-01-06",
+      "end_date": "2027-01-06",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "原因は自分にある。",
+      "oshi": "ebidan",
+      "group_key": "genjibu",
+      "group_name": "原因は自分にある。",
+      "group_keys": [
+        "genjibu"
+      ],
+      "group_names": [
+        "原因は自分にある。"
+      ],
+      "what": "【長野凌大】テレビ東京 ⽔ドラ25「俺たちつき合ってないから」",
+      "when": "1/6",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001830"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001877-2027-01-06-NAOYA-NEXT-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【NAOYA】テレビ東京 ドラマNEXT「逆襲シンデレラ〜毒妹のすべてを奪うまで〜」",
+      "date": "2027-01-06",
+      "end_date": "2027-01-06",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ONE N' ONLY",
+      "oshi": "ebidan",
+      "group_key": "onenonly",
+      "group_name": "ONE N' ONLY",
+      "group_keys": [
+        "onenonly"
+      ],
+      "group_names": [
+        "ONE N' ONLY"
+      ],
+      "what": "【NAOYA】テレビ東京 ドラマNEXT「逆襲シンデレラ〜毒妹のすべてを奪うまで〜」",
+      "when": "1/6",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001877"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50002025-2027-01-06-Yes-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【千葉】「Yes! 飛び出せ! 僕らの移動教室」リリースイベント",
+      "date": "2027-01-06",
+      "end_date": "2027-01-06",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "iiONDO",
+      "oshi": "ebidan",
+      "group_key": "iiondo",
+      "group_name": "iiONDO",
+      "group_keys": [
+        "iiondo"
+      ],
+      "group_names": [
+        "iiONDO"
+      ],
+      "what": "【千葉】「Yes! 飛び出せ! 僕らの移動教室」リリースイベント",
+      "when": "1/6",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50002025"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001935-2027-01-06-F-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【山中柔太朗】カンテレ・フジテレビ系全国ネット 水ドラ★イレブン「週刊連載Fの大罪」",
+      "date": "2027-01-06",
+      "end_date": "2027-01-06",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【山中柔太朗】カンテレ・フジテレビ系全国ネット 水ドラ★イレブン「週刊連載Fの大罪」",
+      "when": "1/6",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001935"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50000943-2027-01-07-ICEx-",
+      "type": "出演",
+      "icon": "📻",
+      "title": "文化放送「ICEx の愛すべきラジオ」",
+      "date": "2027-01-07",
+      "end_date": "2027-01-07",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ICEx",
+      "oshi": "ebidan",
+      "group_key": "icex",
+      "group_name": "ICEx",
+      "group_keys": [
+        "icex"
+      ],
+      "group_names": [
+        "ICEx"
+      ],
+      "what": "文化放送「ICEx の愛すべきラジオ」",
+      "when": "1/7",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50000943"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50000970-2027-01-07-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "テレビ朝日「ゲンジブハウス」",
+      "date": "2027-01-07",
+      "end_date": "2027-01-07",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "原因は自分にある。",
+      "oshi": "ebidan",
+      "group_key": "genjibu",
+      "group_name": "原因は自分にある。",
+      "group_keys": [
+        "genjibu"
+      ],
+      "group_names": [
+        "原因は自分にある。"
+      ],
+      "what": "テレビ朝日「ゲンジブハウス」",
+      "when": "1/7",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50000970"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001738-2027-01-07-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【杢代和人】フジテレビ系 新木曜劇場「この世は戦う価値がある」",
+      "date": "2027-01-07",
+      "end_date": "2027-01-07",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "原因は自分にある。",
+      "oshi": "ebidan",
+      "group_key": "genjibu",
+      "group_name": "原因は自分にある。",
+      "group_keys": [
+        "genjibu"
+      ],
+      "group_names": [
+        "原因は自分にある。"
+      ],
+      "what": "【杢代和人】フジテレビ系 新木曜劇場「この世は戦う価値がある」",
+      "when": "1/7",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001738"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001234-2027-01-07-NHK-E-NHK-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【曽野舜太】NHK Eテレ「NHK高校講座 ベーシック英語」",
+      "date": "2027-01-07",
+      "end_date": "2027-01-07",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【曽野舜太】NHK Eテレ「NHK高校講座 ベーシック英語」",
+      "when": "1/7",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001234"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50000490-2027-01-07-M-LK-",
+      "type": "出演",
+      "icon": "📻",
+      "title": "【吉田仁人】文化放送「M!LK 吉田仁人のレコメン！」",
+      "date": "2027-01-07",
+      "end_date": "2027-01-07",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【吉田仁人】文化放送「M!LK 吉田仁人のレコメン！」",
+      "when": "1/7",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50000490"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001890-2027-01-08-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【武藤潤】テレビ東京「ゆげたつらん」",
+      "date": "2027-01-08",
+      "end_date": "2027-01-08",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "原因は自分にある。",
+      "oshi": "ebidan",
+      "group_key": "genjibu",
+      "group_name": "原因は自分にある。",
+      "group_keys": [
+        "genjibu"
+      ],
+      "group_names": [
+        "原因は自分にある。"
+      ],
+      "what": "【武藤潤】テレビ東京「ゆげたつらん」",
+      "when": "1/8",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001890"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50002028-2027-01-08-TBS-4-SP-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【塩﨑太智】TBS系「知識の扉よ開け！ドア×ドアクエスト 4時間SP」",
+      "date": "2027-01-08",
+      "end_date": "2027-01-08",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【塩﨑太智】TBS系「知識の扉よ開け！ドア×ドアクエスト 4時間SP」",
+      "when": "1/8",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50002028"
+    },
+    {
       "id": "https-genjibu-jp-news-detail-2525",
       "type": "出演",
       "icon": "📺",
@@ -398,6 +1246,344 @@
       "todo": "放送・配信時間を確認",
       "source": "MEDIA",
       "url": "https://genjibu.jp/news/detail/2525"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-3002525-2027-01-09-20th-MASAYA-SAKURAGI-20th-calendar-book-",
+      "type": "予定",
+      "icon": "📌",
+      "title": "【桜木雅哉】『桜木雅哉 20th カレンダーブック／MASAYA SAKURAGI 20th calendar book』",
+      "date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "詳細を確認",
+      "who": "原因は自分にある。",
+      "oshi": "ebidan",
+      "group_key": "genjibu",
+      "group_name": "原因は自分にある。",
+      "group_keys": [
+        "genjibu"
+      ],
+      "group_names": [
+        "原因は自分にある。"
+      ],
+      "what": "【桜木雅哉】『桜木雅哉 20th カレンダーブック／MASAYA SAKURAGI 20th calendar book』",
+      "when": "1/9",
+      "todo": "詳細を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/3002525"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001042-2027-01-09-Lienel-New-Year-Party-2027-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【東京】「Lienel New Year Party 〜あけおめ2027〜」",
+      "date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "Lienel",
+      "oshi": "ebidan",
+      "group_key": "lienel",
+      "group_name": "Lienel",
+      "group_keys": [
+        "lienel"
+      ],
+      "group_names": [
+        "Lienel"
+      ],
+      "what": "【東京】「Lienel New Year Party 〜あけおめ2027〜」",
+      "when": "1/9",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001042"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001206-2027-01-09-TBS-M-LK-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "TBS「M!LKの爆裂ミッション」",
+      "date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "TBS「M!LKの爆裂ミッション」",
+      "when": "1/9",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001206"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001455-2027-01-09-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【高岡ミロ／森田璃空】日本テレビ ドラマ「花ざかりの君たちへ」",
+      "date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "Lienel",
+      "oshi": "ebidan",
+      "group_key": "lienel",
+      "group_name": "Lienel",
+      "group_keys": [
+        "lienel"
+      ],
+      "group_names": [
+        "Lienel"
+      ],
+      "what": "【高岡ミロ／森田璃空】日本テレビ ドラマ「花ざかりの君たちへ」",
+      "when": "1/9",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001455"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001519-2027-01-09-SDGs-TGC-2027-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【飯島颯／小泉光咲】「SDGs推進 TGC しずおか 2027」",
+      "date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "SUPER★DRAGON",
+      "oshi": "ebidan",
+      "group_key": "superdragon",
+      "group_name": "SUPER★DRAGON",
+      "group_keys": [
+        "superdragon"
+      ],
+      "group_names": [
+        "SUPER★DRAGON"
+      ],
+      "what": "【飯島颯／小泉光咲】「SDGs推進 TGC しずおか 2027」",
+      "when": "1/9",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001519"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001537-2027-01-09-8th-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【福岡】8thシングル「ニコニコニコイチ」発売記念リリースイベント",
+      "date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "ICEx",
+      "oshi": "ebidan",
+      "group_key": "icex",
+      "group_name": "ICEx",
+      "group_keys": [
+        "icex"
+      ],
+      "group_names": [
+        "ICEx"
+      ],
+      "what": "【福岡】8thシングル「ニコニコニコイチ」発売記念リリースイベント",
+      "when": "1/9",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001537"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001796-2027-01-09-2nd-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【東京】2nd シングル『ツンデレシピ』発売記念リリースイベント",
+      "date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "iiONDO",
+      "oshi": "ebidan",
+      "group_key": "iiondo",
+      "group_name": "iiONDO",
+      "group_keys": [
+        "iiondo"
+      ],
+      "group_names": [
+        "iiONDO"
+      ],
+      "what": "【東京】2nd シングル『ツンデレシピ』発売記念リリースイベント",
+      "when": "1/9",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001796"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001872-2027-01-09-FUMINORI-SDGs-TGC-2027-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【FUMINORI／もーりーしゅーと】「SDGs推進 TGC しずおか 2027」",
+      "date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "BUDDiiS",
+      "oshi": "ebidan",
+      "group_key": "buddiis",
+      "group_name": "BUDDiiS",
+      "group_keys": [
+        "buddiis"
+      ],
+      "group_names": [
+        "BUDDiiS"
+      ],
+      "what": "【FUMINORI／もーりーしゅーと】「SDGs推進 TGC しずおか 2027」",
+      "when": "1/9",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001872"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001889-2027-01-09-TOKYO-MX-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【リョウガ／ユーキ】TOKYO MX「サバンナ高橋の、サウナの神さま」",
+      "date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【リョウガ／ユーキ】TOKYO MX「サバンナ高橋の、サウナの神さま」",
+      "when": "1/9",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001889"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001690-2027-01-09-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【吉田仁人／阿久根温世】東海テレビ・フジテレビ系全国ネット 土ドラ「いま「余生」って言いました？」",
+      "date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【吉田仁人／阿久根温世】東海テレビ・フジテレビ系全国ネット 土ドラ「いま「余生」って言いました？」",
+      "when": "1/9",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001690"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001538-2027-01-10-8th-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【広島】8thシングル「ニコニコニコイチ」発売記念リリースイベント",
+      "date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "ICEx",
+      "oshi": "ebidan",
+      "group_key": "icex",
+      "group_name": "ICEx",
+      "group_keys": [
+        "icex"
+      ],
+      "group_names": [
+        "ICEx"
+      ],
+      "what": "【広島】8thシングル「ニコニコニコイチ」発売記念リリースイベント",
+      "when": "1/10",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001538"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001911-2027-01-10-ABEMA-Heads-Up-Dungeon-",
+      "type": "予定",
+      "icon": "📌",
+      "title": "【ユーキ】ABEMA「Heads Up Dungeon」",
+      "date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "詳細を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【ユーキ】ABEMA「Heads Up Dungeon」",
+      "when": "1/10",
+      "todo": "詳細を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001911"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001970-2027-01-10-TAKUYA-NHK-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【TAKUYA】NHK総合大河ドラマ「逆賊の幕臣」",
+      "date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【TAKUYA】NHK総合大河ドラマ「逆賊の幕臣」",
+      "when": "1/10",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001970"
     },
     {
       "id": "https-genjibu-jp-news-detail-2590",
@@ -422,6 +1608,604 @@
       "url": "https://genjibu.jp/news/detail/2590"
     },
     {
+      "id": "https-ebidan-jp-schedule-detail-10005670-2027-01-11-Sakurashimeji-Hall-Tour-2027-soup-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【大阪】「Sakurashimeji Hall Tour 2027 \"soup\"」」",
+      "date": "2027-01-11",
+      "end_date": "2027-01-11",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "Sakurashimeji",
+      "oshi": "ebidan",
+      "group_key": "sakurashimeji",
+      "group_name": "Sakurashimeji",
+      "group_keys": [
+        "sakurashimeji"
+      ],
+      "group_names": [
+        "Sakurashimeji"
+      ],
+      "what": "【大阪】「Sakurashimeji Hall Tour 2027 \"soup\"」」",
+      "when": "1/11",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/10005670"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50000403-2027-01-11-QR-",
+      "type": "出演",
+      "icon": "📻",
+      "title": "【カイ／リョウガ】文化放送「稜海しました！超特急QR」",
+      "date": "2027-01-11",
+      "end_date": "2027-01-11",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【カイ／リョウガ】文化放送「稜海しました！超特急QR」",
+      "when": "1/11",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50000403"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001043-2027-01-11-Lienel-New-Year-Party-2027-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【大阪】「Lienel New Year Party 〜あけおめ2027〜」",
+      "date": "2027-01-11",
+      "end_date": "2027-01-11",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "Lienel",
+      "oshi": "ebidan",
+      "group_key": "lienel",
+      "group_name": "Lienel",
+      "group_keys": [
+        "lienel"
+      ],
+      "group_names": [
+        "Lienel"
+      ],
+      "what": "【大阪】「Lienel New Year Party 〜あけおめ2027〜」",
+      "when": "1/11",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001043"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001539-2027-01-11-8th-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【愛知】8thシングル「ニコニコニコイチ」発売記念リリースイベント",
+      "date": "2027-01-11",
+      "end_date": "2027-01-11",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "ICEx",
+      "oshi": "ebidan",
+      "group_key": "icex",
+      "group_name": "ICEx",
+      "group_keys": [
+        "icex"
+      ],
+      "group_names": [
+        "ICEx"
+      ],
+      "what": "【愛知】8thシングル「ニコニコニコイチ」発売記念リリースイベント",
+      "when": "1/11",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001539"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001763-2027-01-11-REI-DEEP-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【REI】日本テレビ系 ドラマDEEP「やっとお前が地獄に行くとこ見れるね」",
+      "date": "2027-01-11",
+      "end_date": "2027-01-11",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ONE N' ONLY",
+      "oshi": "ebidan",
+      "group_key": "onenonly",
+      "group_name": "ONE N' ONLY",
+      "group_keys": [
+        "onenonly"
+      ],
+      "group_names": [
+        "ONE N' ONLY"
+      ],
+      "what": "【REI】日本テレビ系 ドラマDEEP「やっとお前が地獄に行くとこ見れるね」",
+      "when": "1/11",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001763"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001797-2027-01-11-2nd-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【大阪】2nd シングル『ツンデレシピ』発売記念リリースイベント",
+      "date": "2027-01-11",
+      "end_date": "2027-01-11",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "iiONDO",
+      "oshi": "ebidan",
+      "group_key": "iiondo",
+      "group_name": "iiONDO",
+      "group_keys": [
+        "iiondo"
+      ],
+      "group_names": [
+        "iiONDO"
+      ],
+      "what": "【大阪】2nd シングル『ツンデレシピ』発売記念リリースイベント",
+      "when": "1/11",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001797"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50002044-2027-01-11-TBS-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【タカシ】TBS系「ラヴィット！」",
+      "date": "2027-01-11",
+      "end_date": "2027-01-11",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【タカシ】TBS系「ラヴィット！」",
+      "when": "1/11",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50002044"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50000329-2027-01-12-FM-ONE-N-ONLY-",
+      "type": "出演",
+      "icon": "📻",
+      "title": "FM大阪「ONE N' ONLYの夜ふかしナイトフィーバー！」",
+      "date": "2027-01-12",
+      "end_date": "2027-01-12",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ONE N' ONLY",
+      "oshi": "ebidan",
+      "group_key": "onenonly",
+      "group_name": "ONE N' ONLY",
+      "group_keys": [
+        "onenonly"
+      ],
+      "group_names": [
+        "ONE N' ONLY"
+      ],
+      "what": "FM大阪「ONE N' ONLYの夜ふかしナイトフィーバー！」",
+      "when": "1/12",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50000329"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001631-2027-01-12-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【田中洸希／大倉空人】フジテレビ(関東ローカル)「女優失格」",
+      "date": "2027-01-12",
+      "end_date": "2027-01-12",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "SUPER★DRAGON",
+      "oshi": "ebidan",
+      "group_key": "superdragon",
+      "group_name": "SUPER★DRAGON",
+      "group_keys": [
+        "superdragon"
+      ],
+      "group_names": [
+        "SUPER★DRAGON"
+      ],
+      "what": "【田中洸希／大倉空人】フジテレビ(関東ローカル)「女優失格」",
+      "when": "1/12",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001631"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001934-2027-01-12-TBS-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【塩﨑太智】TBS系 火曜ドラマ「焼肉の女 綾門寺赤奈」",
+      "date": "2027-01-12",
+      "end_date": "2027-01-12",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【塩﨑太智】TBS系 火曜ドラマ「焼肉の女 綾門寺赤奈」",
+      "when": "1/12",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001934"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50002041-2027-01-12-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【カイ】日本テレビ「龍宮城のカリスマの宿題」",
+      "date": "2027-01-12",
+      "end_date": "2027-01-12",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【カイ】日本テレビ「龍宮城のカリスマの宿題」",
+      "when": "1/12",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50002041"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001114-2027-01-13-MBS-A-",
+      "type": "出演",
+      "icon": "📻",
+      "title": "【田中雅功】MBSラジオ「ヤングタウンA水曜日」",
+      "date": "2027-01-13",
+      "end_date": "2027-01-13",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "Sakurashimeji",
+      "oshi": "ebidan",
+      "group_key": "sakurashimeji",
+      "group_name": "Sakurashimeji",
+      "group_keys": [
+        "sakurashimeji"
+      ],
+      "group_names": [
+        "Sakurashimeji"
+      ],
+      "what": "【田中雅功】MBSラジオ「ヤングタウンA水曜日」",
+      "when": "1/13",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001114"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001658-2027-01-13-HAYATO-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【HAYATO／長野凌大】中京テレビ・日本テレビ系 全国ネット 水曜プラチナイトドラマ「昭和だったら私だって結婚できるわ！」",
+      "date": "2027-01-13",
+      "end_date": "2027-01-13",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ONE N' ONLY",
+      "oshi": "ebidan",
+      "group_key": "onenonly",
+      "group_name": "ONE N' ONLY",
+      "group_keys": [
+        "onenonly"
+      ],
+      "group_names": [
+        "ONE N' ONLY"
+      ],
+      "what": "【HAYATO／長野凌大】中京テレビ・日本テレビ系 全国ネット 水曜プラチナイトドラマ「昭和だったら私だって結婚できるわ！」",
+      "when": "1/13",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001658"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001812-2027-01-13-SHOW-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【SHOW】テレビ大阪「サレ妻双子、復讐します。」",
+      "date": "2027-01-13",
+      "end_date": "2027-01-13",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "BUDDiiS",
+      "oshi": "ebidan",
+      "group_key": "buddiis",
+      "group_name": "BUDDiiS",
+      "group_keys": [
+        "buddiis"
+      ],
+      "group_names": [
+        "BUDDiiS"
+      ],
+      "what": "【SHOW】テレビ大阪「サレ妻双子、復讐します。」",
+      "when": "1/13",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001812"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001831-2027-01-13-25-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【長野凌大】テレビ東京 ⽔ドラ25「俺たちつき合ってないから」",
+      "date": "2027-01-13",
+      "end_date": "2027-01-13",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "原因は自分にある。",
+      "oshi": "ebidan",
+      "group_key": "genjibu",
+      "group_name": "原因は自分にある。",
+      "group_keys": [
+        "genjibu"
+      ],
+      "group_names": [
+        "原因は自分にある。"
+      ],
+      "what": "【長野凌大】テレビ東京 ⽔ドラ25「俺たちつき合ってないから」",
+      "when": "1/13",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001831"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001878-2027-01-13-NAOYA-NEXT-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【NAOYA】テレビ東京 ドラマNEXT「逆襲シンデレラ〜毒妹のすべてを奪うまで〜」",
+      "date": "2027-01-13",
+      "end_date": "2027-01-13",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ONE N' ONLY",
+      "oshi": "ebidan",
+      "group_key": "onenonly",
+      "group_name": "ONE N' ONLY",
+      "group_keys": [
+        "onenonly"
+      ],
+      "group_names": [
+        "ONE N' ONLY"
+      ],
+      "what": "【NAOYA】テレビ東京 ドラマNEXT「逆襲シンデレラ〜毒妹のすべてを奪うまで〜」",
+      "when": "1/13",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001878"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001937-2027-01-13-F-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【山中柔太朗】カンテレ・フジテレビ系全国ネット 水ドラ★イレブン「週刊連載Fの大罪」",
+      "date": "2027-01-13",
+      "end_date": "2027-01-13",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【山中柔太朗】カンテレ・フジテレビ系全国ネット 水ドラ★イレブン「週刊連載Fの大罪」",
+      "when": "1/13",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001937"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50000944-2027-01-14-ICEx-",
+      "type": "出演",
+      "icon": "📻",
+      "title": "文化放送「ICEx の愛すべきラジオ」",
+      "date": "2027-01-14",
+      "end_date": "2027-01-14",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ICEx",
+      "oshi": "ebidan",
+      "group_key": "icex",
+      "group_name": "ICEx",
+      "group_keys": [
+        "icex"
+      ],
+      "group_names": [
+        "ICEx"
+      ],
+      "what": "文化放送「ICEx の愛すべきラジオ」",
+      "when": "1/14",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50000944"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50000971-2027-01-14-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "テレビ朝日「ゲンジブハウス」",
+      "date": "2027-01-14",
+      "end_date": "2027-01-14",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "原因は自分にある。",
+      "oshi": "ebidan",
+      "group_key": "genjibu",
+      "group_name": "原因は自分にある。",
+      "group_keys": [
+        "genjibu"
+      ],
+      "group_names": [
+        "原因は自分にある。"
+      ],
+      "what": "テレビ朝日「ゲンジブハウス」",
+      "when": "1/14",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50000971"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001044-2027-01-14-Sanrio-Kawaii-Me-Live-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "「Sanrio Kawaii Me Live! リリース記念ライブ」",
+      "date": "2027-01-14",
+      "end_date": "2027-01-14",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "Lienel",
+      "oshi": "ebidan",
+      "group_key": "lienel",
+      "group_name": "Lienel",
+      "group_keys": [
+        "lienel"
+      ],
+      "group_names": [
+        "Lienel"
+      ],
+      "what": "「Sanrio Kawaii Me Live! リリース記念ライブ」",
+      "when": "1/14",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001044"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001739-2027-01-14-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【杢代和人】フジテレビ系 新木曜劇場「この世は戦う価値がある」",
+      "date": "2027-01-14",
+      "end_date": "2027-01-14",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "原因は自分にある。",
+      "oshi": "ebidan",
+      "group_key": "genjibu",
+      "group_name": "原因は自分にある。",
+      "group_keys": [
+        "genjibu"
+      ],
+      "group_names": [
+        "原因は自分にある。"
+      ],
+      "what": "【杢代和人】フジテレビ系 新木曜劇場「この世は戦う価値がある」",
+      "when": "1/14",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001739"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001235-2027-01-14-NHK-E-NHK-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【曽野舜太】NHK Eテレ「NHK高校講座 ベーシック英語」",
+      "date": "2027-01-14",
+      "end_date": "2027-01-14",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【曽野舜太】NHK Eテレ「NHK高校講座 ベーシック英語」",
+      "when": "1/14",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001235"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50000491-2027-01-14-M-LK-",
+      "type": "出演",
+      "icon": "📻",
+      "title": "【吉田仁人】文化放送「M!LK 吉田仁人のレコメン！」",
+      "date": "2027-01-14",
+      "end_date": "2027-01-14",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【吉田仁人】文化放送「M!LK 吉田仁人のレコメン！」",
+      "when": "1/14",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50000491"
+    },
+    {
       "id": "https-genjibu-jp-news-detail-2582",
       "type": "予定",
       "icon": "📌",
@@ -442,6 +2226,2476 @@
       "todo": "詳細を確認",
       "source": "NEWS",
       "url": "https://genjibu.jp/news/detail/2582"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-10005650-2027-01-15-M-LK-ARENA-TOUR-2026-2027-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【神奈川】M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」",
+      "date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【神奈川】M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」",
+      "when": "1/15",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/10005650"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50000887-2027-01-15-HAPPY-BiRTHDAY-",
+      "type": "誕生日",
+      "icon": "🎂",
+      "title": "【HAPPY BiRTHDAY!】大野遥斗",
+      "date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "お祝い情報を確認",
+      "who": "iiONDO",
+      "oshi": "ebidan",
+      "group_key": "iiondo",
+      "group_name": "iiONDO",
+      "group_keys": [
+        "iiondo"
+      ],
+      "group_names": [
+        "iiONDO"
+      ],
+      "what": "【HAPPY BiRTHDAY!】大野遥斗",
+      "when": "1/15",
+      "todo": "お祝い情報を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50000887"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001891-2027-01-15-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【武藤潤】テレビ東京「ゆげたつらん」",
+      "date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "原因は自分にある。",
+      "oshi": "ebidan",
+      "group_key": "genjibu",
+      "group_name": "原因は自分にある。",
+      "group_keys": [
+        "genjibu"
+      ],
+      "group_names": [
+        "原因は自分にある。"
+      ],
+      "what": "【武藤潤】テレビ東京「ゆげたつらん」",
+      "when": "1/15",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001891"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-10005651-2027-01-16-M-LK-ARENA-TOUR-2026-2027-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【神奈川】M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」",
+      "date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【神奈川】M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」",
+      "when": "1/16",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/10005651"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001207-2027-01-16-TBS-M-LK-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "TBS「M!LKの爆裂ミッション」",
+      "date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "TBS「M!LKの爆裂ミッション」",
+      "when": "1/16",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001207"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001456-2027-01-16-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【高岡ミロ／森田璃空】日本テレビ ドラマ「花ざかりの君たちへ」",
+      "date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "Lienel",
+      "oshi": "ebidan",
+      "group_key": "lienel",
+      "group_name": "Lienel",
+      "group_keys": [
+        "lienel"
+      ],
+      "group_names": [
+        "Lienel"
+      ],
+      "what": "【高岡ミロ／森田璃空】日本テレビ ドラマ「花ざかりの君たちへ」",
+      "when": "1/16",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001456"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001534-2027-01-16-404-Vol-9-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【リョウガ／ユーキ】「ハイドアウト404 Vol.9」",
+      "date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【リョウガ／ユーキ】「ハイドアウト404 Vol.9」",
+      "when": "1/16",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001534"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001540-2027-01-16-8th-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【大阪】8thシングル「ニコニコニコイチ」発売記念リリースイベント",
+      "date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "ICEx",
+      "oshi": "ebidan",
+      "group_key": "icex",
+      "group_name": "ICEx",
+      "group_keys": [
+        "icex"
+      ],
+      "group_names": [
+        "ICEx"
+      ],
+      "what": "【大阪】8thシングル「ニコニコニコイチ」発売記念リリースイベント",
+      "when": "1/16",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001540"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001801-2027-01-16-3rd-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【大阪】メジャー3rdシングル「ラブ！ディスコティック」発売記念イベント",
+      "date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "Lienel",
+      "oshi": "ebidan",
+      "group_key": "lienel",
+      "group_name": "Lienel",
+      "group_keys": [
+        "lienel"
+      ],
+      "group_names": [
+        "Lienel"
+      ],
+      "what": "【大阪】メジャー3rdシングル「ラブ！ディスコティック」発売記念イベント",
+      "when": "1/16",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001801"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50002026-2027-01-16-Yes-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【千葉】「Yes! 飛び出せ! 僕らの移動教室」リリースイベント",
+      "date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "iiONDO",
+      "oshi": "ebidan",
+      "group_key": "iiondo",
+      "group_name": "iiONDO",
+      "group_keys": [
+        "iiondo"
+      ],
+      "group_names": [
+        "iiONDO"
+      ],
+      "what": "【千葉】「Yes! 飛び出せ! 僕らの移動教室」リリースイベント",
+      "when": "1/16",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50002026"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50002056-2027-01-16-KICKOFF-TALK-2027-",
+      "type": "イベント",
+      "icon": "🎟️",
+      "title": "【飯島颯】「KICKOFF TALK 2027」",
+      "date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "公演・出演情報を確認",
+      "who": "SUPER★DRAGON",
+      "oshi": "ebidan",
+      "group_key": "superdragon",
+      "group_name": "SUPER★DRAGON",
+      "group_keys": [
+        "superdragon"
+      ],
+      "group_names": [
+        "SUPER★DRAGON"
+      ],
+      "what": "【飯島颯】「KICKOFF TALK 2027」",
+      "when": "1/16",
+      "todo": "公演・出演情報を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50002056"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-10006434-2027-01-16-BUDDiiS-vol-12-Hall-Tour-LiMiT-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【東京】「BUDDiiS vol.12 Hall Tour - LiMiT -」",
+      "date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "BUDDiiS",
+      "oshi": "ebidan",
+      "group_key": "buddiis",
+      "group_name": "BUDDiiS",
+      "group_keys": [
+        "buddiis"
+      ],
+      "group_names": [
+        "BUDDiiS"
+      ],
+      "what": "【東京】「BUDDiiS vol.12 Hall Tour - LiMiT -」",
+      "when": "1/16",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/10006434"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001691-2027-01-16-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【吉田仁人／阿久根温世】東海テレビ・フジテレビ系全国ネット 土ドラ「いま「余生」って言いました？」",
+      "date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【吉田仁人／阿久根温世】東海テレビ・フジテレビ系全国ネット 土ドラ「いま「余生」って言いました？」",
+      "when": "1/16",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001691"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-10005652-2027-01-17-M-LK-ARENA-TOUR-2026-2027-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【神奈川】M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」",
+      "date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【神奈川】M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」",
+      "when": "1/17",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/10005652"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-10005671-2027-01-17-Sakurashimeji-Hall-Tour-2027-soup-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【東京】「Sakurashimeji Hall Tour 2027 \"soup\"」",
+      "date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "Sakurashimeji",
+      "oshi": "ebidan",
+      "group_key": "sakurashimeji",
+      "group_name": "Sakurashimeji",
+      "group_keys": [
+        "sakurashimeji"
+      ],
+      "group_names": [
+        "Sakurashimeji"
+      ],
+      "what": "【東京】「Sakurashimeji Hall Tour 2027 \"soup\"」",
+      "when": "1/17",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/10005671"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001541-2027-01-17-8th-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【大阪】8thシングル「ニコニコニコイチ」発売記念リリースイベント",
+      "date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "ICEx",
+      "oshi": "ebidan",
+      "group_key": "icex",
+      "group_name": "ICEx",
+      "group_keys": [
+        "icex"
+      ],
+      "group_names": [
+        "ICEx"
+      ],
+      "what": "【大阪】8thシングル「ニコニコニコイチ」発売記念リリースイベント",
+      "when": "1/17",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001541"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001798-2027-01-17-2nd-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【千葉】2nd シングル『ツンデレシピ』発売記念リリースイベント",
+      "date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "iiONDO",
+      "oshi": "ebidan",
+      "group_key": "iiondo",
+      "group_name": "iiONDO",
+      "group_keys": [
+        "iiondo"
+      ],
+      "group_names": [
+        "iiONDO"
+      ],
+      "what": "【千葉】2nd シングル『ツンデレシピ』発売記念リリースイベント",
+      "when": "1/17",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001798"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001802-2027-01-17-3rd-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【愛知】メジャー3rdシングル「ラブ！ディスコティック」発売記念イベント",
+      "date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "Lienel",
+      "oshi": "ebidan",
+      "group_key": "lienel",
+      "group_name": "Lienel",
+      "group_keys": [
+        "lienel"
+      ],
+      "group_names": [
+        "Lienel"
+      ],
+      "what": "【愛知】メジャー3rdシングル「ラブ！ディスコティック」発売記念イベント",
+      "when": "1/17",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001802"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001912-2027-01-17-ABEMA-Heads-Up-Dungeon-",
+      "type": "予定",
+      "icon": "📌",
+      "title": "【ユーキ】ABEMA「Heads Up Dungeon」",
+      "date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "詳細を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【ユーキ】ABEMA「Heads Up Dungeon」",
+      "when": "1/17",
+      "todo": "詳細を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001912"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001971-2027-01-17-TAKUYA-NHK-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【TAKUYA】NHK総合大河ドラマ「逆賊の幕臣」",
+      "date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【TAKUYA】NHK総合大河ドラマ「逆賊の幕臣」",
+      "when": "1/17",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001971"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001959-2027-01-17-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【佐野勇斗】日本テレビ系 日曜ドラマ「ディアマミー 俺たちの母ちゃんは、殺された。」",
+      "date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【佐野勇斗】日本テレビ系 日曜ドラマ「ディアマミー 俺たちの母ちゃんは、殺された。」",
+      "when": "1/17",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001959"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50000404-2027-01-18-QR-",
+      "type": "出演",
+      "icon": "📻",
+      "title": "【カイ／リョウガ】文化放送「稜海しました！超特急QR」",
+      "date": "2027-01-18",
+      "end_date": "2027-01-18",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【カイ／リョウガ】文化放送「稜海しました！超特急QR」",
+      "when": "1/18",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50000404"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001764-2027-01-18-REI-DEEP-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【REI】日本テレビ系 ドラマDEEP「やっとお前が地獄に行くとこ見れるね」",
+      "date": "2027-01-18",
+      "end_date": "2027-01-18",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ONE N' ONLY",
+      "oshi": "ebidan",
+      "group_key": "onenonly",
+      "group_name": "ONE N' ONLY",
+      "group_keys": [
+        "onenonly"
+      ],
+      "group_names": [
+        "ONE N' ONLY"
+      ],
+      "what": "【REI】日本テレビ系 ドラマDEEP「やっとお前が地獄に行くとこ見れるね」",
+      "when": "1/18",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001764"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50002045-2027-01-18-TBS-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【タカシ】TBS系「ラヴィット！」",
+      "date": "2027-01-18",
+      "end_date": "2027-01-18",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【タカシ】TBS系「ラヴィット！」",
+      "when": "1/18",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50002045"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50000330-2027-01-19-FM-ONE-N-ONLY-",
+      "type": "出演",
+      "icon": "📻",
+      "title": "FM大阪「ONE N' ONLYの夜ふかしナイトフィーバー！」",
+      "date": "2027-01-19",
+      "end_date": "2027-01-19",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ONE N' ONLY",
+      "oshi": "ebidan",
+      "group_key": "onenonly",
+      "group_name": "ONE N' ONLY",
+      "group_keys": [
+        "onenonly"
+      ],
+      "group_names": [
+        "ONE N' ONLY"
+      ],
+      "what": "FM大阪「ONE N' ONLYの夜ふかしナイトフィーバー！」",
+      "when": "1/19",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50000330"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001632-2027-01-19-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【田中洸希／大倉空人】フジテレビ(関東ローカル)「女優失格」",
+      "date": "2027-01-19",
+      "end_date": "2027-01-19",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "SUPER★DRAGON",
+      "oshi": "ebidan",
+      "group_key": "superdragon",
+      "group_name": "SUPER★DRAGON",
+      "group_keys": [
+        "superdragon"
+      ],
+      "group_names": [
+        "SUPER★DRAGON"
+      ],
+      "what": "【田中洸希／大倉空人】フジテレビ(関東ローカル)「女優失格」",
+      "when": "1/19",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001632"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50002042-2027-01-19-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【カイ】日本テレビ「龍宮城のカリスマの宿題」",
+      "date": "2027-01-19",
+      "end_date": "2027-01-19",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【カイ】日本テレビ「龍宮城のカリスマの宿題」",
+      "when": "1/19",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50002042"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50000857-2027-01-20-HAPPY-BiRTHDAY-",
+      "type": "誕生日",
+      "icon": "🎂",
+      "title": "【HAPPY BiRTHDAY!】守本勝倶",
+      "date": "2027-01-20",
+      "end_date": "2027-01-20",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "お祝い情報を確認",
+      "who": "iiONDO",
+      "oshi": "ebidan",
+      "group_key": "iiondo",
+      "group_name": "iiONDO",
+      "group_keys": [
+        "iiondo"
+      ],
+      "group_names": [
+        "iiONDO"
+      ],
+      "what": "【HAPPY BiRTHDAY!】守本勝倶",
+      "when": "1/20",
+      "todo": "お祝い情報を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50000857"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001115-2027-01-20-MBS-A-",
+      "type": "出演",
+      "icon": "📻",
+      "title": "【田中雅功】MBSラジオ「ヤングタウンA水曜日」",
+      "date": "2027-01-20",
+      "end_date": "2027-01-20",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "Sakurashimeji",
+      "oshi": "ebidan",
+      "group_key": "sakurashimeji",
+      "group_name": "Sakurashimeji",
+      "group_keys": [
+        "sakurashimeji"
+      ],
+      "group_names": [
+        "Sakurashimeji"
+      ],
+      "what": "【田中雅功】MBSラジオ「ヤングタウンA水曜日」",
+      "when": "1/20",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001115"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001659-2027-01-20-HAYATO-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【HAYATO／長野凌大】中京テレビ・日本テレビ系 全国ネット 水曜プラチナイトドラマ「昭和だったら私だって結婚できるわ！」",
+      "date": "2027-01-20",
+      "end_date": "2027-01-20",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ONE N' ONLY",
+      "oshi": "ebidan",
+      "group_key": "onenonly",
+      "group_name": "ONE N' ONLY",
+      "group_keys": [
+        "onenonly"
+      ],
+      "group_names": [
+        "ONE N' ONLY"
+      ],
+      "what": "【HAYATO／長野凌大】中京テレビ・日本テレビ系 全国ネット 水曜プラチナイトドラマ「昭和だったら私だって結婚できるわ！」",
+      "when": "1/20",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001659"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001814-2027-01-20-SHOW-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【SHOW】テレビ大阪「サレ妻双子、復讐します。」",
+      "date": "2027-01-20",
+      "end_date": "2027-01-20",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "BUDDiiS",
+      "oshi": "ebidan",
+      "group_key": "buddiis",
+      "group_name": "BUDDiiS",
+      "group_keys": [
+        "buddiis"
+      ],
+      "group_names": [
+        "BUDDiiS"
+      ],
+      "what": "【SHOW】テレビ大阪「サレ妻双子、復讐します。」",
+      "when": "1/20",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001814"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001832-2027-01-20-25-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【長野凌大】テレビ東京 ⽔ドラ25「俺たちつき合ってないから」",
+      "date": "2027-01-20",
+      "end_date": "2027-01-20",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "原因は自分にある。",
+      "oshi": "ebidan",
+      "group_key": "genjibu",
+      "group_name": "原因は自分にある。",
+      "group_keys": [
+        "genjibu"
+      ],
+      "group_names": [
+        "原因は自分にある。"
+      ],
+      "what": "【長野凌大】テレビ東京 ⽔ドラ25「俺たちつき合ってないから」",
+      "when": "1/20",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001832"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001879-2027-01-20-NAOYA-NEXT-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【NAOYA】テレビ東京 ドラマNEXT「逆襲シンデレラ〜毒妹のすべてを奪うまで〜」",
+      "date": "2027-01-20",
+      "end_date": "2027-01-20",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ONE N' ONLY",
+      "oshi": "ebidan",
+      "group_key": "onenonly",
+      "group_name": "ONE N' ONLY",
+      "group_keys": [
+        "onenonly"
+      ],
+      "group_names": [
+        "ONE N' ONLY"
+      ],
+      "what": "【NAOYA】テレビ東京 ドラマNEXT「逆襲シンデレラ〜毒妹のすべてを奪うまで〜」",
+      "when": "1/20",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001879"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001939-2027-01-20-F-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【山中柔太朗】カンテレ・フジテレビ系全国ネット 水ドラ★イレブン「週刊連載Fの大罪」",
+      "date": "2027-01-20",
+      "end_date": "2027-01-20",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【山中柔太朗】カンテレ・フジテレビ系全国ネット 水ドラ★イレブン「週刊連載Fの大罪」",
+      "when": "1/20",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001939"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50000945-2027-01-21-ICEx-",
+      "type": "出演",
+      "icon": "📻",
+      "title": "文化放送「ICEx の愛すべきラジオ」",
+      "date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ICEx",
+      "oshi": "ebidan",
+      "group_key": "icex",
+      "group_name": "ICEx",
+      "group_keys": [
+        "icex"
+      ],
+      "group_names": [
+        "ICEx"
+      ],
+      "what": "文化放送「ICEx の愛すべきラジオ」",
+      "when": "1/21",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50000945"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50000972-2027-01-21-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "テレビ朝日「ゲンジブハウス」",
+      "date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "原因は自分にある。",
+      "oshi": "ebidan",
+      "group_key": "genjibu",
+      "group_name": "原因は自分にある。",
+      "group_keys": [
+        "genjibu"
+      ],
+      "group_names": [
+        "原因は自分にある。"
+      ],
+      "what": "テレビ朝日「ゲンジブハウス」",
+      "when": "1/21",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50000972"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001671-2027-01-21-REI-MBS-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【REI】MBS ドラマフィル「そんなに言うなら抱いてやる」",
+      "date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ONE N' ONLY",
+      "oshi": "ebidan",
+      "group_key": "onenonly",
+      "group_name": "ONE N' ONLY",
+      "group_keys": [
+        "onenonly"
+      ],
+      "group_names": [
+        "ONE N' ONLY"
+      ],
+      "what": "【REI】MBS ドラマフィル「そんなに言うなら抱いてやる」",
+      "when": "1/21",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001671"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001740-2027-01-21-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【杢代和人】フジテレビ系 新木曜劇場「この世は戦う価値がある」",
+      "date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "原因は自分にある。",
+      "oshi": "ebidan",
+      "group_key": "genjibu",
+      "group_name": "原因は自分にある。",
+      "group_keys": [
+        "genjibu"
+      ],
+      "group_names": [
+        "原因は自分にある。"
+      ],
+      "what": "【杢代和人】フジテレビ系 新木曜劇場「この世は戦う価値がある」",
+      "when": "1/21",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001740"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001809-2027-01-21-STAR-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "フジテレビ系「STAR」",
+      "date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "原因は自分にある。",
+      "oshi": "ebidan",
+      "group_key": "genjibu",
+      "group_name": "原因は自分にある。",
+      "group_keys": [
+        "genjibu"
+      ],
+      "group_names": [
+        "原因は自分にある。"
+      ],
+      "what": "フジテレビ系「STAR」",
+      "when": "1/21",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001809"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001236-2027-01-21-NHK-E-NHK-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【曽野舜太】NHK Eテレ「NHK高校講座 ベーシック英語」",
+      "date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【曽野舜太】NHK Eテレ「NHK高校講座 ベーシック英語」",
+      "when": "1/21",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001236"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50000492-2027-01-21-M-LK-",
+      "type": "出演",
+      "icon": "📻",
+      "title": "【吉田仁人】文化放送「M!LK 吉田仁人のレコメン！」",
+      "date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【吉田仁人】文化放送「M!LK 吉田仁人のレコメン！」",
+      "when": "1/21",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50000492"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001617-2027-01-22-FUMIYA-",
+      "type": "イベント",
+      "icon": "🎟️",
+      "title": "【FUMIYA】舞台「地雷グリコ」",
+      "date": "2027-01-22",
+      "end_date": "2027-01-22",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "公演・出演情報を確認",
+      "who": "BUDDiiS",
+      "oshi": "ebidan",
+      "group_key": "buddiis",
+      "group_name": "BUDDiiS",
+      "group_keys": [
+        "buddiis"
+      ],
+      "group_names": [
+        "BUDDiiS"
+      ],
+      "what": "【FUMIYA】舞台「地雷グリコ」",
+      "when": "1/22",
+      "todo": "公演・出演情報を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001617"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001892-2027-01-22-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【武藤潤】テレビ東京「ゆげたつらん」",
+      "date": "2027-01-22",
+      "end_date": "2027-01-22",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "原因は自分にある。",
+      "oshi": "ebidan",
+      "group_key": "genjibu",
+      "group_name": "原因は自分にある。",
+      "group_keys": [
+        "genjibu"
+      ],
+      "group_names": [
+        "原因は自分にある。"
+      ],
+      "what": "【武藤潤】テレビ東京「ゆげたつらん」",
+      "when": "1/22",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001892"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001208-2027-01-23-TBS-M-LK-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "TBS「M!LKの爆裂ミッション」",
+      "date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "TBS「M!LKの爆裂ミッション」",
+      "when": "1/23",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001208"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001457-2027-01-23-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【高岡ミロ／森田璃空】日本テレビ ドラマ「花ざかりの君たちへ」",
+      "date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "Lienel",
+      "oshi": "ebidan",
+      "group_key": "lienel",
+      "group_name": "Lienel",
+      "group_keys": [
+        "lienel"
+      ],
+      "group_names": [
+        "Lienel"
+      ],
+      "what": "【高岡ミロ／森田璃空】日本テレビ ドラマ「花ざかりの君たちへ」",
+      "when": "1/23",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001457"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001542-2027-01-23-8th-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【千葉】8thシングル「ニコニコニコイチ」発売記念リリースイベント",
+      "date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "ICEx",
+      "oshi": "ebidan",
+      "group_key": "icex",
+      "group_name": "ICEx",
+      "group_keys": [
+        "icex"
+      ],
+      "group_names": [
+        "ICEx"
+      ],
+      "what": "【千葉】8thシングル「ニコニコニコイチ」発売記念リリースイベント",
+      "when": "1/23",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001542"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001618-2027-01-23-FUMIYA-",
+      "type": "イベント",
+      "icon": "🎟️",
+      "title": "【FUMIYA】舞台「地雷グリコ」",
+      "date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "公演・出演情報を確認",
+      "who": "BUDDiiS",
+      "oshi": "ebidan",
+      "group_key": "buddiis",
+      "group_name": "BUDDiiS",
+      "group_keys": [
+        "buddiis"
+      ],
+      "group_names": [
+        "BUDDiiS"
+      ],
+      "what": "【FUMIYA】舞台「地雷グリコ」",
+      "when": "1/23",
+      "todo": "公演・出演情報を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001618"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001670-2027-01-23-FUMINORI-KEVIN-TAKUYA-CS-NEXT-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【FUMINORI／KEVIN／TAKUYA】CS放送フジテレビNEXT「スパイストラベラー」",
+      "date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "BUDDiiS",
+      "oshi": "ebidan",
+      "group_key": "buddiis",
+      "group_name": "BUDDiiS",
+      "group_keys": [
+        "buddiis"
+      ],
+      "group_names": [
+        "BUDDiiS"
+      ],
+      "what": "【FUMINORI／KEVIN／TAKUYA】CS放送フジテレビNEXT「スパイストラベラー」",
+      "when": "1/23",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001670"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001803-2027-01-23-3rd-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【千葉】メジャー3rdシングル「ラブ！ディスコティック」発売記念イベント",
+      "date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "Lienel",
+      "oshi": "ebidan",
+      "group_key": "lienel",
+      "group_name": "Lienel",
+      "group_keys": [
+        "lienel"
+      ],
+      "group_names": [
+        "Lienel"
+      ],
+      "what": "【千葉】メジャー3rdシングル「ラブ！ディスコティック」発売記念イベント",
+      "when": "1/23",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001803"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001840-2027-01-23-ABC-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【八神遼介】ABCテレビ「睨めば恋」",
+      "date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ICEx",
+      "oshi": "ebidan",
+      "group_key": "icex",
+      "group_name": "ICEx",
+      "group_keys": [
+        "icex"
+      ],
+      "group_names": [
+        "ICEx"
+      ],
+      "what": "【八神遼介】ABCテレビ「睨めば恋」",
+      "when": "1/23",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001840"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001692-2027-01-23-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【吉田仁人／阿久根温世】東海テレビ・フジテレビ系全国ネット 土ドラ「いま「余生」って言いました？」",
+      "date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【吉田仁人／阿久根温世】東海テレビ・フジテレビ系全国ネット 土ドラ「いま「余生」って言いました？」",
+      "when": "1/23",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001692"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-10001076-2027-01-24-HAPPY-BiRTHDAY-",
+      "type": "誕生日",
+      "icon": "🎂",
+      "title": "【HAPPY BiRTHDAY!】田中雅功",
+      "date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "お祝い情報を確認",
+      "who": "Sakurashimeji",
+      "oshi": "ebidan",
+      "group_key": "sakurashimeji",
+      "group_name": "Sakurashimeji",
+      "group_keys": [
+        "sakurashimeji"
+      ],
+      "group_names": [
+        "Sakurashimeji"
+      ],
+      "what": "【HAPPY BiRTHDAY!】田中雅功",
+      "when": "1/24",
+      "todo": "お祝い情報を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/10001076"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50000284-2027-01-24-Sakurashimeji-Hall-Tour-2027-soup-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【東京】「Sakurashimeji Hall Tour 2027 \"soup\"」追加公演",
+      "date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "Sakurashimeji",
+      "oshi": "ebidan",
+      "group_key": "sakurashimeji",
+      "group_name": "Sakurashimeji",
+      "group_keys": [
+        "sakurashimeji"
+      ],
+      "group_names": [
+        "Sakurashimeji"
+      ],
+      "what": "【東京】「Sakurashimeji Hall Tour 2027 \"soup\"」追加公演",
+      "when": "1/24",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50000284"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001543-2027-01-24-8th-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【関東】8thシングル「ニコニコニコイチ」発売記念リリースイベント",
+      "date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "ICEx",
+      "oshi": "ebidan",
+      "group_key": "icex",
+      "group_name": "ICEx",
+      "group_keys": [
+        "icex"
+      ],
+      "group_names": [
+        "ICEx"
+      ],
+      "what": "【関東】8thシングル「ニコニコニコイチ」発売記念リリースイベント",
+      "when": "1/24",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001543"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001619-2027-01-24-FUMIYA-",
+      "type": "イベント",
+      "icon": "🎟️",
+      "title": "【FUMIYA】舞台「地雷グリコ」",
+      "date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "公演・出演情報を確認",
+      "who": "BUDDiiS",
+      "oshi": "ebidan",
+      "group_key": "buddiis",
+      "group_name": "BUDDiiS",
+      "group_keys": [
+        "buddiis"
+      ],
+      "group_names": [
+        "BUDDiiS"
+      ],
+      "what": "【FUMIYA】舞台「地雷グリコ」",
+      "when": "1/24",
+      "todo": "公演・出演情報を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001619"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001799-2027-01-24-2nd-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【愛知】2nd シングル『ツンデレシピ』発売記念リリースイベント",
+      "date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "iiONDO",
+      "oshi": "ebidan",
+      "group_key": "iiondo",
+      "group_name": "iiONDO",
+      "group_keys": [
+        "iiondo"
+      ],
+      "group_names": [
+        "iiONDO"
+      ],
+      "what": "【愛知】2nd シングル『ツンデレシピ』発売記念リリースイベント",
+      "when": "1/24",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001799"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001850-2027-01-24-ABC-L-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【⼭本⿓⼈】ABCテレビ（関西ローカル）ドラマ L「ノイジールームメイト」",
+      "date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ICEx",
+      "oshi": "ebidan",
+      "group_key": "icex",
+      "group_name": "ICEx",
+      "group_keys": [
+        "icex"
+      ],
+      "group_names": [
+        "ICEx"
+      ],
+      "what": "【⼭本⿓⼈】ABCテレビ（関西ローカル）ドラマ L「ノイジールームメイト」",
+      "when": "1/24",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001850"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001913-2027-01-24-ABEMA-Heads-Up-Dungeon-",
+      "type": "予定",
+      "icon": "📌",
+      "title": "【ユーキ】ABEMA「Heads Up Dungeon」",
+      "date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "詳細を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【ユーキ】ABEMA「Heads Up Dungeon」",
+      "when": "1/24",
+      "todo": "詳細を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001913"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001972-2027-01-24-TAKUYA-NHK-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【TAKUYA】NHK総合大河ドラマ「逆賊の幕臣」",
+      "date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【TAKUYA】NHK総合大河ドラマ「逆賊の幕臣」",
+      "when": "1/24",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001972"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001960-2027-01-24-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【佐野勇斗】日本テレビ系 日曜ドラマ「ディアマミー 俺たちの母ちゃんは、殺された。」",
+      "date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【佐野勇斗】日本テレビ系 日曜ドラマ「ディアマミー 俺たちの母ちゃんは、殺された。」",
+      "when": "1/24",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001960"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-10002381-2027-01-25-HAPPY-BiRTHDAY-",
+      "type": "誕生日",
+      "icon": "🎂",
+      "title": "【HAPPY BiRTHDAY!】芳賀柊斗",
+      "date": "2027-01-25",
+      "end_date": "2027-01-25",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "お祝い情報を確認",
+      "who": "Lienel",
+      "oshi": "ebidan",
+      "group_key": "lienel",
+      "group_name": "Lienel",
+      "group_keys": [
+        "lienel"
+      ],
+      "group_names": [
+        "Lienel"
+      ],
+      "what": "【HAPPY BiRTHDAY!】芳賀柊斗",
+      "when": "1/25",
+      "todo": "お祝い情報を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/10002381"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50000405-2027-01-25-QR-",
+      "type": "出演",
+      "icon": "📻",
+      "title": "【カイ／リョウガ】文化放送「稜海しました！超特急QR」",
+      "date": "2027-01-25",
+      "end_date": "2027-01-25",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【カイ／リョウガ】文化放送「稜海しました！超特急QR」",
+      "when": "1/25",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50000405"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001765-2027-01-25-REI-DEEP-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【REI】日本テレビ系 ドラマDEEP「やっとお前が地獄に行くとこ見れるね」",
+      "date": "2027-01-25",
+      "end_date": "2027-01-25",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ONE N' ONLY",
+      "oshi": "ebidan",
+      "group_key": "onenonly",
+      "group_name": "ONE N' ONLY",
+      "group_keys": [
+        "onenonly"
+      ],
+      "group_names": [
+        "ONE N' ONLY"
+      ],
+      "what": "【REI】日本テレビ系 ドラマDEEP「やっとお前が地獄に行くとこ見れるね」",
+      "when": "1/25",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001765"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50002046-2027-01-25-TBS-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【タカシ】TBS系「ラヴィット！」",
+      "date": "2027-01-25",
+      "end_date": "2027-01-25",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【タカシ】TBS系「ラヴィット！」",
+      "when": "1/25",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50002046"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50000331-2027-01-26-FM-ONE-N-ONLY-",
+      "type": "出演",
+      "icon": "📻",
+      "title": "FM大阪「ONE N' ONLYの夜ふかしナイトフィーバー！」",
+      "date": "2027-01-26",
+      "end_date": "2027-01-26",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ONE N' ONLY",
+      "oshi": "ebidan",
+      "group_key": "onenonly",
+      "group_name": "ONE N' ONLY",
+      "group_keys": [
+        "onenonly"
+      ],
+      "group_names": [
+        "ONE N' ONLY"
+      ],
+      "what": "FM大阪「ONE N' ONLYの夜ふかしナイトフィーバー！」",
+      "when": "1/26",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50000331"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001633-2027-01-26-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【田中洸希／大倉空人】フジテレビ(関東ローカル)「女優失格」",
+      "date": "2027-01-26",
+      "end_date": "2027-01-26",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "SUPER★DRAGON",
+      "oshi": "ebidan",
+      "group_key": "superdragon",
+      "group_name": "SUPER★DRAGON",
+      "group_keys": [
+        "superdragon"
+      ],
+      "group_names": [
+        "SUPER★DRAGON"
+      ],
+      "what": "【田中洸希／大倉空人】フジテレビ(関東ローカル)「女優失格」",
+      "when": "1/26",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001633"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001915-2027-01-26-",
+      "type": "発売",
+      "icon": "📖",
+      "title": "【三戸琳仁】『「そのまま」描いていい写真集 なつめさんち×マサヤ・イチ』",
+      "date": "2027-01-26",
+      "end_date": "2027-01-26",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "発売情報を確認",
+      "who": "iiONDO",
+      "oshi": "ebidan",
+      "group_key": "iiondo",
+      "group_name": "iiONDO",
+      "group_keys": [
+        "iiondo"
+      ],
+      "group_names": [
+        "iiONDO"
+      ],
+      "what": "【三戸琳仁】『「そのまま」描いていい写真集 なつめさんち×マサヤ・イチ』",
+      "when": "1/26",
+      "todo": "発売情報を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001915"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50002043-2027-01-26-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【カイ】日本テレビ「龍宮城のカリスマの宿題」",
+      "date": "2027-01-26",
+      "end_date": "2027-01-26",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【カイ】日本テレビ「龍宮城のカリスマの宿題」",
+      "when": "1/26",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50002043"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001116-2027-01-27-MBS-A-",
+      "type": "出演",
+      "icon": "📻",
+      "title": "【田中雅功】MBSラジオ「ヤングタウンA水曜日」",
+      "date": "2027-01-27",
+      "end_date": "2027-01-27",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "Sakurashimeji",
+      "oshi": "ebidan",
+      "group_key": "sakurashimeji",
+      "group_name": "Sakurashimeji",
+      "group_keys": [
+        "sakurashimeji"
+      ],
+      "group_names": [
+        "Sakurashimeji"
+      ],
+      "what": "【田中雅功】MBSラジオ「ヤングタウンA水曜日」",
+      "when": "1/27",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001116"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001660-2027-01-27-HAYATO-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【HAYATO／長野凌大】中京テレビ・日本テレビ系 全国ネット 水曜プラチナイトドラマ「昭和だったら私だって結婚できるわ！」",
+      "date": "2027-01-27",
+      "end_date": "2027-01-27",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ONE N' ONLY",
+      "oshi": "ebidan",
+      "group_key": "onenonly",
+      "group_name": "ONE N' ONLY",
+      "group_keys": [
+        "onenonly"
+      ],
+      "group_names": [
+        "ONE N' ONLY"
+      ],
+      "what": "【HAYATO／長野凌大】中京テレビ・日本テレビ系 全国ネット 水曜プラチナイトドラマ「昭和だったら私だって結婚できるわ！」",
+      "when": "1/27",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001660"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001816-2027-01-27-SHOW-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【SHOW】テレビ大阪「サレ妻双子、復讐します。」",
+      "date": "2027-01-27",
+      "end_date": "2027-01-27",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "BUDDiiS",
+      "oshi": "ebidan",
+      "group_key": "buddiis",
+      "group_name": "BUDDiiS",
+      "group_keys": [
+        "buddiis"
+      ],
+      "group_names": [
+        "BUDDiiS"
+      ],
+      "what": "【SHOW】テレビ大阪「サレ妻双子、復讐します。」",
+      "when": "1/27",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001816"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001833-2027-01-27-25-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【長野凌大】テレビ東京 ⽔ドラ25「俺たちつき合ってないから」",
+      "date": "2027-01-27",
+      "end_date": "2027-01-27",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "原因は自分にある。",
+      "oshi": "ebidan",
+      "group_key": "genjibu",
+      "group_name": "原因は自分にある。",
+      "group_keys": [
+        "genjibu"
+      ],
+      "group_names": [
+        "原因は自分にある。"
+      ],
+      "what": "【長野凌大】テレビ東京 ⽔ドラ25「俺たちつき合ってないから」",
+      "when": "1/27",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001833"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001880-2027-01-27-NAOYA-NEXT-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【NAOYA】テレビ東京 ドラマNEXT「逆襲シンデレラ〜毒妹のすべてを奪うまで〜」",
+      "date": "2027-01-27",
+      "end_date": "2027-01-27",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ONE N' ONLY",
+      "oshi": "ebidan",
+      "group_key": "onenonly",
+      "group_name": "ONE N' ONLY",
+      "group_keys": [
+        "onenonly"
+      ],
+      "group_names": [
+        "ONE N' ONLY"
+      ],
+      "what": "【NAOYA】テレビ東京 ドラマNEXT「逆襲シンデレラ〜毒妹のすべてを奪うまで〜」",
+      "when": "1/27",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001880"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001941-2027-01-27-F-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【山中柔太朗】カンテレ・フジテレビ系全国ネット 水ドラ★イレブン「週刊連載Fの大罪」",
+      "date": "2027-01-27",
+      "end_date": "2027-01-27",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【山中柔太朗】カンテレ・フジテレビ系全国ネット 水ドラ★イレブン「週刊連載Fの大罪」",
+      "when": "1/27",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001941"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50000946-2027-01-28-ICEx-",
+      "type": "出演",
+      "icon": "📻",
+      "title": "文化放送「ICEx の愛すべきラジオ」",
+      "date": "2027-01-28",
+      "end_date": "2027-01-28",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ICEx",
+      "oshi": "ebidan",
+      "group_key": "icex",
+      "group_name": "ICEx",
+      "group_keys": [
+        "icex"
+      ],
+      "group_names": [
+        "ICEx"
+      ],
+      "what": "文化放送「ICEx の愛すべきラジオ」",
+      "when": "1/28",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50000946"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50000973-2027-01-28-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "テレビ朝日「ゲンジブハウス」",
+      "date": "2027-01-28",
+      "end_date": "2027-01-28",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "原因は自分にある。",
+      "oshi": "ebidan",
+      "group_key": "genjibu",
+      "group_name": "原因は自分にある。",
+      "group_keys": [
+        "genjibu"
+      ],
+      "group_names": [
+        "原因は自分にある。"
+      ],
+      "what": "テレビ朝日「ゲンジブハウス」",
+      "when": "1/28",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50000973"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001672-2027-01-28-REI-MBS-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【REI】MBS ドラマフィル「そんなに言うなら抱いてやる」",
+      "date": "2027-01-28",
+      "end_date": "2027-01-28",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ONE N' ONLY",
+      "oshi": "ebidan",
+      "group_key": "onenonly",
+      "group_name": "ONE N' ONLY",
+      "group_keys": [
+        "onenonly"
+      ],
+      "group_names": [
+        "ONE N' ONLY"
+      ],
+      "what": "【REI】MBS ドラマフィル「そんなに言うなら抱いてやる」",
+      "when": "1/28",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001672"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001741-2027-01-28-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【杢代和人】フジテレビ系 新木曜劇場「この世は戦う価値がある」",
+      "date": "2027-01-28",
+      "end_date": "2027-01-28",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "原因は自分にある。",
+      "oshi": "ebidan",
+      "group_key": "genjibu",
+      "group_name": "原因は自分にある。",
+      "group_keys": [
+        "genjibu"
+      ],
+      "group_names": [
+        "原因は自分にある。"
+      ],
+      "what": "【杢代和人】フジテレビ系 新木曜劇場「この世は戦う価値がある」",
+      "when": "1/28",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001741"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001237-2027-01-28-NHK-E-NHK-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【曽野舜太】NHK Eテレ「NHK高校講座 ベーシック英語」",
+      "date": "2027-01-28",
+      "end_date": "2027-01-28",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【曽野舜太】NHK Eテレ「NHK高校講座 ベーシック英語」",
+      "when": "1/28",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001237"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50000493-2027-01-28-M-LK-",
+      "type": "出演",
+      "icon": "📻",
+      "title": "【吉田仁人】文化放送「M!LK 吉田仁人のレコメン！」",
+      "date": "2027-01-28",
+      "end_date": "2027-01-28",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【吉田仁人】文化放送「M!LK 吉田仁人のレコメン！」",
+      "when": "1/28",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50000493"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-10000885-2027-01-29-HAPPY-BiRTHDAY-",
+      "type": "誕生日",
+      "icon": "🎂",
+      "title": "【HAPPY BiRTHDAY!】志村玲於",
+      "date": "2027-01-29",
+      "end_date": "2027-01-29",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "お祝い情報を確認",
+      "who": "SUPER★DRAGON",
+      "oshi": "ebidan",
+      "group_key": "superdragon",
+      "group_name": "SUPER★DRAGON",
+      "group_keys": [
+        "superdragon"
+      ],
+      "group_names": [
+        "SUPER★DRAGON"
+      ],
+      "what": "【HAPPY BiRTHDAY!】志村玲於",
+      "when": "1/29",
+      "todo": "お祝い情報を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/10000885"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001162-2027-01-29-",
+      "type": "イベント",
+      "icon": "🎟️",
+      "title": "【タクヤ】【東京】舞台「『ウルフムーン』ー狼月に昇るー」",
+      "date": "2027-01-29",
+      "end_date": "2027-01-29",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "公演・出演情報を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【タクヤ】【東京】舞台「『ウルフムーン』ー狼月に昇るー」",
+      "when": "1/29",
+      "todo": "公演・出演情報を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001162"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001893-2027-01-29-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【武藤潤】テレビ東京「ゆげたつらん」",
+      "date": "2027-01-29",
+      "end_date": "2027-01-29",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "原因は自分にある。",
+      "oshi": "ebidan",
+      "group_key": "genjibu",
+      "group_name": "原因は自分にある。",
+      "group_keys": [
+        "genjibu"
+      ],
+      "group_names": [
+        "原因は自分にある。"
+      ],
+      "what": "【武藤潤】テレビ東京「ゆげたつらん」",
+      "when": "1/29",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001893"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001163-2027-01-30-",
+      "type": "イベント",
+      "icon": "🎟️",
+      "title": "【タクヤ】【東京】舞台「『ウルフムーン』ー狼月に昇るー」",
+      "date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "公演・出演情報を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【タクヤ】【東京】舞台「『ウルフムーン』ー狼月に昇るー」",
+      "when": "1/30",
+      "todo": "公演・出演情報を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001163"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001209-2027-01-30-TBS-M-LK-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "TBS「M!LKの爆裂ミッション」",
+      "date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "TBS「M!LKの爆裂ミッション」",
+      "when": "1/30",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001209"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001458-2027-01-30-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【高岡ミロ／森田璃空】日本テレビ ドラマ「花ざかりの君たちへ」",
+      "date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "Lienel",
+      "oshi": "ebidan",
+      "group_key": "lienel",
+      "group_name": "Lienel",
+      "group_keys": [
+        "lienel"
+      ],
+      "group_names": [
+        "Lienel"
+      ],
+      "what": "【高岡ミロ／森田璃空】日本テレビ ドラマ「花ざかりの君たちへ」",
+      "when": "1/30",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001458"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001800-2027-01-30-2nd-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【千葉】2nd シングル『ツンデレシピ』発売記念リリースイベント",
+      "date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "iiONDO",
+      "oshi": "ebidan",
+      "group_key": "iiondo",
+      "group_name": "iiONDO",
+      "group_keys": [
+        "iiondo"
+      ],
+      "group_names": [
+        "iiONDO"
+      ],
+      "what": "【千葉】2nd シングル『ツンデレシピ』発売記念リリースイベント",
+      "when": "1/30",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001800"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001841-2027-01-30-ABC-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【八神遼介】ABCテレビ「睨めば恋」",
+      "date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ICEx",
+      "oshi": "ebidan",
+      "group_key": "icex",
+      "group_name": "ICEx",
+      "group_keys": [
+        "icex"
+      ],
+      "group_names": [
+        "ICEx"
+      ],
+      "what": "【八神遼介】ABCテレビ「睨めば恋」",
+      "when": "1/30",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001841"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001693-2027-01-30-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【吉田仁人／阿久根温世】東海テレビ・フジテレビ系全国ネット 土ドラ「いま「余生」って言いました？」",
+      "date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【吉田仁人／阿久根温世】東海テレビ・フジテレビ系全国ネット 土ドラ「いま「余生」って言いました？」",
+      "when": "1/30",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001693"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001164-2027-01-31-",
+      "type": "イベント",
+      "icon": "🎟️",
+      "title": "【タクヤ】【東京】舞台「『ウルフムーン』ー狼月に昇るー」",
+      "date": "2027-01-31",
+      "end_date": "2027-01-31",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "公演・出演情報を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【タクヤ】【東京】舞台「『ウルフムーン』ー狼月に昇るー」",
+      "when": "1/31",
+      "todo": "公演・出演情報を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001164"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001852-2027-01-31-ABC-L-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【⼭本⿓⼈】ABCテレビ（関西ローカル）ドラマ L「ノイジールームメイト」",
+      "date": "2027-01-31",
+      "end_date": "2027-01-31",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "ICEx",
+      "oshi": "ebidan",
+      "group_key": "icex",
+      "group_name": "ICEx",
+      "group_keys": [
+        "icex"
+      ],
+      "group_names": [
+        "ICEx"
+      ],
+      "what": "【⼭本⿓⼈】ABCテレビ（関西ローカル）ドラマ L「ノイジールームメイト」",
+      "when": "1/31",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001852"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001914-2027-01-31-ABEMA-Heads-Up-Dungeon-",
+      "type": "予定",
+      "icon": "📌",
+      "title": "【ユーキ】ABEMA「Heads Up Dungeon」",
+      "date": "2027-01-31",
+      "end_date": "2027-01-31",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "詳細を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【ユーキ】ABEMA「Heads Up Dungeon」",
+      "when": "1/31",
+      "todo": "詳細を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001914"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001973-2027-01-31-TAKUYA-NHK-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【TAKUYA】NHK総合大河ドラマ「逆賊の幕臣」",
+      "date": "2027-01-31",
+      "end_date": "2027-01-31",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "超特急",
+      "oshi": "ebidan",
+      "group_key": "bullettrain",
+      "group_name": "超特急",
+      "group_keys": [
+        "bullettrain"
+      ],
+      "group_names": [
+        "超特急"
+      ],
+      "what": "【TAKUYA】NHK総合大河ドラマ「逆賊の幕臣」",
+      "when": "1/31",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001973"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50002027-2027-01-31-Yes-",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "【埼玉】「Yes! 飛び出せ! 僕らの移動教室」リリースイベント",
+      "date": "2027-01-31",
+      "end_date": "2027-01-31",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "iiONDO",
+      "oshi": "ebidan",
+      "group_key": "iiondo",
+      "group_name": "iiONDO",
+      "group_keys": [
+        "iiondo"
+      ],
+      "group_names": [
+        "iiONDO"
+      ],
+      "what": "【埼玉】「Yes! 飛び出せ! 僕らの移動教室」リリースイベント",
+      "when": "1/31",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50002027"
+    },
+    {
+      "id": "https-ebidan-jp-schedule-detail-50001961-2027-01-31-",
+      "type": "出演",
+      "icon": "📺",
+      "title": "【佐野勇斗】日本テレビ系 日曜ドラマ「ディアマミー 俺たちの母ちゃんは、殺された。」",
+      "date": "2027-01-31",
+      "end_date": "2027-01-31",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "放送時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [
+        "milk"
+      ],
+      "group_names": [
+        "M!LK"
+      ],
+      "what": "【佐野勇斗】日本テレビ系 日曜ドラマ「ディアマミー 俺たちの母ちゃんは、殺された。」",
+      "when": "1/31",
+      "todo": "放送時間を確認",
+      "source": "EBIDAN_SCHEDULE",
+      "url": "https://ebidan.jp/schedule/detail/50001961"
     },
     {
       "id": "https-genjibu-jp-news-detail-2543",
@@ -466,13 +4720,35 @@
       "url": "https://genjibu.jp/news/detail/2543"
     },
     {
+      "id": "https-sakurashimeji-com-news-detail-87859",
+      "type": "ライブ",
+      "icon": "🎤",
+      "title": "Sakurashimeji 2nd EP「あなたの声になれたら」",
+      "date": "2027-11-04",
+      "end_date": "2027-11-04",
+      "time": "終日",
+      "urgency": "normal",
+      "action": "会場・開演時刻を確認",
+      "who": "Sakurashimeji",
+      "oshi": "ebidan",
+      "group_key": "sakurashimeji",
+      "group_name": "Sakurashimeji",
+      "group_keys": [],
+      "group_names": [],
+      "what": "Sakurashimeji 2nd EP「あなたの声になれたら」",
+      "when": "11/4",
+      "todo": "会場・開演時刻を確認",
+      "source": "EBIDAN",
+      "url": "https://sakurashimeji.com/news/detail/87859"
+    },
+    {
       "id": "https-genjibu-jp-news-detail-2547",
       "type": "締切",
       "icon": "⏰",
       "title": "原因は自分にある。「LIVE TOUR 2027 深溟」",
-      "date": "2027-03-17",
-      "end_date": "2027-03-17",
-      "time": "13:00",
+      "date": "2027-11-29",
+      "end_date": "2027-11-29",
+      "time": "20:00",
       "urgency": "important",
       "action": "期限までに確認・申込",
       "who": "原因は自分にある。",
@@ -482,10 +4758,98 @@
       "group_keys": [],
       "group_names": [],
       "what": "原因は自分にある。「LIVE TOUR 2027 深溟」",
-      "when": "3/17 13:00",
+      "when": "11/29 20:00",
       "todo": "期限までに確認・申込",
       "source": "EBIDAN",
       "url": "https://genjibu.jp/news/detail/2547"
+    },
+    {
+      "id": "https-genjibu-jp-news-detail-2580",
+      "type": "締切",
+      "icon": "⏰",
+      "title": "「GNJB FC Limited Tour Laboratory - Ne」 福岡・東京公演 チケットトレード情報 大倉 空人/小泉 光咲/桜木 雅哉/長野 凌大/武藤 潤/杢代 和人/吉澤 要人",
+      "date": "2027-12-15",
+      "end_date": "2027-12-15",
+      "time": "23:59",
+      "urgency": "important",
+      "action": "期限までに確認・申込",
+      "who": "原因は自分にある。",
+      "oshi": "genjibu",
+      "group_key": null,
+      "group_name": null,
+      "group_keys": [],
+      "group_names": [],
+      "what": "「GNJB FC Limited Tour Laboratory - Ne」 福岡・東京公演 チケットトレード情報 大倉 空人/小泉 光咲/桜木 雅哉/長野 凌大/武藤 潤/杢代 和人/吉澤 要人",
+      "when": "12/15 23:59",
+      "todo": "期限までに確認・申込",
+      "source": "NEWS",
+      "url": "https://genjibu.jp/news/detail/2580"
+    },
+    {
+      "id": "https-genjibu-jp-news-detail-2584",
+      "type": "締切",
+      "icon": "⏰",
+      "title": "+KIRARI『GNJB December SCRATCH 2026』開催決定！ 大倉 空人/小泉 光咲/桜木 雅哉/長野 凌大/武藤 潤/杢代 和人/吉澤 要人",
+      "date": "2027-12-27",
+      "end_date": "2027-12-27",
+      "time": "21:30",
+      "urgency": "important",
+      "action": "期限までに確認・申込",
+      "who": "原因は自分にある。",
+      "oshi": "genjibu",
+      "group_key": null,
+      "group_name": null,
+      "group_keys": [],
+      "group_names": [],
+      "what": "+KIRARI『GNJB December SCRATCH 2026』開催決定！ 大倉 空人/小泉 光咲/桜木 雅哉/長野 凌大/武藤 潤/杢代 和人/吉澤 要人",
+      "when": "12/27 21:30",
+      "todo": "期限までに確認・申込",
+      "source": "NEWS",
+      "url": "https://genjibu.jp/news/detail/2584"
+    },
+    {
+      "id": "https-ebidan-jp-news-detail-21143042",
+      "type": "出演",
+      "icon": "📺",
+      "title": "M!LK 【曽野舜太】ABCテレビ「探偵！ナイトスクープ 神回イッキ見！年忘れ感謝祭2026」出演決定！",
+      "date": "2027-12-31",
+      "end_date": "2027-12-31",
+      "time": "12:00",
+      "urgency": "normal",
+      "action": "放送・配信時間を確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [],
+      "group_names": [],
+      "what": "M!LK 【曽野舜太】ABCテレビ「探偵！ナイトスクープ 神回イッキ見！年忘れ感謝祭2026」出演決定！",
+      "when": "12/31 12:00",
+      "todo": "放送・配信時間を確認",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/21143042"
+    },
+    {
+      "id": "https-ebidan-jp-news-detail-21143359",
+      "type": "配信予兆",
+      "icon": "🔴",
+      "title": "M!LK 【M!LK】NHK総合「まもなく紅白！今年もすごいぞスペシャル2026」出演決定！",
+      "date": "2027-12-31",
+      "end_date": "2027-12-31",
+      "time": "17:00",
+      "urgency": "urgent",
+      "action": "Instagram / YouTubeを確認",
+      "who": "M!LK",
+      "oshi": "ebidan",
+      "group_key": "milk",
+      "group_name": "M!LK",
+      "group_keys": [],
+      "group_names": [],
+      "what": "M!LK 【M!LK】NHK総合「まもなく紅白！今年もすごいぞスペシャル2026」出演決定！",
+      "when": "12/31 17:00",
+      "todo": "Instagram / YouTubeを確認",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/21143359"
     }
   ]
 }
