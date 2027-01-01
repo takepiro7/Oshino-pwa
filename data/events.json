@@ -1,288 +1,6 @@
 {
-  "updated_at": "2027-01-01T19:07:54.625712+09:00",
+  "updated_at": "2027-01-02T03:10:53.246690+09:00",
   "events": [
-    {
-      "id": "https-ebidan-jp-schedule-detail-10001674-2027-01-01-HAPPY-BiRTHDAY-SHOW",
-      "type": "誕生日",
-      "icon": "🎂",
-      "title": "【HAPPY BiRTHDAY!】SHOW",
-      "date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "お祝い情報を確認",
-      "who": "BUDDiiS",
-      "oshi": "ebidan",
-      "group_key": "buddiis",
-      "group_name": "BUDDiiS",
-      "group_keys": [
-        "buddiis"
-      ],
-      "group_names": [
-        "BUDDiiS"
-      ],
-      "what": "【HAPPY BiRTHDAY!】SHOW",
-      "when": "1/1",
-      "todo": "お祝い情報を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/10001674"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50001736-2027-01-01-TBS-2027-SP-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "TBS「バナナサンド 2027元日SP」",
-      "date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "M!LK",
-      "oshi": "ebidan",
-      "group_key": "milk",
-      "group_name": "M!LK",
-      "group_keys": [
-        "milk"
-      ],
-      "group_names": [
-        "M!LK"
-      ],
-      "what": "TBS「バナナサンド 2027元日SP」",
-      "when": "1/1",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50001736"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50001788-2027-01-01-TBS-M-LK-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "TBS「M!LKの爆裂ミッション」",
-      "date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "M!LK",
-      "oshi": "ebidan",
-      "group_key": "milk",
-      "group_name": "M!LK",
-      "group_keys": [
-        "milk"
-      ],
-      "group_names": [
-        "M!LK"
-      ],
-      "what": "TBS「M!LKの爆裂ミッション」",
-      "when": "1/1",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50001788"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50001904-2027-01-01-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "【塩﨑太智】フジテレビ「クイズ＄ミリオネア」",
-      "date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "M!LK",
-      "oshi": "ebidan",
-      "group_key": "milk",
-      "group_name": "M!LK",
-      "group_keys": [
-        "milk"
-      ],
-      "group_names": [
-        "M!LK"
-      ],
-      "what": "【塩﨑太智】フジテレビ「クイズ＄ミリオネア」",
-      "when": "1/1",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50001904"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50001930-2027-01-01-TBS-2027-SP-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "【杢代和人】TBS「バナナサンド 2027元日SP」",
-      "date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "原因は自分にある。",
-      "oshi": "ebidan",
-      "group_key": "genjibu",
-      "group_name": "原因は自分にある。",
-      "group_keys": [
-        "genjibu"
-      ],
-      "group_names": [
-        "原因は自分にある。"
-      ],
-      "what": "【杢代和人】TBS「バナナサンド 2027元日SP」",
-      "when": "1/1",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50001930"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50002023-2027-01-01-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "【塩﨑太智】フジテレビ「有吉弘行の超なるほど！ザ・ワールド」",
-      "date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "M!LK",
-      "oshi": "ebidan",
-      "group_key": "milk",
-      "group_name": "M!LK",
-      "group_keys": [
-        "milk"
-      ],
-      "group_names": [
-        "M!LK"
-      ],
-      "what": "【塩﨑太智】フジテレビ「有吉弘行の超なるほど！ザ・ワールド」",
-      "when": "1/1",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50002023"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50002034-2027-01-01-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "【武田創世】フジテレビ系「クイズ＄ミリオネア」",
-      "date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "Lienel",
-      "oshi": "ebidan",
-      "group_key": "lienel",
-      "group_name": "Lienel",
-      "group_keys": [
-        "lienel"
-      ],
-      "group_names": [
-        "Lienel"
-      ],
-      "what": "【武田創世】フジテレビ系「クイズ＄ミリオネア」",
-      "when": "1/1",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50002034"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50002035-2027-01-01-NHK-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "【塩﨑太智】NHK総合「新年!福めぐりニッポン」",
-      "date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "M!LK",
-      "oshi": "ebidan",
-      "group_key": "milk",
-      "group_name": "M!LK",
-      "group_keys": [
-        "milk"
-      ],
-      "group_names": [
-        "M!LK"
-      ],
-      "what": "【塩﨑太智】NHK総合「新年!福めぐりニッポン」",
-      "when": "1/1",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50002035"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50002036-2027-01-01-10-SP-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "【塩﨑太智】テレビ朝日「新春!朝まで帰れま10 大人気ファミレス&牛丼チェーンに今旬芸能人が挑戦SP」",
-      "date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "M!LK",
-      "oshi": "ebidan",
-      "group_key": "milk",
-      "group_name": "M!LK",
-      "group_keys": [
-        "milk"
-      ],
-      "group_names": [
-        "M!LK"
-      ],
-      "what": "【塩﨑太智】テレビ朝日「新春!朝まで帰れま10 大人気ファミレス&牛丼チェーンに今旬芸能人が挑戦SP」",
-      "when": "1/1",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50002036"
-    },
-    {
-      "id": "https-ebidan-jp-schedule-detail-50002057-2027-01-01-2-SP-",
-      "type": "出演",
-      "icon": "📺",
-      "title": "フジテレビ系「突然ですが占ってもいいですか？新春2時間SP」",
-      "date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "time": "終日",
-      "urgency": "normal",
-      "action": "放送時間を確認",
-      "who": "ONE N' ONLY",
-      "oshi": "ebidan",
-      "group_key": "onenonly",
-      "group_name": "ONE N' ONLY",
-      "group_keys": [
-        "onenonly"
-      ],
-      "group_names": [
-        "ONE N' ONLY"
-      ],
-      "what": "フジテレビ系「突然ですが占ってもいいですか？新春2時間SP」",
-      "when": "1/1",
-      "todo": "放送時間を確認",
-      "source": "EBIDAN_SCHEDULE",
-      "url": "https://ebidan.jp/schedule/detail/50002057"
-    },
-    {
-      "id": "https-ebidan-jp-news-detail-1110348",
-      "type": "予定",
-      "icon": "📌",
-      "title": "超特急 ユーキ誕生日企画「ユーキ祭！！！！！！！！」開催決定！",
-      "date": "2027-01-02",
-      "end_date": "2027-01-02",
-      "time": "00:00",
-      "urgency": "normal",
-      "action": "詳細を確認",
-      "who": "超特急",
-      "oshi": "ebidan",
-      "group_key": "bullettrain",
-      "group_name": "超特急",
-      "group_keys": [],
-      "group_names": [],
-      "what": "超特急 ユーキ誕生日企画「ユーキ祭！！！！！！！！」開催決定！",
-      "when": "1/2 00:00",
-      "todo": "詳細を確認",
-      "source": "EBIDAN",
-      "url": "https://ebidan.jp/news/detail/1110348"
-    },
     {
       "id": "https-ebidan-jp-news-detail-21143929",
       "type": "キャンペーン",
@@ -856,6 +574,28 @@
       "todo": "放送時間を確認",
       "source": "EBIDAN_SCHEDULE",
       "url": "https://ebidan.jp/schedule/detail/50002040"
+    },
+    {
+      "id": "https-ebidan-jp-news-detail-21143574",
+      "type": "配信予兆",
+      "icon": "🔴",
+      "title": "BUDDiiS BUDDiiSLAND会員限定「SHOW 24th Biirthday 生配信」決定！",
+      "date": "2027-01-06",
+      "end_date": "2027-01-06",
+      "time": "19:00",
+      "urgency": "urgent",
+      "action": "Instagram / YouTubeを確認",
+      "who": "BUDDiiS",
+      "oshi": "ebidan",
+      "group_key": "buddiis",
+      "group_name": "BUDDiiS",
+      "group_keys": [],
+      "group_names": [],
+      "what": "BUDDiiS BUDDiiSLAND会員限定「SHOW 24th Biirthday 生配信」決定！",
+      "when": "1/6 19:00",
+      "todo": "Instagram / YouTubeを確認",
+      "source": "EBIDAN",
+      "url": "https://ebidan.jp/news/detail/21143574"
     },
     {
       "id": "https-ebidan-jp-schedule-detail-50000209-2027-01-06-ICEx-COOLer-WORLD-Vol-3-",
